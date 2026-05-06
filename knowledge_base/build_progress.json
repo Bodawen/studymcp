@@ -1,0 +1,30 @@
+{
+  "description": "Knowledge base build progress for Biochemistry I (CHE.147, TU Graz)",
+  "total_pages": 714,
+  "last_updated": "2026-05-06",
+  "sources": [
+    {"id": "ch01", "file": "chapter 1_2018.pdf",              "type": "lecture", "pages": 35, "status": "completed", "completed_pages": 35, "extracted_slides": 25, "skipped_slides": 10},
+    {"id": "ch02", "file": "chapter 2_2018.pdf",              "type": "lecture", "pages": 38, "status": "completed", "completed_pages": 38, "extracted_slides": 30, "skipped_slides": 8},
+    {"id": "ch03", "file": "chapter 3_2018.pdf",              "type": "lecture", "pages": 32, "status": "completed", "completed_pages": 32, "extracted_slides": 30, "skipped_slides": 2},
+    {"id": "ch04", "file": "chapter 4_2018.pdf",              "type": "lecture", "pages": 54, "status": "completed", "completed_pages": 54, "extracted_slides": 37, "skipped_slides": 6},
+    {"id": "ch05", "file": "chapter 5_2018.pdf",              "type": "lecture", "pages": 29, "status": "completed", "completed_pages": 29, "extracted_slides": 25, "skipped_slides": 2},
+    {"id": "ch06", "file": "chapter 6_2018.pdf",              "type": "lecture", "pages": 35, "status": "completed", "completed_pages": 35, "extracted_slides": 30, "skipped_slides": 2},
+    {"id": "ch07", "file": "chapter 7_2018.pdf",              "type": "lecture", "pages": 30, "status": "completed", "completed_pages": 30, "extracted_slides": 25, "skipped_slides": 3},
+    {"id": "ch08", "file": "chapter 8_2018.pdf",              "type": "lecture", "pages": 23, "status": "completed", "completed_pages": 23, "extracted_slides": 20, "skipped_slides": 3},
+    {"id": "ch09", "file": "chapter 9_2018.pdf",              "type": "lecture", "pages": 27, "status": "completed", "completed_pages": 27, "extracted_slides": 26, "skipped_slides": 1},
+    {"id": "ch10", "file": "chapter 10_2018.pdf",             "type": "lecture", "pages": 40, "status": "completed", "completed_pages": 40, "extracted_slides": 39, "skipped_slides": 1},
+    {"id": "ch11", "file": "chapter 11_2018.pdf",             "type": "lecture", "pages": 26, "status": "completed", "completed_pages": 26, "extracted_slides": 25, "skipped_slides": 1},
+    {"id": "ch12", "file": "chapter 12_2018.pdf",             "type": "lecture", "pages": 39, "status": "completed", "completed_pages": 39, "extracted_slides": 38, "skipped_slides": 1},
+    {"id": "ch13", "file": "chapter 13_2018.pdf",             "type": "lecture", "pages": 21, "status": "completed", "completed_pages": 21, "extracted_slides": 20, "skipped_slides": 1},
+    {"id": "ch14", "file": "chapter 14_2018.pdf",             "type": "lecture", "pages": 22, "status": "completed", "completed_pages": 22, "extracted_slides": 21, "skipped_slides": 1},
+    {"id": "ch15", "file": "chapter 15_2018.pdf",             "type": "lecture", "pages": 29, "status": "completed", "completed_pages": 29, "extracted_slides": 28, "skipped_slides": 1},
+    {"id": "ch16", "file": "chapter 16_2018.pdf",             "type": "lecture", "pages": 39, "status": "completed", "completed_pages": 39, "extracted_slides": 37, "skipped_slides": 2},
+    {"id": "ch16b","file": "chapter_16_aw_modifications.pdf", "type": "lecture", "pages": 34, "status": "completed", "completed_pages": 34, "extracted_slides": 31, "skipped_slides": 3, "notes": "AW-modified version of ch16; unique content on pages 29-34 (slides 505-510): F1 crystal structure, cryo-EM FoF1, ratchet model, c-ring stoichiometry"},
+    {"id": "ch17", "file": "chapter 17_2018.pdf",             "type": "lecture", "pages": 29, "status": "completed", "completed_pages": 29, "extracted_slides": 28, "skipped_slides": 1},
+    {"id": "ch18", "file": "chapter 18_2018.pdf",             "type": "lecture", "pages": 37, "status": "completed", "completed_pages": 37, "extracted_slides": 36, "skipped_slides": 1},
+    {"id": "ch19", "file": "chapter 19_2018.pdf",             "type": "lecture", "pages": 22, "status": "completed", "completed_pages": 22, "extracted_slides": 21, "skipped_slides": 1},
+    {"id": "ch20", "file": "chapter 20_2018.pdf",             "type": "lecture", "pages": 49, "status": "completed", "completed_pages": 49, "extracted_slides": 47, "skipped_slides": 2},
+    {"id": "quiz", "file": "AltfragenBiochemie.pdf",          "type": "quiz",    "pages": 24, "status": "completed", "completed_pages": 24, "extracted_exercises": 38, "notes": "Q1-Q27 printed answers (Part 1) + Q28-Q29 from second exam sheet (handwritten). Q14=Q5 duplicate, Q18=Q8+Q10 combined, Q27=Q3 variant. Q30-Q38 extracted from past exams (2013-2017): elements, coenzyme assignment, gluconeogenesis substrates, β-oxidation calculations, pI calculation, protease cleavage, vitamin identification, TCA regulation."},
+    {"id": "problem_set", "file": "Problem Set all (1-20).doc", "type": "study_questions", "pages": null, "status": "completed", "extracted_questions": 306, "notes": "Official course problem set for all 20 chapters. No model answers — questions used as prompts for student practice and chapter review. Loaded into KnowledgeBase.study_questions."}
+  ]
+}

@@ -1,0 +1,280 @@
+{
+  "source": "ch16",
+  "file": "chapter 16_2018.pdf",
+  "title": "Electron Transport and Oxidative Phosphorylation",
+  "notes": "page_ref = PDF page number (1-indexed) within this chapter's file. Slide numbers: slide = page_ref + 479. Pages 1 (title) and 36 (movie link, no content) skipped.",
+  "slides": [
+    {
+      "slide": 481,
+      "title": "Electron transport and oxidative phosphorylation — overview",
+      "content": "Glucose oxidation: C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O. Electrons NOT transferred directly to O₂. Instead: 12 electron pairs from glycolysis + TCA cycle → NADH and FADH₂. Two half-reactions: C₆H₁₂O₆ + 6H₂O → 6CO₂ + 24H⁺ + 24e⁻; 6O₂ + 24H⁺ + 24e⁻ → 12H₂O. NADH/FADH₂ pass electrons to the electron-transport chain (ETC) in the inner mitochondrial membrane.",
+      "concepts": ["electron_transport", "NADH_FADH2_electrons", "half_reactions", "inner_mitochondrial_membrane", "glucose_oxidation_equation"],
+      "page_ref": 2
+    },
+    {
+      "slide": 482,
+      "title": "Functions of the electron-transport chain",
+      "content": "Three functions: 1) Reoxidizes NADH and FADH₂ → returns them to glycolysis and TCA cycle. 2) Passes electrons through 10 redox centers in 4 protein complexes, ultimately reducing O₂ → H₂O. 3) Pumps protons across the inner membrane → creates an electrochemical proton gradient. This gradient drives ATP synthesis via oxidative phosphorylation.",
+      "concepts": ["ETC_functions", "NAD_reoxidation", "proton_pumping", "electrochemical_gradient", "O2_reduction", "four_complexes"],
+      "page_ref": 3
+    },
+    {
+      "slide": 483,
+      "title": "The mitochondrion — structure and function",
+      "content": "Mitochondrion: ~0.5 × 1.0 µm (size of a bacterium). ~2000 per typical eukaryotic cell, occupying ~20% of cell volume. Has smooth outer membrane and highly invaginated inner membrane (cristae) = site of respiratory activity. Contains: TCA cycle enzymes (including PDC), fatty acid oxidation enzymes, ETC complexes, ATP synthase. Called the cell's 'power plant'.",
+      "concepts": ["mitochondrion_structure", "cristae", "inner_mitochondrial_membrane", "outer_membrane", "power_plant", "mitochondrial_matrix"],
+      "page_ref": 4,
+      "has_key_figure": true
+    },
+    {
+      "slide": 484,
+      "title": "Mitochondrial genome (mtDNA)",
+      "content": "mtDNA = circular, double-stranded DNA. Humans: 37 genes (16,569 bp): 13 encode respiratory chain proteins (7 for Complex I, 1 for III, 3 for IV, 2 for V), 22 tRNAs, 2 rRNAs (12S, 16S). ~80% of respiratory chain proteins encoded by nuclear DNA → imported. Composition of key complexes: Complex I (40 subunits, 7 from mtDNA), II (4 subunits, 0 from mtDNA), III (11 subunits, 1), IV (13 subunits, 3), V (multiple, 2).",
+      "concepts": ["mitochondrial_DNA", "mtDNA", "37_genes", "nuclear_encoded", "respiratory_chain_proteins", "tRNA_rRNA"],
+      "page_ref": 5,
+      "has_key_figure": true
+    },
+    {
+      "slide": 485,
+      "title": "Special features of mitochondrial DNA",
+      "content": "mtDNA properties: 1) Maternally inherited (oocyte provides mitochondria to zygote). 2) 10–15× higher mutation rate than nuclear DNA. 3) Germ-line mtDNA mutations → maternally transmitted diseases. 4) Severe mtDNA defects reduce cellular energy output; brain, muscle, and heart are most vulnerable (high energy demand). 5) Cellular O₂ utilization decreases with age (aging theory). Mutations associated with Alzheimer's and Parkinson's disease.",
+      "concepts": ["maternal_inheritance", "mtDNA_mutation_rate", "mitochondrial_disease", "aging", "Alzheimers", "Parkinsons", "energy_threshold"],
+      "page_ref": 6
+    },
+    {
+      "slide": 486,
+      "title": "mtDNA in human evolution",
+      "content": "The mtDNA control region (noncoding) accumulates ~1 mutation per 10,000 years → serves as a 'molecular clock'. mtDNA is relatively stable in alkaline conditions → extracted from ancient bone/teeth (e.g. 'Iceman' from Tyrol). Used to study human population history, migration, and relationships between ancient human species. Reference: 'The Seven Daughters of Eve' (Brian Sykes).",
+      "concepts": ["mtDNA_evolution", "molecular_clock", "ancient_DNA", "Iceman", "population_genetics", "human_ancestry"],
+      "page_ref": 7
+    },
+    {
+      "slide": 487,
+      "title": "mtDNA — key conclusion 1: Neanderthals",
+      "content": "Key conclusion 1 from mtDNA analysis: Homo neanderthalensis is NOT the ancestor of Homo sapiens. The two lineages separated from a common ancestor (Homo erectus) much earlier than previously thought. mtDNA sequences from Neanderthal specimens are too divergent from modern human mtDNA to support a direct ancestral relationship.",
+      "concepts": ["Neanderthal", "Homo_sapiens", "human_evolution", "mtDNA_phylogeny", "Homo_erectus"],
+      "page_ref": 8
+    },
+    {
+      "slide": 488,
+      "title": "mtDNA — key conclusion 2: European population history",
+      "content": "Key conclusion 2: Paleolithic hunter-gatherers in Europe (50,000–10,000 years ago) were NOT entirely replaced by Neolithic farmers migrating from the Fertile Crescent (~8,000–12,000 years ago). Only ~17% of today's European population traces ancestry to Neolithic Middle Eastern 'immigrants'. Most Europeans descend from paleolithic hunter-gatherers.",
+      "concepts": ["European_genetics", "Neolithic_migration", "Fertile_Crescent", "paleolithic_hunter_gatherers", "population_history"],
+      "page_ref": 9
+    },
+    {
+      "slide": 489,
+      "title": "Electron transport — redox potential and energy",
+      "content": "ETC carriers are in the inner membrane, ordered by increasing reduction potential. Electrons flow from NADH (E°'=−0.315 V) through redox centers to O₂ (E°'=+0.815 V). ΔE°' = 0.815 − (−0.315) = 1.13 V. ΔG°' = −nFΔE°' = −2 × 96,485 × 1.13 = −218 kJ/mol NADH. This is equivalent to ~2.5–3 ATP. Free energy released in three discrete steps (complexes I, III, IV).",
+      "concepts": ["ETC_redox_potentials", "NADH_reduction_potential", "O2_reduction_potential", "delta_G_ETC", "energy_of_NADH_oxidation", "three_proton_pumping_sites"],
+      "page_ref": 10
+    },
+    {
+      "slide": 490,
+      "title": "NADH oxidation — three complexes and ATP yield",
+      "content": "NADH electrons pass through 3 protein complexes (I → III → IV), each contributing to ATP synthesis by pumping protons. Under biochemical standard conditions: NADH oxidation yields ~3 ATP (efficiency ~42%). Under physiological conditions: efficiency increases to ~70%. FADH₂ bypasses Complex I → passes through only Complexes III and IV → ~2 ATP.",
+      "concepts": ["NADH_oxidation", "three_complexes", "proton_pumping_efficiency", "FADH2_yield", "ATP_per_NADH", "physiological_efficiency"],
+      "page_ref": 11,
+      "has_key_figure": true
+    },
+    {
+      "slide": 491,
+      "title": "Sequence of electron transport — Complexes I–IV",
+      "content": "NADH → Complex I → CoQ → Complex III → Cyt c → Complex IV → O₂. FADH₂ (from succinate dehydrogenase) → Complex II → CoQ. ΔG values: Complex I to CoQ: −69.5 kJ/mol; Complex II to CoQ: −16.4 kJ/mol; Complex III (CoQ to Cyt c): −36.7 kJ/mol; Complex IV (Cyt c to O₂): −112 kJ/mol. CoQ and cytochrome c are mobile electron carriers between complexes.",
+      "concepts": ["ETC_sequence", "CoQ_ubiquinone", "cytochrome_c", "complex_I_IV", "mobile_carriers", "electron_flow_direction"],
+      "page_ref": 12,
+      "has_key_figure": true
+    },
+    {
+      "slide": 492,
+      "title": "Complex I — NADH:CoQ oxidoreductase",
+      "content": "Complex I: largest ETC protein; 43 polypeptides; 850 kDa. Contains FMN (tightly bound) and 6–7 iron-sulfur clusters ('non-heme iron'). Fe-S clusters: each iron coordinated by 4 S atoms (tetrahedral); undergo 1-electron Fe³⁺/Fe²⁺ redox. FMN and CoQ both handle 2-electron transfers, but Fe-S clusters handle 1-electron steps. CoQ (ubiquinone): lipophilic isoprenoid side chain → freely mobile in the membrane; collects electrons from Complexes I and II.",
+      "concepts": ["complex_I", "NADH_CoQ_reductase", "FMN", "iron_sulfur_clusters", "CoQ_mobility", "one_electron_vs_two_electron"],
+      "page_ref": 13,
+      "has_key_figure": true
+    },
+    {
+      "slide": 493,
+      "title": "Coenzyme Q (ubiquinone) — structure and redox states",
+      "content": "CoQ (ubiquinone) has three redox states: oxidized (ubiquinone, yellow), semiquinone radical (one-electron reduced), and fully reduced (ubiquinol, hydroquinone). The isoprenoid side chain (n=6–10 isoprene units, varying by species) makes CoQ lipophilic and freely mobile within the inner membrane. Acts as a 2-electron carrier but can also function as a 1-electron carrier (via semiquinone).",
+      "concepts": ["coenzyme_Q", "ubiquinone", "ubiquinol", "semiquinone", "isoprenoid_side_chain", "two_electron_carrier", "membrane_mobility"],
+      "page_ref": 14,
+      "has_key_figure": true
+    },
+    {
+      "slide": 494,
+      "title": "Structure of Complex I",
+      "content": "Complex I has an L-shaped structure: a hydrophilic arm protruding into the matrix (NADH oxidation domain N + ubiquinone reduction domain Q) and a membrane arm (proton pumping domain P). The NADH-binding site and the iron-sulfur clusters are in the matrix arm. Proton pumping occurs in the membrane arm via long-range conformational changes. Crystal structure solved from Yarrowia lipolytica.",
+      "concepts": ["complex_I_structure", "L_shape", "matrix_arm", "membrane_arm", "NADH_binding_domain", "proton_pump_domain", "Yarrowia"],
+      "page_ref": 15,
+      "has_key_figure": true
+    },
+    {
+      "slide": 495,
+      "title": "Mechanism of proton pumping in Complex I",
+      "content": "Electron transfer from NADH through Fe-S clusters to CoQ drives a conformational wave in the membrane arm → pumps 4 H⁺ across the inner membrane per 2 electrons transferred. The mechanism involves a 'piston-like' motion of transmembrane helices. Structural studies (Zickermann et al. 2011; Hunte et al. Science 2010) revealed the coupling mechanism between the redox and mechanical events.",
+      "concepts": ["complex_I_proton_pumping", "conformational_coupling", "4H_per_2e", "mechanical_pumping", "transmembrane_helices"],
+      "page_ref": 16,
+      "has_key_figure": true
+    },
+    {
+      "slide": 496,
+      "title": "Complex II — succinate:CoQ oxidoreductase",
+      "content": "Complex II = succinate dehydrogenase (TCA cycle enzyme). Electrons from succinate → covalently bound FAD → [4Fe-4S] + [2Fe-2S] Fe-S clusters → cytochrome b560 → CoQ. ΔG = −16.4 kJ/mol (not enough to pump protons → Complex II does NOT pump protons). Important because it feeds high-potential electrons (FADH₂) into the ETC. CoQ also accepts electrons from β-oxidation (ETF-CoQ oxidoreductase) and other sources.",
+      "concepts": ["complex_II", "succinate_dehydrogenase", "FADH2_entry", "no_proton_pumping", "Fe_S_clusters", "cytochrome_b560"],
+      "page_ref": 17
+    },
+    {
+      "slide": 497,
+      "title": "Cytochromes — heme-containing electron transport proteins",
+      "content": "Cytochromes are redox proteins with heme prosthetic groups. Heme iron alternates between Fe³⁺ (oxidized) and Fe²⁺ (reduced) during electron transport (1-electron carriers). Three heme types: Heme b (same as in hemoglobin) — in Complex II (cytochrome b560), Complex III (b562/b566). Heme c (thioether-linked to protein) — in cytochrome c, Complex III (c1). Heme a — in Complex IV (a, a3). Each type has a distinct absorption spectrum.",
+      "concepts": ["cytochromes", "heme_b", "heme_c", "heme_a", "iron_redox", "one_electron_carrier", "absorption_spectra"],
+      "page_ref": 18,
+      "has_key_figure": true
+    },
+    {
+      "slide": 498,
+      "title": "Succinate dehydrogenase (Complex II) — structure",
+      "content": "Complex II: 4 subunits (A, B, C, D). Subunits C and D: integral membrane proteins containing heme b. Subunits A and B: protrude into matrix, contain FAD (covalently bound) and 3 Fe-S clusters (one each [4Fe-4S], [3Fe-4S], [2Fe-2S]). Substrate (succinate) binds near FAD. Electrons flow: FAD → Fe-S clusters → ubiquinone. Assembly requires SDHAF1; its deficiency causes infantile leukoencephalopathy.",
+      "concepts": ["complex_II_structure", "SDH_subunits", "FAD_covalent", "Fe_S_clusters", "SDHAF1", "leukoencephalopathy"],
+      "page_ref": 19,
+      "has_key_figure": true
+    },
+    {
+      "slide": 499,
+      "title": "Complex III — CoQ:cytochrome c oxidoreductase",
+      "content": "Complex III (cytochrome bc1): transfers electrons from CoQH₂ to cytochrome c. Contains: 2 b-type cytochromes (b562, b566), cytochrome c1, and the Rieske iron-sulfur protein (ISP, [2Fe-2S], Rieske center). Structure: extends 75 Å into the matrix on one side and into the intermembrane space on the other. ISP undergoes large conformational movement between the b566 and c1 centers to transfer electrons.",
+      "concepts": ["complex_III", "cytochrome_bc1", "Rieske_center", "cytochrome_c1", "CoQH2_oxidation", "ISP_movement"],
+      "page_ref": 20,
+      "has_key_figure": true
+    },
+    {
+      "slide": 500,
+      "title": "The Q-cycle mechanism — proton pumping in Complex III",
+      "content": "Electrons from CoQH₂ transferred to cytochrome c via two Q-cycles. Cycle 1: CoQH₂ + Cyt c(Fe³⁺) → CoQ·⁻ (semiquinone) + Cyt c(Fe²⁺) + 2H⁺(intermembrane space). Cycle 2: CoQH₂ + CoQ·⁻ + Cyt c(Fe³⁺) + 2H⁺(matrix) → CoQ + CoQH₂ + Cyt c(Fe²⁺) + 2H⁺(IMS). Net: CoQH₂ pumps protons from matrix to IMS using CoQ directly as proton carrier.",
+      "concepts": ["Q_cycle", "semiquinone", "proton_pumping_complex_III", "CoQ_proton_carrier", "intermembrane_space", "two_cycles"],
+      "page_ref": 21,
+      "has_key_figure": true
+    },
+    {
+      "slide": 501,
+      "title": "Net result of Q-cycle — cytochrome c reduction",
+      "content": "Net Q-cycle: CoQH₂ + 2 Cyt c(Fe³⁺) + 2H⁺(matrix) → CoQ + 2 Cyt c(Fe²⁺) + 4H⁺(IMS). Transfers 4 protons to IMS and reduces 2 cytochrome c. Cytochrome c is the only soluble protein of the ETC; a peripheral membrane protein on the outer surface of the inner membrane. Cytochrome c carries electrons one at a time (Fe²⁺/Fe³⁺) from Complex III to Complex IV.",
+      "concepts": ["Q_cycle_net", "cytochrome_c_reduction", "cytochrome_c_soluble", "peripheral_protein", "Complex_III_to_IV", "4H_pumped"],
+      "page_ref": 22
+    },
+    {
+      "slide": 502,
+      "title": "Complex IV — cytochrome c oxidase: reducing O₂",
+      "content": "Complex IV (cytochrome c oxidase): 4 Cyt c(Fe²⁺) + 4H⁺ + O₂ → 4 Cyt c(Fe³⁺) + 2H₂O. Contains 4 redox centers: CuA (near membrane surface, accepts e⁻ from Cyt c), heme a (transfers to binuclear center), heme a3 + CuB (binuclear center where O₂ binds and is reduced). CuA lies 8 Å above the membrane; other centers tightly packed below. Also pumps 4 H⁺ per O₂ reduced.",
+      "concepts": ["complex_IV", "cytochrome_c_oxidase", "O2_reduction", "CuA_CuB", "heme_a", "heme_a3", "binuclear_center", "O2_to_water"],
+      "page_ref": 23,
+      "has_key_figure": true
+    },
+    {
+      "slide": 503,
+      "title": "Mechanism of cytochrome c oxidase",
+      "content": "O₂ binds near the heme a3/CuB binuclear center. 4 H⁺ for water formation come from the matrix. Additionally, 4 H⁺ are translocated from matrix to IMS (pumped). Thus: for every 2 electrons transferred, 2 H⁺ are pumped. Electron transfer in Complex IV is LINEAR (not branched): Cyt c → CuA → heme a → heme a3/CuB → O₂. The heme a3–CuB distance is 4.5 Å, forming a tight binuclear metal center.",
+      "concepts": ["complex_IV_mechanism", "O2_binding", "proton_translocation", "linear_electron_transfer", "binuclear_metal_center", "2H_per_2e"],
+      "page_ref": 24
+    },
+    {
+      "slide": 504,
+      "title": "Overview — mitochondrial electron-transport chain",
+      "content": "Complete ETC overview: Complex I (NADH → CoQ, pumps 4H⁺), Complex II (FADH₂ → CoQ, no pumping), Complex III (CoQ → Cyt c, pumps 4H⁺ via Q-cycle), Complex IV (Cyt c → O₂, pumps 4H⁺). Mobile carriers: CoQ (lipophilic, in membrane) and Cyt c (water-soluble, on membrane surface). Total H⁺ pumped per NADH: 4+4+4 = 12 H⁺/NADH; per FADH₂: 0+4+4 = 8 H⁺/FADH₂.",
+      "concepts": ["ETC_overview", "proton_pumping_summary", "12H_per_NADH", "8H_per_FADH2", "mobile_carriers", "four_complexes_overview"],
+      "page_ref": 25,
+      "has_key_figure": true
+    },
+    {
+      "slide": 506,
+      "title": "NADH shuttle to mitochondrion",
+      "content": "Cytosolic NADH (from glycolysis) cannot cross the inner mitochondrial membrane (no NADH transporter). Two indirect shuttles: 1) Malate-aspartate shuttle (major system in mammals): cytosolic NADH reduces OAA → malate → enters matrix → oxidized back to OAA + NADH in matrix → feeds Complex I (~2.5 ATP). 2) Glycerophosphate shuttle (insect flight muscle): DHAP + NADH → glycerol-3-P → passes electrons to membrane FAD → feeds CoQ directly (bypasses Complex I, ~1.5 ATP).",
+      "concepts": ["NADH_shuttle", "malate_aspartate_shuttle", "glycerophosphate_shuttle", "cytosolic_NADH", "mitochondrial_import", "insect_flight_muscle"],
+      "page_ref": 27,
+      "has_key_figure": true
+    },
+    {
+      "slide": 507,
+      "title": "Comparison of two NADH shuttle systems",
+      "content": "Malate-aspartate shuttle: major system in all mammalian tissues; delivers electrons to Complex I → 2.5 ATP/cytosolic NADH. Glycerophosphate shuttle: major in insect flight muscles (highest sustained energy output). Uses glycerol-3-phosphate; electrons donated directly to CoQ (bypasses Complex I) → only ~1.5 ATP/cytosolic NADH. Insects sacrifice efficiency for speed of electron re-entry into the ETC.",
+      "concepts": ["shuttle_comparison", "malate_aspartate_ATP_yield", "glycerophosphate_ATP_yield", "complex_I_bypass", "efficiency_vs_speed"],
+      "page_ref": 28
+    },
+    {
+      "slide": 508,
+      "title": "Oxidative phosphorylation — chemiosmotic coupling",
+      "content": "Free energy from ETC is stored as the electrochemical proton gradient across the inner mitochondrial membrane (protonmotive force). ATP synthase (Complex V) discharges this gradient to synthesize ATP: the exergonic proton transport back to the matrix drives the endergonic ATP synthesis. This is the chemiosmotic theory (Peter Mitchell, 1961). The gradient has two components: chemical (ΔpH) + electrical (ΔΨ).",
+      "concepts": ["oxidative_phosphorylation", "chemiosmotic_theory", "protonmotive_force", "ATP_synthase", "electrochemical_gradient", "Mitchell"],
+      "page_ref": 29
+    },
+    {
+      "slide": 509,
+      "title": "Peter Mitchell — chemiosmotic theory (Nobel 1978)",
+      "content": "Peter Mitchell (1920–1992) formulated the chemiosmotic hypothesis in 1961. Previously, the field searched unsuccessfully for a 'high-energy intermediate' between ETC and ATP synthesis. Mitchell proposed instead that the intermediate is an electrochemical proton gradient. Received the Nobel Prize in Chemistry in 1978 'for his contribution to the understanding of biological energy transfer through the formulation of the chemiosmotic theory'.",
+      "concepts": ["Peter_Mitchell", "chemiosmotic_hypothesis", "Nobel_Prize_1978", "proton_gradient", "biological_energy_transfer"],
+      "page_ref": 30
+    },
+    {
+      "slide": 510,
+      "title": "Chemiosmotic theory — experimental predictions",
+      "content": "The chemiosmotic theory explains why: 1) Oxidative phosphorylation requires intact inner mitochondrial membranes. 2) The inner membrane is impermeable to H⁺, K⁺, OH⁻, Cl⁻ (free diffusion would destroy the gradient). 3) An electrochemical potential is measurable across the inner membrane. 4) Compounds that make the inner membrane permeable to protons ('uncouplers') dissipate the gradient → electron transport continues but ATP synthesis stops.",
+      "concepts": ["chemiosmotic_evidence", "membrane_impermeability", "uncouplers", "electrochemical_potential", "intact_membrane_requirement"],
+      "page_ref": 31
+    },
+    {
+      "slide": 511,
+      "title": "Proton gradient — quantitative energy",
+      "content": "Free energy of proton transport back to matrix: ΔG = 2.3RT[pH(in) − pH(out)] + ZFΔψ. Measured values in mitochondria: ΔpH = 0.75 (matrix more alkaline); Δψ = 0.168 V (matrix negative). ΔG per proton = 21.5 kJ/mol. For ATP synthesis (ΔG°'≈+30.5 kJ/mol), ~3–4 protons must be transported per ATP. Consistent with the 12 H⁺/NADH pumped → ~3 ATP/NADH.",
+      "concepts": ["proton_gradient_energy", "pH_gradient", "membrane_potential", "proton_per_ATP", "quantitative_chemiosmosis", "21_5_kJ_per_proton"],
+      "page_ref": 32
+    },
+    {
+      "slide": 512,
+      "title": "ATP synthase (Complex V) — F₁F₀ structure",
+      "content": "ATP synthase: 450 kDa total; two functional parts. F₀ (membrane-embedded): water-insoluble proton channel with ≥8 subunit types; rotor ring of c subunits conducts protons. F₁ (peripheral, matrix-facing): water-soluble; 5 subunit types (α₃β₃γδε); catalyzes ATP synthesis. F₁ alone can hydrolyze ATP (ATPase activity) but NOT synthesize it (requires proton gradient). The α₃β₃ hexamer surrounds the γ-subunit 'axle'.",
+      "concepts": ["ATP_synthase", "F1_F0_complex", "F0_proton_channel", "F1_catalytic_unit", "alpha_beta_subunits", "gamma_axle", "Complex_V"],
+      "page_ref": 33,
+      "has_key_figure": true
+    },
+    {
+      "slide": 513,
+      "title": "Binding change mechanism of ATP synthase",
+      "content": "F₁ uses the 'binding change mechanism' (Paul Boyer). The three αβ dimers cycle through three conformational states: L (loose binding — binds ADP + Pi loosely), T (tight binding — binds substrates tightly, spontaneously catalyzes ATP formation), O (open — releases ATP, very loose affinity). States interconvert in a cyclic manner driven by rotation of the γ-subunit.",
+      "concepts": ["binding_change_mechanism", "L_T_O_states", "Paul_Boyer", "ATP_synthesis_mechanism", "conformational_cycling", "beta_subunit_states"],
+      "page_ref": 34,
+      "has_key_figure": true
+    },
+    {
+      "slide": 514,
+      "title": "γ-Subunit rotation drives ATP synthesis",
+      "content": "Proton translocation through F₀ rotates the c-ring → rotates the γ-subunit (the 'cam') → drives the cyclic interconversion of L, T, O states in F₁. ~3 protons per rotation step per ATP synthesized. The system is a ROTARY MOLECULAR MOTOR: proton flow rotates the γ-subunit, which mechanically drives conformational changes in the catalytic sites. Directly visualized by Noji et al. (1997) attaching a fluorescent actin filament to the γ-subunit.",
+      "concepts": ["gamma_subunit_rotation", "rotary_motor", "c_ring_rotation", "3H_per_ATP", "mechanochemical_coupling", "Boyer_Mitchell"],
+      "page_ref": 35,
+      "has_key_figure": true
+    },
+    {
+      "slide": 516,
+      "title": "Movement of F₁ αβ-subunits during rotation",
+      "content": "The three αβ-subunit pairs of F₁ are arranged around the central γ-subunit. As γ rotates (driven by F₀ c-ring rotation), it sequentially contacts each β subunit and forces a conformational change. Side-view and top-down structural models show the asymmetric arrangement that makes the three β-subunits non-equivalent at any given moment — the basis of the cooperative binding change mechanism.",
+      "concepts": ["F1_rotation_diagram", "alpha_beta_asymmetry", "cooperative_mechanism", "structural_basis", "rotary_catalysis"],
+      "page_ref": 37,
+      "has_key_figure": true
+    },
+    {
+      "slide": 517,
+      "title": "Uncoupling — dissipating the proton gradient",
+      "content": "Uncouplers increase inner membrane permeability to protons → dissipate the proton gradient → electron transport continues (O₂ consumption increases) but ATP synthesis stops (protonmotive force wasted as heat). Uncouplers are lipophilic weak acids that cycle across the membrane in protonated and deprotonated forms (shuttle protons). Examples: 2,4-dinitrophenol (DNP); also the physiological uncoupler thermogenin (UCP1) in brown adipose tissue.",
+      "concepts": ["uncoupling", "uncoupler_mechanism", "2_4_dinitrophenol", "DNP", "proton_shuttle", "thermogenin", "UCP1", "brown_adipose"],
+      "page_ref": 38,
+      "has_key_figure": true
+    },
+    {
+      "slide": 518,
+      "title": "DNP uncoupler — weight loss and toxicity history",
+      "content": "DNP (2,4-dinitrophenol) was used as a weight-loss drug in the late 1920s. By uncoupling ETC from ATP synthesis, it causes increased respiration → heat production → fat burning. Results were initially 'striking'. However, without proper precautions, dosing was difficult to control → several patient fatalities reported in JAMA (1929) due to hyperthermia. Physicians were subsequently deterred. DNP continues to be misused illegally as a 'fat burner'.",
+      "concepts": ["DNP_weight_loss", "DNP_toxicity", "hyperthermia", "uncoupler_history", "dinitrophenol", "fat_burning"],
+      "page_ref": 39
+    }
+  ]
+}

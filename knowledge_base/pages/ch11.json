@@ -1,0 +1,198 @@
+{
+  "source": "ch11",
+  "file": "chapter 11_2018.pdf",
+  "title": "Introduction to Metabolism",
+  "notes": "page_ref = PDF page number (1-indexed) within this chapter's file. Slide numbers: slide = page_ref + 342. Page 1 (title) skipped.",
+  "slides": [
+    {
+      "slide": 344,
+      "title": "Overview of metabolism — catabolism and anabolism",
+      "content": "Metabolic principles are conserved across all organisms (common evolutionary origin + thermodynamic constraints). Major difference = energy source (autotrophic vs heterotrophic). Catabolism: degradation of complex nutrients → simple products; exergonic; conserves energy as ATP and NADPH. Anabolism: uses ATP and NADPH to drive biosynthesis of complex molecules from simple precursors (endergonic).",
+      "concepts": ["catabolism", "anabolism", "ATP", "NADPH", "autotroph", "heterotroph", "metabolic_energy"],
+      "page_ref": 2,
+      "has_key_figure": true
+    },
+    {
+      "slide": 345,
+      "title": "Metabolic pathways and convergence on acetyl-CoA",
+      "content": "A metabolic pathway = series of connected biochemical transformations. Striking feature of catabolism: diverse nutrients (carbohydrates, fats, amino acids) converge on a common intermediate — acetyl-CoA — which then enters the citric acid cycle. Reduced coenzymes FADH₂ and NADH pass electrons to O₂ via oxidative phosphorylation, generating ATP. Biosynthesis uses few simple precursors to make diverse products.",
+      "concepts": ["metabolic_pathway", "acetyl_CoA", "citric_acid_cycle", "oxidative_phosphorylation", "metabolic_convergence"],
+      "page_ref": 3,
+      "has_key_figure": true
+    },
+    {
+      "slide": 346,
+      "title": "Compartmentalization of metabolic pathways in eukaryotes",
+      "content": "Different pathways are localized in specific organelles: Mitochondrion: citric acid cycle, oxidative phosphorylation, β-oxidation of fatty acids, amino acid degradation. Cytosol: glycolysis, pentose phosphate pathway, fatty acid biosynthesis, gluconeogenesis, nucleotide biosynthesis. Lysosome: enzymatic digestion. Nucleus: DNA replication/transcription. Golgi: protein processing. Rough ER: membrane/secretory protein synthesis. Smooth ER: lipid biosynthesis.",
+      "concepts": ["metabolic_compartmentalization", "mitochondrion", "cytosol", "lysosome", "rough_ER", "smooth_ER", "organelle_function"],
+      "page_ref": 4,
+      "has_key_figure": true
+    },
+    {
+      "slide": 347,
+      "title": "Metabolite shuttling between compartments",
+      "content": "Compartmentalization requires transport of metabolites between organelles, since most polar/charged metabolites cannot cross the lipid bilayer freely. Example: ATP is generated in the mitochondrial matrix but used primarily in the cytosol → ATP/ADP translocase shuttles ATP out and ADP in. Many specialized shuttle systems exist (e.g. malate-aspartate shuttle for NADH).",
+      "concepts": ["metabolite_shuttling", "ATP_ADP_translocase", "mitochondrial_transport", "membrane_impermeability", "malate_aspartate_shuttle"],
+      "page_ref": 5,
+      "has_key_figure": true
+    },
+    {
+      "slide": 348,
+      "title": "Tissue specialization and isozymes",
+      "content": "In multicellular organisms, compartmentalization extends to whole tissues/organs. Example: liver is largely responsible for gluconeogenesis (glucose biosynthesis from non-carbohydrate precursors). Isozymes: enzymes that catalyze the same reaction but are encoded by different genes, have different kinetic/regulatory properties, and are expressed in different tissues (e.g. LDH in skeletal muscle vs. heart muscle).",
+      "concepts": ["tissue_specialization", "gluconeogenesis", "isozymes", "LDH", "lactate_dehydrogenase", "liver"],
+      "page_ref": 6
+    },
+    {
+      "slide": 349,
+      "title": "Metabolic flux — directionality and committed steps",
+      "content": "Metabolic pathways are effectively irreversible: a highly exergonic step (ΔG << 0) makes the pathway unidirectional. Every pathway has a committed step — an early, irreversible step that commits the molecule to that specific pathway. Catabolic and anabolic pathways are not simply reversals of each other: energy input is required for biosynthetic routes, necessitating different enzymes at key steps.",
+      "concepts": ["metabolic_flux", "irreversible_reaction", "committed_step", "pathway_directionality", "catabolism_vs_anabolism"],
+      "page_ref": 7
+    },
+    {
+      "slide": 350,
+      "title": "Control of metabolic flux — allosteric regulation",
+      "content": "Net flux through a pathway is controlled by the rate-limiting step (often the committed step). Regulatory mechanisms: 1) Allosteric control — an end product inhibits an early enzyme in its own biosynthetic pathway ('negative feedback'). Allosteric effectors bind at sites distinct from the active site and change enzyme activity without covalent modification.",
+      "concepts": ["metabolic_flux_control", "rate_limiting_step", "allosteric_control", "negative_feedback", "allosteric_effector", "feedback_inhibition"],
+      "page_ref": 8,
+      "has_key_figure": true
+    },
+    {
+      "slide": 351,
+      "title": "Control of metabolic flux — covalent modification (phosphorylation)",
+      "content": "2) Covalent modification: reversible phosphorylation of specific serine/threonine/tyrosine residues by protein kinases (using ATP) can activate or inactivate enzymes. Phosphatases remove the phosphate group. This interconversion system allows rapid, amplifiable regulation of metabolic enzymes in response to signals such as hormones.",
+      "concepts": ["covalent_modification", "protein_phosphorylation", "kinase", "phosphatase", "enzyme_regulation", "signal_transduction"],
+      "page_ref": 9,
+      "has_key_figure": true
+    },
+    {
+      "slide": 352,
+      "title": "Control of metabolic flux — substrate cycles and genetic control",
+      "content": "3) Substrate cycles: forward and reverse reactions are catalyzed by DIFFERENT enzymes → the two enzymes can be independently regulated → very fine-grained flux control. 4) Genetic control: enzyme concentrations vary via changes in gene transcription and translation. This long-term regulation (hours–days) is slower than allosteric/covalent mechanisms (seconds–minutes).",
+      "concepts": ["substrate_cycle", "genetic_regulation", "transcription_regulation", "short_term_vs_long_term_regulation", "flux_fine_tuning"],
+      "page_ref": 10,
+      "has_key_figure": true
+    },
+    {
+      "slide": 353,
+      "title": "ATP — structure and high-energy compound concept",
+      "content": "Complete oxidation of glucose releases ~2850 kcal/mol; of palmitate ~9781 kcal/mol. This energy is stored in small packages: 'high-energy compounds'. Most important = ATP (adenosine triphosphate). Structure: adenine + ribose (= adenosine) + 3 phosphates connected by phosphoanhydride bonds (α-β and β-γ) and a phosphoester bond (at ribose 5'-OH).",
+      "concepts": ["ATP", "adenosine_triphosphate", "phosphoanhydride", "high_energy_compound", "energy_storage"],
+      "page_ref": 11,
+      "has_key_figure": true
+    },
+    {
+      "slide": 354,
+      "title": "Standard free energies of phosphate hydrolysis",
+      "content": "ΔG°' of hydrolysis (kJ/mol): PEP −61.9; 1,3-BPG −49.4; acetyl-phosphate −43.1; phosphocreatine −43.1; PPi −33.5; ATP→AMP+PPi −32.2; ATP→ADP+Pi −30.5; glucose-1-P −20.9; fructose-6-P −13.8; glucose-6-P −13.8; glycerol-3-P −9.2. ATP ranks in the middle → it can both donate phosphate to compounds with lower transfer potential AND receive phosphate from compounds with higher potential.",
+      "concepts": ["phosphoryl_transfer_potential", "PEP", "1_3_BPG", "phosphocreatine", "ATP_hydrolysis_energy", "high_energy_compounds_table"],
+      "page_ref": 12,
+      "has_key_figure": true
+    },
+    {
+      "slide": 355,
+      "title": "Why ATP is a high-energy compound",
+      "content": "Three reasons why ATP hydrolysis is strongly exergonic: 1) Competing resonance: in the anhydride, two electron-withdrawing oxygens compete for the bridging oxygen's p-electrons; products have independent resonance stabilization. 2) Electrostatic repulsion: negatively charged oxygens are destabilized next to each other in the anhydride. 3) Differential solvation: hydrolysis products have greater solvation energy (more stabilized by water) than the anhydride.",
+      "concepts": ["ATP_high_energy_reason", "competing_resonance", "electrostatic_repulsion", "solvation_energy", "phosphoanhydride"],
+      "page_ref": 13,
+      "has_key_figure": true
+    },
+    {
+      "slide": 356,
+      "title": "Coupled reactions — thermodynamic principle",
+      "content": "An endergonic reaction (ΔG₁>0) can be driven by coupling to an exergonic reaction (ΔG₂<0) if they share a common intermediate (product D of reaction 1 is substrate of reaction 2). The highly exergonic reaction 2 removes D from equilibrium → pulls reaction 1 forward. Valid as long as ΔGtotal = ΔG₁ + ΔG₂ < 0.",
+      "concepts": ["coupled_reactions", "thermodynamic_coupling", "common_intermediate", "reaction_coupling", "delta_G"],
+      "page_ref": 14
+    },
+    {
+      "slide": 357,
+      "title": "Coupled reactions — glucose phosphorylation example",
+      "content": "Example 1: Direct phosphorylation: Pi + glucose → glucose-6-P + H₂O (ΔG₁=+13.8 kJ/mol, endergonic). ATP hydrolysis: ATP + H₂O → ADP + Pi (ΔG₂=−30.5 kJ/mol). Coupled: ATP + glucose → ADP + glucose-6-P (ΔG=−16.7 kJ/mol, overall exergonic). The phosphoryl group is transferred directly — water is NOT an intermediate.",
+      "concepts": ["glucose_phosphorylation", "hexokinase", "ATP_coupling", "glucose_6_phosphate", "direct_phosphoryl_transfer"],
+      "page_ref": 15
+    },
+    {
+      "slide": 358,
+      "title": "Coupled reactions — PEP to ATP example",
+      "content": "Example 2: PEP + H₂O → pyruvate + Pi (ΔG₁=−61.9 kJ/mol). ADP + Pi → ATP + H₂O (ΔG₂=+30.5 kJ/mol). Coupled: ADP + PEP → ATP + pyruvate (ΔG=−31.4 kJ/mol). PEP's higher phosphoryl transfer potential (−61.9) vs ATP (−30.5) drives ATP synthesis from ADP. Catalyzed by pyruvate kinase.",
+      "concepts": ["PEP", "pyruvate_kinase", "substrate_level_phosphorylation", "phosphoenolpyruvate", "ATP_synthesis"],
+      "page_ref": 16
+    },
+    {
+      "slide": 359,
+      "title": "Additional coupling — ATP cleavage to AMP + PPi",
+      "content": "Some reactions require even more free energy than ATP→ADP+Pi provides. In these cases, ATP is cleaved to AMP + pyrophosphate (PPi) → providing ΔG of −32.2 kJ/mol from both anhydride bonds. PPi is immediately hydrolyzed by inorganic pyrophosphatase (ΔG=−33.5 kJ/mol) → drives the equilibrium forward. Example: aminoacyl-tRNA synthetase (amino acid activation for translation).",
+      "concepts": ["ATP_to_AMP_PPi", "pyrophosphatase", "aminoacyl_tRNA_synthetase", "double_bond_coupling", "reaction_driving_force"],
+      "page_ref": 17,
+      "has_key_figure": true
+    },
+    {
+      "slide": 360,
+      "title": "Regeneration of ATP — three mechanisms",
+      "content": "ATP is consumed at ~1.5 kg/hour at rest. Three ways to regenerate ATP: 1) Substrate-level phosphorylation: phosphoryl group transferred from a substrate with higher transfer potential (e.g. PEP → pyruvate kinase). 2) Oxidative phosphorylation: transmembrane proton gradient (generated by electron transport chain) drives ATP synthase. 3) Photophosphorylation: light energy in photosynthesis drives ATP synthesis.",
+      "concepts": ["ATP_regeneration", "substrate_level_phosphorylation", "oxidative_phosphorylation", "photophosphorylation", "electron_transport_chain"],
+      "page_ref": 18
+    },
+    {
+      "slide": 361,
+      "title": "Acylphosphates and phosphoguanidines — higher energy than ATP",
+      "content": "Acylphosphates (mixed phosphoric-carboxylic anhydrides, e.g. 1,3-BPG, acetyl phosphate) and phosphoguanidines (e.g. phosphocreatine, phosphoarginine) have even more negative ΔG of hydrolysis than ATP due to greater competing resonance and differential solvation effects. These compounds have higher phosphoryl group-transfer potential and can phosphorylate ADP to ATP.",
+      "concepts": ["acylphosphates", "phosphoguanidines", "phosphocreatine", "phosphoarginine", "1_3_BPG", "high_transfer_potential"],
+      "page_ref": 19,
+      "has_key_figure": true
+    },
+    {
+      "slide": 362,
+      "title": "Phosphocreatine — ATP buffer in muscle and nerve",
+      "content": "Phosphocreatine is a high-energy phosphate reservoir in tissues with high ATP turnover (muscle, nerve). Creatine kinase: ATP + creatine ⇌ phosphocreatine + ADP (ΔG°=+12.6 kJ/mol, but operates near equilibrium in vivo). At rest: ATP abundant → phosphocreatine synthesized. During intense activity: ATP demand high → phosphocreatine donates phosphate → ATP regenerated instantly. Phosphocreatine is the fastest ATP buffer.",
+      "concepts": ["phosphocreatine", "creatine_kinase", "ATP_buffer", "muscle_energy", "near_equilibrium"],
+      "page_ref": 20
+    },
+    {
+      "slide": 363,
+      "title": "High-energy thioesters — acetyl-CoA",
+      "content": "Acetyl-CoA = pantothenic acid + β-mercaptoethylamine + adenosine-3'-phosphate + acetyl group. Thioester hydrolysis ΔG=−31.5 kJ/mol (more exergonic than ATP). Reason: thioesters have less resonance stabilization than oxygen esters (poor overlap of S 3p orbital with C 2p orbital) → carbonyl carbon more electrophilic → more reactive. In citric acid cycle, thioester hydrolysis drives GTP synthesis.",
+      "concepts": ["thioester", "acetyl_CoA", "coenzyme_A", "thioester_energy", "resonance_stabilization", "GTP_synthesis"],
+      "page_ref": 21,
+      "has_key_figure": true
+    },
+    {
+      "slide": 364,
+      "title": "Thioester reactivity — organic chemistry basis",
+      "content": "A thioester: ester where leaving group is a thiol (R-S-) instead of alcohol (R-O-). Thioesters hydrolyze at similar rates as O-esters but are far more reactive toward N- and C-nucleophiles. Reason: sulfur's 3p orbital overlaps poorly with C 2p → less electron donation to carbonyl → carbonyl carbon more electrophilic. This makes thioesters 'activated carboxylic acids' — critical in biosynthesis (acyl transfer reactions).",
+      "concepts": ["thioester_reactivity", "nucleophilic_acyl_substitution", "carbonyl_electrophilicity", "sulfur_orbital", "activated_carboxylic_acid"],
+      "page_ref": 22
+    },
+    {
+      "slide": 365,
+      "title": "Oxidation-reduction reactions in metabolism — overview",
+      "content": "All metabolic fuels are ultimately oxidized to CO₂; electrons are transferred to O₂ (→ H₂O). Electron transport creates a transmembrane proton gradient → drives ATP synthesis via oxidative phosphorylation. Redox reactions provide most free energy in living organisms. All redox reactions are mediated by redox cofactors (FAD, NAD) or metal ion-containing cofactors (Fe, Cu, Mo).",
+      "concepts": ["oxidation_reduction", "electron_transport", "proton_gradient", "redox_cofactors", "oxidative_phosphorylation_overview"],
+      "page_ref": 23
+    },
+    {
+      "slide": 366,
+      "title": "Electrochemical cells and redox potentials",
+      "content": "Any redox reaction can be split into two half-reactions (oxidative + reductive). The two half-cells can be physically separated and connected; electron flow between them creates a measurable voltage. Standard reduction potential E°' (at pH 7) measures the tendency to accept electrons. More positive E°' = stronger oxidant (higher affinity for electrons).",
+      "concepts": ["electrochemical_cell", "half_reaction", "reduction_potential", "standard_potential", "voltage", "electron_flow"],
+      "page_ref": 24,
+      "has_key_figure": true
+    },
+    {
+      "slide": 367,
+      "title": "Nernst equation — relating ΔG to redox potential",
+      "content": "Free energy of redox process: ΔG = ΔG° + RT ln([Ared][Box^n+]/[Bred][Aox^n+]). Under reversible conditions: ΔG = −nFE (F = Faraday = 96,485 J V⁻¹ mol⁻¹; n = electrons transferred). Nernst equation: ΔE = ΔE° − (RT/nF) × ln([Ared][Box^n+]/[Bred][Aox^n+]). At standard conditions: ΔG° = −nFΔE°.",
+      "concepts": ["Nernst_equation", "Faraday_constant", "delta_G_redox", "standard_reduction_potential", "electrochemistry"],
+      "page_ref": 25
+    },
+    {
+      "slide": 368,
+      "title": "Biochemically important redox couples — reduction potentials",
+      "content": "Key redox couples and their E°' (V, at pH 7): O₂/H₂O (+0.82), NAD+/NADH (−0.32), FAD/FADH₂ (~−0.18), fumarate/succinate (+0.03), pyruvate/lactate (−0.19). Couples with more negative E°' are good reductants (electrons flow spontaneously from negative to positive potential). The mitochondrial electron transport chain exploits this gradient from NADH (−0.32 V) to O₂ (+0.82 V) to generate ATP.",
+      "concepts": ["reduction_potential_table", "NADH_potential", "FAD_potential", "electron_transport_chain", "free_energy_from_electrons", "mitochondrial_ETC"],
+      "page_ref": 26,
+      "has_key_figure": true
+    }
+  ]
+}

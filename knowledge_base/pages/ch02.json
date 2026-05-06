@@ -1,0 +1,244 @@
+{
+  "source": "ch02",
+  "file": "chapter 2_2018.pdf",
+  "title": "Proteins: Amino acids and primary structure",
+  "notes": "page_ref = PDF page number (1-indexed) within this chapter's file. Formula: pdf_page = slide_number - 34. has_key_figure = true means Claude should consider calling get_page_image to show the student the original structural diagram.",
+  "slides": [
+    {
+      "slide": 36,
+      "title": "Structure of alpha-amino acids",
+      "content": "All amino acids found in proteins are alpha-amino acids: central alpha-carbon bonded to amino group (NH2), carboxyl group (COOH), H, and side chain (R). The difference between alpha-amino acids is the side chain only. Leucine (C6H13O2N) is aliphatic/non-aromatic with an isobutyryl side chain. Tyrosine (C9H11O3N) is aromatic with a hydroxyphenyl side chain.",
+      "concepts": ["amino_acids", "alpha_carbon", "side_chain", "aliphatic", "aromatic"],
+      "page_ref": 2,
+      "has_key_figure": true
+    },
+    {
+      "slide": 38,
+      "title": "The polypeptide chain and 20 standard amino acids",
+      "content": "The list of 20 standard amino acids was completed in 1935. Hofmeister and Emil Fischer proposed that proteins are chains of amino acids joined by bonds between amino and carboxyl groups → polypeptide chain. 21st amino acid: selenocysteine (selenium can replace sulfur). 22nd: pyrrolysine. Peptide = 2-50 amino acids, simple/short chain. Protein = 50+ amino acids, has 3D structure (secondary/tertiary/quaternary).",
+      "concepts": ["amino_acids", "polypeptide", "peptide", "protein", "selenocysteine", "pyrrolysine", "protein_structure"],
+      "page_ref": 4
+    },
+    {
+      "slide": 39,
+      "title": "20 amino acids: 1-letter and 3-letter codes",
+      "content": "EXAM QUESTION (Prüfungsfrage): Must know 3-letter code, 1-letter code, and side chain for all 20. Complete list: Alanine (Ala, A), Arginine (Arg, R), Asparagine (Asn, N), Aspartic acid (Asp, D), Cysteine (Cys, C), Glutamine (Gln, Q), Glutamic acid (Glu, E), Glycine (Gly, G), Histidine (His, H), Isoleucine (Ile, I), Leucine (Leu, L), Lysine (Lys, K), Methionine (Met, M), Phenylalanine (Phe, F), Proline (Pro, P), Serine (Ser, S), Threonine (Thr, T), Tryptophan (Trp, W), Tyrosine (Tyr, Y), Valine (Val, V).",
+      "concepts": ["amino_acid_codes", "one_letter_code", "three_letter_code", "20_amino_acids"],
+      "page_ref": 5,
+      "has_key_figure": true
+    },
+    {
+      "slide": 40,
+      "title": "Common structural features - L-configuration and chirality",
+      "content": "All 20 amino acids in proteins are alpha-amino acids. The alpha-carbon (except glycine) carries 4 different substituents → chiral center (stereoisomers/enantiomers). All amino acids in proteins have the L-configuration. D-amino acids do NOT occur in proteins but are found in other macromolecular structures such as the murein (peptidoglycan) cell wall of bacteria.",
+      "concepts": ["L_configuration", "chirality", "enantiomers", "D_amino_acids", "stereoisomers", "cell_wall"],
+      "page_ref": 6,
+      "has_key_figure": true
+    },
+    {
+      "slide": 41,
+      "title": "Absolute configuration - CIP system (R/S)",
+      "content": "Absolute configuration determined by Cahn-Ingold-Prelog (CIP) system: substituents ranked by atomic number. Priority order: SH > OH > NH2 > COOH > CHO > CH2OH > C6H5 > CH3 > 2H > 1H. Counterclockwise order = S-configuration (sinistrus = left). Clockwise order = R-configuration (rectus = right). For amino acids: L-configuration = S; D-configuration = R (for most amino acids). All amino acids are chiral EXCEPT glycine.",
+      "concepts": ["CIP_system", "R_S_configuration", "chirality", "glycine", "stereochemistry"],
+      "page_ref": 7,
+      "has_key_figure": true
+    },
+    {
+      "slide": 42,
+      "title": "Classification of amino acids into 5 groups",
+      "content": "Amino acids classified by side chain properties into 5 groups: (1) Nonpolar, aliphatic (hydrophobic): Ala, Val, Leu, Ile, Met, Pro, Gly. (2) Aromatic (planar hydrophobic): Phe, Tyr, Trp. (3) Polar, uncharged: Ser, Thr, Cys, Asn, Gln. (4) Positively charged (basic): Arg, Lys, His. (5) Negatively charged (acidic): Asp, Glu.",
+      "concepts": ["amino_acid_classification", "nonpolar_aliphatic", "aromatic_amino_acids", "polar_uncharged", "positively_charged", "negatively_charged", "side_chain_properties"],
+      "page_ref": 8
+    },
+    {
+      "slide": 43,
+      "title": "Glycine - the only achiral amino acid",
+      "content": "Glycine (Gly, G) is the smallest and only achiral standard amino acid. Its side chain = H, so the alpha-carbon has 2 hydrogen groups → no stereochemistry possible. No L or D configuration.",
+      "concepts": ["glycine", "achiral", "smallest_amino_acid"],
+      "page_ref": 9,
+      "has_key_figure": true
+    },
+    {
+      "slide": 44,
+      "title": "Apolar (hydrophobic) aliphatic amino acids",
+      "content": "5 nonpolar aliphatic amino acids (hydrophobic): Alanine (Ala, A) — methyl side chain. Valine (Val, V) — isopropyl side chain. Leucine (Leu, L) — isobutyryl side chain. Isoleucine (Ile, I) — isobutyryl side chain (structural isomer of Leu; different branching). Proline (Pro, P) — ring-like structure (pyrrolidine ring, nitrogen is part of ring). Methionine also belongs to this group (sulfur-containing but apolar).",
+      "concepts": ["alanine", "valine", "leucine", "isoleucine", "proline", "hydrophobic_amino_acids", "nonpolar_aliphatic"],
+      "page_ref": 10,
+      "has_key_figure": true
+    },
+    {
+      "slide": 45,
+      "title": "Aromatic (planar hydrophobic) amino acids",
+      "content": "3 aromatic amino acids: Phenylalanine (Phe, F) — benzyl moiety attached to alpha-C (phenyl ring + CH2). Tyrosine (Tyr, Y) — hydroxyl group (OH) in para position of benzyl moiety; the OH can form H-bonds. Tryptophan (Trp, W) — indole system attached to alpha-C: benzene ring + pyrrole ring (containing N); biggest of all amino acids.",
+      "concepts": ["phenylalanine", "tyrosine", "tryptophan", "aromatic_amino_acids", "indole", "benzyl"],
+      "page_ref": 11,
+      "has_key_figure": true
+    },
+    {
+      "slide": 46,
+      "title": "Polar uncharged amino acids - Serine and Threonine",
+      "content": "Serine (Ser, S): hydroxymethyl side chain (-CH2-OH); polar due to -OH group. Threonine (Thr, T): has a beta-carbon with OH group (-CHOH-CH3); also polar uncharged. Both have hydroxylated side chains capable of hydrogen bonding. Serine is important as nucleophile in enzyme active sites (e.g., serine protease catalytic triad).",
+      "concepts": ["serine", "threonine", "polar_uncharged", "hydroxyl_group", "hydrogen_bonding"],
+      "page_ref": 12,
+      "has_key_figure": true
+    },
+    {
+      "slide": 47,
+      "title": "Polar uncharged - Asparagine and Glutamine",
+      "content": "Asparagine (Asn, N): amide derivative of aspartate; side chain is -CH2-CO-NH2. Glutamine (Gln, Q): amide derivative of glutamate; side chain is -CH2-CH2-CO-NH2. Both are uncharged amide-containing derivatives of the acidic amino acids Asp and Glu.",
+      "concepts": ["asparagine", "glutamine", "polar_uncharged", "amide_group"],
+      "page_ref": 13,
+      "has_key_figure": true
+    },
+    {
+      "slide": 48,
+      "title": "Positively charged amino acids",
+      "content": "3 positively charged (basic) amino acids: Lysine (Lys, K) — long side chain with terminal amino group (-NH3+); pKa of side chain ~10.8. Arginine (Arg, R) — guanidino group (-NH-C(=NH)-NH2), most basic of all amino acids; pKa ~12.48. Histidine (His, H) — imidazole ring in side chain; at physiological pH can be protonated or not (pKa ~6.04); imidazole acts as both acid AND base (can accept or donate protons) → important in enzyme catalysis.",
+      "concepts": ["lysine", "arginine", "histidine", "positively_charged", "imidazole", "guanidino", "enzyme_catalysis", "pKa"],
+      "page_ref": 14,
+      "has_key_figure": true
+    },
+    {
+      "slide": 49,
+      "title": "Acidic (negatively charged) amino acids",
+      "content": "2 negatively charged amino acids: Aspartic acid (Asp, D) — carboxyl group (-CH2-COO-) in side chain; pKa of side chain ~3.86. Glutamic acid (Glu, E) — carboxyl group (-CH2-CH2-COO-) in side chain; pKa ~4.25. Both are acidic (carry negative charge at physiological pH) and support catalysis in enzyme active sites (EXAM NOTE).",
+      "concepts": ["aspartic_acid", "glutamic_acid", "negatively_charged", "carboxyl_group", "enzyme_catalysis", "acidic_amino_acids"],
+      "page_ref": 15,
+      "has_key_figure": true
+    },
+    {
+      "slide": 50,
+      "title": "Sulfur-containing amino acids - Methionine and Cysteine",
+      "content": "Methionine (Met, M): sulfur atom buried in interior of hydrocarbon side chain (-CH2-CH2-S-CH3); nonpolar. Cysteine (Cys, C): reactive thiol group (-CH2-SH) exposed; easily oxidizable. Thiol groups of two cysteines can be oxidized to form a disulfide bond: 2 Cys → Cystine (C-S-S-C) + 2H+ + 2e-. Disulfide bonds are reversible (oxidation/reduction). Cysteine is a derivative of serine.",
+      "concepts": ["methionine", "cysteine", "thiol_group", "disulfide_bond", "cystine", "sulfur_containing", "redox_chemistry"],
+      "page_ref": 16,
+      "has_key_figure": true
+    },
+    {
+      "slide": 51,
+      "title": "Disulfide bridge stabilizes protein structure",
+      "content": "Two cysteine residues in a polypeptide chain can form an intrachain (intramolecular) disulfide bridge (covalent S-S bond). Example shown: intrachain disulfide bridge in a polypeptide between Cys residues far apart in sequence. Disulfide bridges provide additional stability to protein 3D structure.",
+      "concepts": ["disulfide_bridge", "protein_stability", "cysteine", "intrachain_disulfide", "protein_structure"],
+      "page_ref": 17,
+      "has_key_figure": true
+    },
+    {
+      "slide": 52,
+      "title": "Insulin - example of disulfide bridges",
+      "content": "Insulin: 51 amino acids; two polypeptide chains: A-chain (21 AA) + B-chain (30 AA). Structure maintained by: 1 intrachain disulfide bridge (within A-chain, intramolecular). 2 interchain disulfide bridges (between A- and B-chain, intermolecular). If these disulfide bridges are broken, insulin loses its biological function. Key sequences: A-chain: Gly-Ile-Val-Glu-Gln-Cys-Cys-Thr-Ser-Ile-Cys-...; B-chain: Phe-Val-Asn-Gln-His-Leu-Cys-...",
+      "concepts": ["insulin", "disulfide_bridge", "interchain_disulfide", "intrachain_disulfide", "peptide_hormone", "protein_function"],
+      "page_ref": 18,
+      "has_key_figure": true
+    },
+    {
+      "slide": 53,
+      "title": "Keratin - disulfide bonds in hair structure",
+      "content": "Hair is made up of keratin protein, which contains an unusually large number of cysteine residues (~8%). These cysteines form many disulfide bonds to maintain the 3D structure. Curly hair: random disulfide bonds in coiled keratin. Straight hair: parallel aligned disulfide bonds. Reversible reduction and re-oxidation can change the shape of keratin ('permanent' wave or hair-straightening).",
+      "concepts": ["keratin", "disulfide_bond", "cysteine", "protein_structure", "hair"],
+      "page_ref": 19,
+      "has_key_figure": true
+    },
+    {
+      "slide": 54,
+      "title": "Glutathione - key antioxidant tripeptide",
+      "content": "Glutathione (GSH) is a tripeptide: γ-glutamyl-cysteine-glycine (unusual γ-peptide bond at N-terminal Glu). Function: detoxification of reactive oxygen species (ROS) in cells; first line of defense in immune system. ROS: O3, NO-, H2O2, O2- (superoxide, OH-) — produced by innate immune system, cause damage to pathogens. Glutathione reduces oxidizing agents → forms disulfide bond (oxidized glutathione, GSSG). Reaction: 2 GSH → GSSG + 2H+ + 2e-.",
+      "concepts": ["glutathione", "ROS", "reactive_oxygen_species", "antioxidant", "tripeptide", "gamma_peptide_bond", "immune_system", "detoxification"],
+      "page_ref": 20,
+      "has_key_figure": true
+    },
+    {
+      "slide": 55,
+      "title": "Hydropathy index of amino acids",
+      "content": "Hydropathy index combines hydrophobicity and hydrophilicity; measures tendency of an amino acid to seek an aqueous environment. Most hydrophobic: Isoleucine (+4.5), Valine (+4.2), Leucine (+3.8), Phenylalanine (+2.8), Cysteine (+2.5). Near zero: Glycine (-0.4). Most hydrophilic (seek water): Arginine (-4.5), Lysine (-3.9), Aspartate/Glutamate/Asparagine/Glutamine (-3.5). Important for predicting membrane-spanning regions in proteins.",
+      "concepts": ["hydropathy_index", "hydrophobicity", "hydrophilicity", "amino_acid_properties", "membrane_proteins"],
+      "page_ref": 21
+    },
+    {
+      "slide": 56,
+      "title": "Acid-base properties - zwitterion and isoelectric point",
+      "content": "Amino acids exist as zwitterions at physiological pH: simultaneous positive (NH3+) and negative (COO-) charge → net charge = 0 (doesn't move in electrical field). The pH at which the net charge = 0 is the isoelectric point (pI). For amino acids without ionizable side chain: pI = [pKa(COOH) + pKa(NH2)] / 2. Glycine example: pKa1(COOH)=2.34, pKa2(NH2)=9.60 → pI=5.97. At pH < pI: amino acid positively charged. At pH > pI: amino acid negatively charged.",
+      "concepts": ["zwitterion", "isoelectric_point", "pI", "pKa", "acid_base_chemistry", "amino_acid_charge"],
+      "page_ref": 22,
+      "has_key_figure": true
+    },
+    {
+      "slide": 57,
+      "title": "pI calculation for amino acids with ionizable side chains",
+      "content": "For amino acids with ionizable side chains: pI is calculated from the two pKa values bracketing the zwitterionic (net zero charge) form. Aspartic acid: pI = (pKa1 + pKa2)/2 = (2.1 + 3.86)/2 ≈ 3.0 (negative side chain shifts pI to acidic). Lysine: pI = (pKa2 + pKa3)/2 = (8.95 + 10.8)/2 = 9.74 (positive side chain shifts pI to basic). General rule: acidic amino acids pI ~3; basic amino acids pI ~9-10; others pI ~5-6.",
+      "concepts": ["isoelectric_point", "pI_calculation", "ionizable_side_chains", "aspartate", "lysine", "pKa"],
+      "page_ref": 23,
+      "has_key_figure": true
+    },
+    {
+      "slide": 58,
+      "title": "pKa values of all 20 amino acids",
+      "content": "All amino acids: pKa(COOH) ≈ 1.7-2.6; pKa(NH2) ≈ 8.8-10.8. Ionizable side chains: Arg (guanidino) pKa=12.48; Lys (amino) pKa=10.8; Tyr (phenol) pKa=10.07; Cys (thiol) pKa=8.33; His (imidazole) pKa=6.04; Glu (carboxyl) pKa=4.25; Asp (carboxyl) pKa=3.86. Carboxylate side chains have higher pKa (~4) than the alpha-carboxyl (~2); amino groups ~9-10.",
+      "concepts": ["pKa_values", "amino_acids", "ionizable_side_chains", "histidine_imidazole", "acid_base_chemistry"],
+      "page_ref": 24,
+      "has_key_figure": true
+    },
+    {
+      "slide": 59,
+      "title": "Post-translational modifications",
+      "content": "Some amino acids undergo post-translational modifications (PTMs) after protein synthesis: (1) 4-Hydroxyproline and 5-Hydroxylysine: found in collagen (most abundant protein in mammals; connective tissue, extracellular); highly substituted with hydroxyl groups. (2) γ-Carboxyglutamate: found in blood clotting proteins; extra carboxylate group only formed when needed for coagulation. Other PTMs: phosphorylation (on Ser/Thr/Tyr), acetylation, methylation, glycosylation.",
+      "concepts": ["post_translational_modification", "hydroxyproline", "hydroxylysine", "collagen", "gamma_carboxyglutamate", "blood_clotting", "phosphorylation", "glycosylation"],
+      "page_ref": 25,
+      "has_key_figure": true
+    },
+    {
+      "slide": 60,
+      "title": "Non-standard amino acids (not found in proteins)",
+      "content": "Non-standard amino acids are not incorporated into proteins but serve as metabolic intermediates: Ornithine: similar to lysine but with one fewer CH2 group; important intermediate in urea cycle (nitrogen metabolism). Citrulline: guanidino-like side chain with urea group; important intermediate in urea cycle. Thyroxine: iodine-containing thyroid hormone (derived from tyrosine); 4 iodine atoms on biphenyl ether structure; generally stimulates vertebrate metabolism (甲状腺素).",
+      "concepts": ["ornithine", "citrulline", "thyroxine", "urea_cycle", "non_standard_amino_acids", "thyroid_hormone", "nitrogen_metabolism"],
+      "page_ref": 26,
+      "has_key_figure": true
+    },
+    {
+      "slide": 62,
+      "title": "Formation of the peptide bond",
+      "content": "Peptide bond = amide bond formed by condensation reaction between carboxyl group of one amino acid and amino group of next → -H2O released. Resulting bond: -CO-NH- (amide/peptide bond). The polypeptide has: N-terminus (free amino group, +H3N-) at one end; C-terminus (free carboxylate, -COO-) at other end. Chain direction: written N→C. Each amino acid unit in the chain is called a residue.",
+      "concepts": ["peptide_bond", "condensation_reaction", "N_terminus", "C_terminus", "polypeptide", "amide_bond"],
+      "page_ref": 28,
+      "has_key_figure": true
+    },
+    {
+      "slide": 63,
+      "title": "Partial double bond character of the peptide bond",
+      "content": "Due to resonance interaction, the peptide bond (C-N) has partial double-bond character (~40%). This makes the peptide bond rigid and planar: the 6 atoms of the peptide group (Cα-CO-NH-Cα) are coplanar. Rotation is restricted around the C-N bond but freely rotates around N-Cα (phi angle) and Cα-C (psi angle).",
+      "concepts": ["peptide_bond", "resonance", "double_bond_character", "planar_structure", "protein_structure", "phi_psi_angles"],
+      "page_ref": 29,
+      "has_key_figure": true
+    },
+    {
+      "slide": 64,
+      "title": "Trans conformation of peptide bond",
+      "content": "Peptide groups preferentially adopt the trans conformation: side chains (R groups) point in opposite directions to minimize steric hindrance. Bond lengths in peptide bond region: C-N = 1.32 Å (between single 1.46 Å and double 1.27 Å — confirms partial double bond character). Bond angles: ~120° around C of C=O, ~116° at N. The trans conformation is energetically favored (~1000:1 ratio) except for proline (which can form cis).",
+      "concepts": ["trans_conformation", "peptide_bond_geometry", "steric_hindrance", "bond_length", "proline"],
+      "page_ref": 30,
+      "has_key_figure": true
+    },
+    {
+      "slide": 65,
+      "title": "Aspartame - a synthetic dipeptide sweetener",
+      "content": "Aspartame (NutraSweet) is a synthetic dipeptide: L-aspartate + L-phenylalanine methyl ester. About 200× sweeter than sucrose. Properties dependent on stereochemistry: D-amino acid substitution makes it bitter not sweet. Ethyl ester version is not sweet. Medical relevance: PKU (Phenylketonuria) patients cannot metabolize phenylalanine → must avoid aspartame and get phenylalanine-free diet.",
+      "concepts": ["aspartame", "dipeptide", "sweetener", "phenylketonuria_PKU", "stereochemistry", "phenylalanine", "aspartate"],
+      "page_ref": 31,
+      "has_key_figure": true
+    },
+    {
+      "slide": 66,
+      "title": "Biologically active small peptides",
+      "content": "Enkephalins (endogenous morphins/endorphins): pentapeptides for pain control. Leucine enkephalin: Tyr-Gly-Gly-Phe-Leu. Methionine enkephalin: Tyr-Gly-Gly-Phe-Met. Peptide hormones (nonapeptides): Bradykinin (Arg-Pro-Pro-Gly-Phe-Ser-Pro-Phe-Arg) — inhibits tissue inflammation. Vasopressin (Cys-Tyr-Phe-Gln-Asn-Cys-Pro-Arg-Gly-NH2) — controls blood pressure; intrachain disulfide bridge. Oxytocin (Cys-Tyr-Ile-Gln-Asn-Cys-Pro-Leu-Gly-NH2) — induces labor, stimulates milk production; intrachain disulfide bridge.",
+      "concepts": ["enkephalins", "endorphins", "pain_control", "bradykinin", "vasopressin", "oxytocin", "peptide_hormones", "disulfide_bridge", "small_peptides"],
+      "page_ref": 32
+    },
+    {
+      "slide": 72,
+      "title": "Four levels of protein structure",
+      "content": "Protein structure has 4 hierarchical levels: (1) Primary structure: amino acid sequence (linear chain of residues). (2) Secondary structure: local regular folding patterns (α-helix, β-sheet) maintained by H-bonds between backbone atoms. (3) Tertiary structure: overall 3D fold of the full polypeptide chain; stabilized by various interactions between side chains. (4) Quaternary structure: arrangement of multiple polypeptide subunits in a multi-subunit protein complex (e.g., hemoglobin = 4 subunits).",
+      "concepts": ["protein_structure", "primary_structure", "secondary_structure", "tertiary_structure", "quaternary_structure", "alpha_helix", "protein_folding"],
+      "page_ref": 38,
+      "has_key_figure": true
+    }
+  ]
+}

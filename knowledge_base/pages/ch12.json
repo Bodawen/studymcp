@@ -1,0 +1,301 @@
+{
+  "source": "ch12",
+  "file": "chapter 12_2018.pdf",
+  "title": "Glycolysis",
+  "notes": "page_ref = PDF page number (1-indexed) within this chapter's file. Slide numbers: slide = page_ref + 368. Page 1 (title) skipped.",
+  "slides": [
+    {
+      "slide": 370,
+      "title": "The beginning of biochemistry — alcoholic fermentation",
+      "content": "Fermentation discovered at the start of the neolithic age (~10,000 years ago). Transformation of sugar-containing juice into alcohol, accompanied by CO₂ bubbles, heat, and yeast sediment. Today: ~100 billion liters of beer produced per year. The study of fermentation launched biochemistry as a science.",
+      "concepts": ["fermentation_history", "alcoholic_fermentation", "neolithic", "yeast", "biochemistry_origins"],
+      "page_ref": 2
+    },
+    {
+      "slide": 371,
+      "title": "Alchemists identify alcohol as product of fermentation",
+      "content": "Ancient Greek chemistry: four elements (Earth, Air, Fire, Water) + quinta essentia (vital force of animate things). Medieval alchemists attempted to capture this essence by distillation. By 12th century, distillation recovered vapor from heated grape wine → recognized as alcohol. This represented an early chemical analysis of a biological process.",
+      "concepts": ["alchemy", "distillation", "alcohol", "quinta_essentia", "Greek_elements"],
+      "page_ref": 3
+    },
+    {
+      "slide": 372,
+      "title": "Lavoisier — conservation of mass and fermentation",
+      "content": "Antoine Lavoisier (1734–1794), founder of modern chemistry. Two fundamental laws: 1) Law of combining ratios (substances react in specific quantitative amounts). 2) Law of conservation of mass (mass before = mass after). Applied these laws to fermentation: sugar → ethanol + CO₂ (balanced equation), demonstrating that inorganic laws apply to organic chemistry.",
+      "concepts": ["Lavoisier", "conservation_of_mass", "combining_ratios", "fermentation_chemistry", "quantitative_chemistry"],
+      "page_ref": 4
+    },
+    {
+      "slide": 373,
+      "title": "Lavoisier unifies organic and inorganic chemistry",
+      "content": "Lavoisier used sugar + water + yeast in controlled experiments. By tracking carbon in the starting material (sugar) and products (ethanol + CO₂), he demonstrated conservation of mass → the laws governing inorganic reactions also apply to living organisms. This unified the organic and inorganic worlds under the same chemical rules.",
+      "concepts": ["organic_inorganic_unity", "carbon_balance", "Lavoisier_fermentation", "quantitative_biochemistry"],
+      "page_ref": 5
+    },
+    {
+      "slide": 374,
+      "title": "Pasteur — fermentation requires living organisms",
+      "content": "Louis Pasteur (1822–1895). In 1856, investigating unsuccessful wine fermentations, Pasteur found that normal fermentation contained yeast and failed fermentation contained bacteria. Through seeding experiments he concluded that fermentation is always associated with a living organism (challenged the then-dominant view of purely chemical fermentation).",
+      "concepts": ["Pasteur", "fermentation_biology", "yeast_vs_bacteria", "seeding_experiments", "vitalism"],
+      "page_ref": 6,
+      "has_key_figure": true
+    },
+    {
+      "slide": 375,
+      "title": "Buchner brothers — cell-free fermentation",
+      "content": "Hans Buchner (microbiologist, 1850–1902) and Eduard Buchner (chemist, 1860–1917). Developed a hydraulic press to obtain cell-free yeast extract. Added 40% sucrose as a preservative → observed CO₂ bubbles within minutes. The extract produced ~3% ethanol. Demonstrated that fermentation can occur outside a living cell — enzyme catalysis, not vital force.",
+      "concepts": ["Buchner_brothers", "cell_free_extract", "zymase", "fermentation_enzymes", "enzyme_theory"],
+      "page_ref": 7
+    },
+    {
+      "slide": 376,
+      "title": "The enzyme theory of life",
+      "content": "The Buchners named the active ferment 'zymase'. Initially believed to be a single entity. Early 20th century work by Harden, Embden, Meyerhof, and Warburg revealed multiple enzymes acting in sequence. These chains of chemical events became known as 'metabolic pathways'. The enzyme theory predicted that ALL cellular reactions are controlled by specific enzymes.",
+      "concepts": ["enzyme_theory", "zymase", "Embden_Meyerhof_Warburg", "Harden", "metabolic_pathway_discovery"],
+      "page_ref": 8
+    },
+    {
+      "slide": 377,
+      "title": "Glycolysis — overview and net equation",
+      "content": "Glycolysis (Greek: glykus=sweet + lysis=loosening) = 10 enzymatic steps converting glucose (C6) → 2 pyruvate (C3). Also called Embden-Meyerhof-Parnas (EMP) pathway. Best-understood metabolic pathway. Central role in energy metabolism. Net equation: Glucose + 2NAD⁺ + 2ADP + 2Pi → 2 pyruvate + 2NADH + 2H⁺ + 2ATP + 2H₂O. Prepares sugars for further oxidative degradation.",
+      "concepts": ["glycolysis", "Embden_Meyerhof_Parnas", "pyruvate", "net_ATP", "glucose_degradation", "NADH_production"],
+      "page_ref": 9
+    },
+    {
+      "slide": 378,
+      "title": "Two phases of glycolysis",
+      "content": "Phase 1 (Energy Investment, steps 1–5): glucose is phosphorylated twice → fructose-1,6-bisphosphate → split into 2× glyceraldehyde-3-phosphate (GAP). Costs 2 ATP. Phase 2 (Energy Harvest, steps 6–10): each GAP → pyruvate, generating 2 ATP + 1 NADH. For 2 GAP: 4 ATP + 2 NADH. Net profit: 4 − 2 = 2 ATP; 2 NADH.",
+      "concepts": ["glycolysis_phases", "energy_investment", "energy_harvest", "GAP", "ATP_accounting"],
+      "page_ref": 10
+    },
+    {
+      "slide": 379,
+      "title": "Glycolysis — 10 reactions and their enzymes",
+      "content": "Steps 1–10: 1=hexokinase, 2=phosphoglucose isomerase, 3=phosphofructokinase, 4=aldolase, 5=triose phosphate isomerase, 6=glyceraldehyde-3-phosphate dehydrogenase (GAPDH), 7=phosphoglycerate kinase, 8=phosphoglycerate mutase, 9=enolase, 10=pyruvate kinase. Steps 6–7 and 10 are coupled to NAD⁺ reduction and ATP generation, respectively.",
+      "concepts": ["glycolysis_enzymes", "hexokinase", "PFK", "aldolase", "GAPDH", "pyruvate_kinase", "enolase"],
+      "page_ref": 11,
+      "has_key_figure": true
+    },
+    {
+      "slide": 380,
+      "title": "Stage I overview — first 5 reactions",
+      "content": "Step 1: Hexokinase — glucose → glucose-6-P (uses ATP). Step 2: Phosphoglucose isomerase — glucose-6-P → fructose-6-P (aldose→ketose). Step 3: Phosphofructokinase — fructose-6-P → fructose-1,6-bisP (uses ATP; key regulatory step). Step 4: Aldolase — FBP → DHAP + GAP (retro aldol condensation). Step 5: TIM — DHAP → GAP. Net: 1 glucose → 2 GAP, consuming 2 ATP.",
+      "concepts": ["glycolysis_stage_I", "glucose_6_phosphate", "fructose_1_6_bisphosphate", "DHAP", "GAP", "investment_phase"],
+      "page_ref": 12,
+      "has_key_figure": true
+    },
+    {
+      "slide": 381,
+      "title": "Reaction 1 — Hexokinase",
+      "content": "Transfers phosphoryl group from ATP to C-6 OH of glucose → glucose-6-phosphate. Mg²⁺ required: shields negative charges on β- and γ-phosphates of ATP, making the Pγ atom more accessible for nucleophilic attack by the glucose C-6 OH. Glucose-6-P cannot leave the cell (charged) → traps glucose in the cell. ΔG°'=−16.7 kJ/mol.",
+      "concepts": ["hexokinase", "glucose_6_phosphate", "Mg_cofactor", "phosphoryl_transfer", "glucose_trapping"],
+      "page_ref": 13,
+      "has_key_figure": true
+    },
+    {
+      "slide": 382,
+      "title": "Hexokinase — induced fit conformational change",
+      "content": "Hexokinase undergoes a large conformational change upon glucose binding ('open form' → 'closed form', ~8 Å domain movement). This induced fit: 1) positions ATP in proximity to glucose (catalysis by proximity). 2) excludes water from the active site, preventing nonproductive ATP hydrolysis. Textbook example of induced fit and substrate specificity.",
+      "concepts": ["induced_fit", "hexokinase_conformational_change", "active_site_closure", "proximity_effect", "water_exclusion"],
+      "page_ref": 14,
+      "has_key_figure": true
+    },
+    {
+      "slide": 383,
+      "title": "Reaction 2 — Phosphoglucose isomerase (PGI)",
+      "content": "Interconverts glucose-6-phosphate (aldose) and fructose-6-phosphate (ketose). The carbonyl is shifted from C-1 to C-2. This isomerization is required for the next step (aldolase needs a ketose with carbonyl at C-2 and OH at C-4 for retro aldol cleavage at C3–C4). Proceeds via ring opening + enediol intermediate.",
+      "concepts": ["phosphoglucose_isomerase", "PGI", "aldose_ketose_isomerization", "fructose_6_phosphate", "enediol_intermediate"],
+      "page_ref": 15,
+      "has_key_figure": true
+    },
+    {
+      "slide": 384,
+      "title": "PGI reaction mechanism — acid-base catalysis",
+      "content": "PGI mechanism involves general acid-base catalysis. Active site Lys and Glu residues act as acid and base to: 1) open the ring, 2) abstract a proton from C-2 OH, 3) protonate C-1. The ring-opened aldehyde tautomerizes to the ketone via an enediol intermediate. The enzyme stabilizes the enediol transition state.",
+      "concepts": ["PGI_mechanism", "general_acid_base_catalysis", "enediol_intermediate", "ring_opening", "lysine_glutamate_catalysis"],
+      "page_ref": 16,
+      "has_key_figure": true
+    },
+    {
+      "slide": 385,
+      "title": "Reaction 3 — Phosphofructokinase (PFK) — committed step",
+      "content": "Transfers phosphoryl from ATP to C-1 OH of fructose-6-P → fructose-1,6-bisphosphate. Similar mechanism to hexokinase (Mg²⁺ + phosphoryl transfer). PFK is the KEY REGULATORY ENZYME of glycolysis (committed step): activated allosterically by AMP (low energy signal), inhibited by ATP (high energy signal) and citrate. This reaction is essentially irreversible.",
+      "concepts": ["phosphofructokinase", "PFK", "committed_step", "allosteric_regulation", "AMP_activation", "ATP_inhibition", "fructose_1_6_bisphosphate"],
+      "page_ref": 17,
+      "has_key_figure": true
+    },
+    {
+      "slide": 386,
+      "title": "Reaction 4 — Aldolase: retro aldol condensation",
+      "content": "Aldolase cleaves fructose-1,6-bisphosphate (FBP) at the C3–C4 bond → dihydroxyacetone phosphate (DHAP) + glyceraldehyde-3-phosphate (GAP). Mechanism: retro aldol condensation. Requirement: carbonyl at C-2 (ketone, from PGI isomerization) + OH at C-4. Carbon numbering reverses in the products (C1–C3 → DHAP, C4–C6 → GAP).",
+      "concepts": ["aldolase", "retro_aldol_condensation", "DHAP", "GAP", "FBP_cleavage", "C_C_bond_cleavage"],
+      "page_ref": 18,
+      "has_key_figure": true
+    },
+    {
+      "slide": 387,
+      "title": "Non-enzymatic base-catalyzed aldol cleavage",
+      "content": "In base-catalyzed (non-enzymatic) retro aldol: base abstracts α-H → enolate (resonance stabilized carbanion) → β-OH acts as leaving group → two carbonyl fragments. The enzyme (aldolase) performs this reaction more efficiently via a Schiff base mechanism, using an enamine rather than enolate (better electron sink).",
+      "concepts": ["aldol_cleavage_mechanism", "enolate", "base_catalysis", "resonance_stabilization", "retro_aldol"],
+      "page_ref": 19,
+      "has_key_figure": true
+    },
+    {
+      "slide": 388,
+      "title": "Aldolase mechanism — Schiff base and enamine",
+      "content": "Aldolase mechanism (class I): 1) Active-site lysine forms a Schiff base (imine) with the C-2 keto group of FBP. 2) The imine is a better electron-withdrawing group than an enolate → forms enamine after proton abstraction. 3) C3–C4 bond cleaved → DHAP released. 4) GAP released after reprotonation. The enamine intermediate is more nucleophilic and reactive than the enolate equivalent.",
+      "concepts": ["aldolase_mechanism", "Schiff_base", "enamine", "class_I_aldolase", "electron_sink", "imine"],
+      "page_ref": 20,
+      "has_key_figure": true
+    },
+    {
+      "slide": 389,
+      "title": "Reaction 5 — Triose phosphate isomerase (TIM)",
+      "content": "Aldolase produces 1 DHAP + 1 GAP. Only GAP continues through glycolysis. TIM converts DHAP → GAP via an enediol intermediate (analogous to PGI). This effectively doubles the yield from one glucose molecule (both C3 units enter as GAP). TIM is catalytically perfect — operates near the diffusion limit (kcat/Km ~10⁸ M⁻¹s⁻¹).",
+      "concepts": ["TIM", "triose_phosphate_isomerase", "DHAP_to_GAP", "enediol_intermediate", "catalytic_perfection"],
+      "page_ref": 21,
+      "has_key_figure": true
+    },
+    {
+      "slide": 390,
+      "title": "TIM — transition state analogs",
+      "content": "Phosphoglycohydroxamate binds TIM 155-fold more tightly than substrate; 2-phosphoglycolate binds 100-fold more tightly. Both resemble the enediol transition state structure. This confirms the enediol intermediate mechanism and illustrates the principle of transition state stabilization by enzymes. Tight-binding transition state analogs are important tools for drug design.",
+      "concepts": ["transition_state_analog", "TIM_inhibitors", "phosphoglycohydroxamate", "enzyme_transition_state", "drug_design"],
+      "page_ref": 22,
+      "has_key_figure": true
+    },
+    {
+      "slide": 391,
+      "title": "TIM mechanism — His95 and Glu165",
+      "content": "TIM mechanism involves general acid-base catalysis: 1) Glu165 abstracts the C-2 proton from DHAP → enediolate. 2) His95 (protonated) donates proton to C-1 oxygen. 3) Glu165 reprotonates C-1 from the other face. 4) His95 accepts proton from C-2 OH → GAP formed. The two-base mechanism achieves stereochemically specific proton transfers.",
+      "concepts": ["TIM_mechanism", "His95", "Glu165", "enediolate", "proton_transfer", "acid_base_catalysis"],
+      "page_ref": 23,
+      "has_key_figure": true
+    },
+    {
+      "slide": 392,
+      "title": "TIM — the (β/α)₈-barrel protein fold",
+      "content": "TIM was the first enzyme described with an α/β-barrel structure ('TIM barrel'): 8 alternating β-strands (inner barrel) + 8 α-helices (outer layer). One of the most common protein folds; found in ~20% of all plant proteins. In glycolysis, 4 enzymes are TIM barrels: aldolase, enolase, pyruvate kinase, and TIM itself. Most α/β-barrel proteins share no sequence similarity → convergent evolution of this fold.",
+      "concepts": ["TIM_barrel", "alpha_beta_barrel", "protein_fold", "convergent_evolution", "glycolytic_enzymes"],
+      "page_ref": 24,
+      "has_key_figure": true
+    },
+    {
+      "slide": 393,
+      "title": "Summary — Stage I of glycolysis",
+      "content": "Net result of steps 1–5: 1 glucose → 2 GAP (glyceraldehyde-3-phosphate). Energy invested: 2 ATP (steps 1 and 3). At this point, no energy has been captured yet — Stage I is purely an investment to prepare the molecule for energy harvesting in Stage II.",
+      "concepts": ["glycolysis_stage_I_summary", "glucose_to_GAP", "ATP_investment", "energy_investment_phase"],
+      "page_ref": 25
+    },
+    {
+      "slide": 394,
+      "title": "Stage II overview — energy harvest (steps 6–10)",
+      "content": "Steps 6–10 convert each GAP → pyruvate. Step 6 (GAPDH): GAP + Pi + NAD⁺ → 1,3-BPG + NADH. Step 7 (PGK): 1,3-BPG + ADP → 3-PG + ATP. Step 8 (PGM): 3-PG → 2-PG (mutase). Step 9 (Enolase): 2-PG → PEP + H₂O. Step 10 (PK): PEP + ADP → pyruvate + ATP. For 2 GAP: 4 ATP generated; 2 NADH. Net per glucose: +2 ATP, +2 NADH.",
+      "concepts": ["glycolysis_stage_II", "GAPDH", "phosphoglycerate_kinase", "enolase", "pyruvate_kinase", "energy_harvest"],
+      "page_ref": 26,
+      "has_key_figure": true
+    },
+    {
+      "slide": 395,
+      "title": "Reaction 6 — GAPDH: coupling oxidation to phosphorylation",
+      "content": "Glyceraldehyde-3-phosphate dehydrogenase (GAPDH) oxidizes GAP aldehyde group + incorporates inorganic phosphate → 1,3-bisphosphoglycerate (1,3-BPG) + NADH. Clever coupling: exergonic aldehyde oxidation drives endergonic acyl phosphate formation. 1,3-BPG has high phosphoryl transfer potential (ΔG=-49.4 kJ/mol) → used to generate ATP in step 7.",
+      "concepts": ["GAPDH", "glyceraldehyde_3_phosphate_dehydrogenase", "1_3_BPG", "acylphosphate_formation", "oxidative_phosphorylation_coupling", "NAD_reduction"],
+      "page_ref": 27,
+      "has_key_figure": true
+    },
+    {
+      "slide": 396,
+      "title": "GAPDH mechanism",
+      "content": "GAPDH active site has a redox cofactor (NAD⁺), a catalytic base, and a nucleophilic cysteine. Steps: 1) Cys-SH attacks GAP aldehyde carbonyl → thiohemiacetal. 2) NAD⁺ oxidizes the thiohemiacetal → acyl-enzyme (thioester). 3) Inorganic phosphate (Pi) attacks the thioester → releases 1,3-BPG + regenerated Cys. 4) NADH exchanges with NAD⁺.",
+      "concepts": ["GAPDH_mechanism", "thioester_intermediate", "cysteine_nucleophile", "acyl_enzyme", "NAD_cofactor"],
+      "page_ref": 28,
+      "has_key_figure": true
+    },
+    {
+      "slide": 397,
+      "title": "Reaction 7 — Phosphoglycerate kinase: first ATP synthesis",
+      "content": "Phosphoglycerate kinase (PGK) transfers the acyl-phosphate of 1,3-BPG to ADP → 3-phosphoglycerate + ATP. First substrate-level phosphorylation in glycolysis. ΔG°(step 6) = +6.7 kJ/mol (endergonic); ΔG°(step 7) = −18.8 kJ/mol; combined steps 6+7: ΔG = −12.1 kJ/mol → exergonic overall. Mg²⁺ required.",
+      "concepts": ["phosphoglycerate_kinase", "PGK", "substrate_level_phosphorylation", "1_3_BPG", "ATP_synthesis", "coupled_steps_6_7"],
+      "page_ref": 29,
+      "has_key_figure": true
+    },
+    {
+      "slide": 398,
+      "title": "Reaction 8 — Phosphoglycerate mutase",
+      "content": "Phosphoglycerate mutase (PGM) moves the phosphate from C-3 to C-2: 3-phosphoglycerate → 2-phosphoglycerate. Not a simple phosphate transfer but involves a phosphoryl group covalently bound to an active-site histidine as an intermediate (phosphohistidine mechanism). Prepares the substrate for enolase in step 9.",
+      "concepts": ["phosphoglycerate_mutase", "PGM", "3_PG_to_2_PG", "phosphohistidine", "intramolecular_phosphoryl_shift", "mutase"],
+      "page_ref": 30,
+      "has_key_figure": true
+    },
+    {
+      "slide": 399,
+      "title": "PGM cofactor 2,3-BPG and hemoglobin oxygen affinity",
+      "content": "PGM requires 2,3-bisphosphoglycerate (2,3-BPG) as a cofactor (primes the active-site His). 2,3-BPG is also abundant in red blood cells where it binds to deoxyhemoglobin in the central cavity, stabilizing the T-state → decreasing O₂ affinity → facilitating O₂ release in capillary tissues where pO₂ is low. Key physiological regulator of hemoglobin function.",
+      "concepts": ["2_3_BPG", "hemoglobin_O2_affinity", "T_state_stabilization", "O2_delivery", "PGM_cofactor"],
+      "page_ref": 31,
+      "has_key_figure": true
+    },
+    {
+      "slide": 400,
+      "title": "Reaction 9 — Enolase",
+      "content": "Enolase dehydrates 2-phosphoglycerate → phosphoenolpyruvate (PEP) + H₂O. The removal of water creates the high-energy enol phosphate: PEP has ΔG°' = −61.9 kJ/mol. Requires 2 Mg²⁺ ions. The energy stored in PEP (from the strained enol) is released when phosphate is transferred to ADP in step 10.",
+      "concepts": ["enolase", "PEP", "phosphoenolpyruvate", "dehydration", "high_energy_enol_phosphate", "Mg_cofactor"],
+      "page_ref": 32,
+      "has_key_figure": true
+    },
+    {
+      "slide": 401,
+      "title": "Reaction 10 — Pyruvate kinase",
+      "content": "Pyruvate kinase transfers phosphoryl from PEP to ADP → pyruvate + ATP. Second substrate-level phosphorylation in glycolysis. Driving force: keto-enol tautomerization following phosphate transfer (enol-pyruvate → keto-pyruvate, ΔG=−46 kJ/mol). Requires K⁺ and Mg²⁺. Overall ΔG°' = −31.4 kJ/mol → essentially irreversible.",
+      "concepts": ["pyruvate_kinase", "PEP_to_pyruvate", "keto_enol_tautomerization", "ATP_synthesis", "K_ion", "irreversible_step"],
+      "page_ref": 33,
+      "has_key_figure": true
+    },
+    {
+      "slide": 402,
+      "title": "Keto-enol tautomerization drives pyruvate kinase",
+      "content": "After phosphate transfer from PEP to ADP, the product is enol-pyruvate → spontaneously tautomerizes to the much more stable keto-pyruvate (ΔG=−46 kJ/mol). This tautomerization is the real driving force for the pyruvate kinase reaction (total ΔG = −61.9 kJ/mol). The thermodynamically favorable tautomerization makes this step irreversible.",
+      "concepts": ["keto_enol_tautomerism", "enol_pyruvate", "keto_pyruvate", "thermodynamic_driving_force", "irreversibility"],
+      "page_ref": 34,
+      "has_key_figure": true
+    },
+    {
+      "slide": 403,
+      "title": "Summary — Stage II of glycolysis",
+      "content": "For each GAP → pyruvate: +2 ATP, +1 NADH. For 2 GAP (from 1 glucose): +4 ATP, +2 NADH. Net per glucose: +2 ATP, +2 NADH (after subtracting 2 ATP from Stage I). Under aerobic conditions: NADH passes electrons to O₂ via oxidative phosphorylation → ~2.5 ATP/NADH. Under anaerobic conditions: NADH must be reoxidized to maintain NAD⁺ supply → fermentation.",
+      "concepts": ["glycolysis_stage_II_summary", "ATP_yield", "NADH_yield", "aerobic_vs_anaerobic", "NAD_recycling"],
+      "page_ref": 35
+    },
+    {
+      "slide": 404,
+      "title": "Anaerobic fate of pyruvate — fermentation overview",
+      "content": "Under aerobic conditions: pyruvate → acetyl-CoA → citric acid cycle → complete oxidation to CO₂. Under anaerobic conditions: NADH cannot be reoxidized by O₂ → glycolysis stops (NAD⁺ exhausted). Two solutions: 1) Homolactic fermentation (animal muscle): pyruvate + NADH → lactate + NAD⁺. 2) Alcoholic fermentation (yeast): pyruvate + NADH → ethanol + CO₂ + NAD⁺.",
+      "concepts": ["anaerobic_metabolism", "fermentation", "NADH_recycling", "pyruvate_fates", "aerobic_vs_anaerobic"],
+      "page_ref": 36,
+      "has_key_figure": true
+    },
+    {
+      "slide": 405,
+      "title": "Homolactic fermentation — lactate dehydrogenase",
+      "content": "In skeletal muscle under anaerobic conditions: pyruvate + NADH + H⁺ → lactate + NAD⁺. Catalyzed by lactate dehydrogenase (LDH). Net equation: glucose + 2ADP + 2Pi → 2 lactate + 2ATP + 2H₂O + 2H⁺. Lactate accumulates in muscle (causes acidosis/fatigue). Transported to liver → reconverted to glucose via gluconeogenesis (Cori cycle).",
+      "concepts": ["homolactic_fermentation", "lactate_dehydrogenase", "LDH", "lactate", "muscle_fatigue", "Cori_cycle"],
+      "page_ref": 37,
+      "has_key_figure": true
+    },
+    {
+      "slide": 406,
+      "title": "Alcoholic fermentation — yeast",
+      "content": "In yeast under anaerobic conditions: two steps: 1) Pyruvate decarboxylase (TPP-dependent): pyruvate → acetaldehyde + CO₂. 2) Alcohol dehydrogenase (NADH-dependent): acetaldehyde + NADH → ethanol + NAD⁺. Net: glucose + 2ADP + 2Pi → 2 ethanol + 2CO₂ + 2ATP + 2H₂O + 2H⁺. Both steps regenerate NAD⁺ for continued glycolysis.",
+      "concepts": ["alcoholic_fermentation", "pyruvate_decarboxylase", "alcohol_dehydrogenase", "TPP", "ethanol", "acetaldehyde", "yeast_metabolism"],
+      "page_ref": 38,
+      "has_key_figure": true
+    },
+    {
+      "slide": 407,
+      "title": "Energetics of fermentation — efficiency",
+      "content": "ΔG°: homolactic fermentation −196 kJ/mol glucose; alcoholic fermentation −235 kJ/mol glucose. Both coupled to 2 ATP synthesis (~61 kJ/mol ATP). Efficiency: ~31% (homolactic) and ~26% (alcoholic). Compare to oxidative phosphorylation: ~38 ATP/glucose → much more efficient. Pasteur effect: O₂ inhibits fermentation because oxidative phosphorylation is far more energy-efficient.",
+      "concepts": ["fermentation_energetics", "efficiency", "ATP_yield", "Pasteur_effect", "oxidative_phosphorylation_comparison"],
+      "page_ref": 39
+    }
+  ]
+}

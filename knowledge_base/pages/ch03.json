@@ -1,0 +1,246 @@
+{
+  "source": "ch03",
+  "file": "chapter 3_2018.pdf",
+  "title": "3D-structures of proteins",
+  "notes": "page_ref = PDF page number (1-indexed) within this chapter's file. Slide numbers start at 73 (pdf_page = slide_number - 72). has_key_figure = true means Claude should consider calling get_page_image to show the student the original diagram.",
+  "slides": [
+    {
+      "slide": 74,
+      "title": "From primary sequence to three-dimensional structure",
+      "content": "Protein structure has four hierarchical levels: Primary (amino acid sequence) → Secondary (α-helix, β-sheet, loops) → Tertiary (overall 3D fold of one chain, motifs, domains) → Quaternary (assembly of multiple polypeptide chains). Primary sequence encodes all higher-order structure.",
+      "concepts": ["protein_structure_levels", "primary_structure", "secondary_structure", "tertiary_structure", "quaternary_structure"],
+      "page_ref": 2,
+      "has_key_figure": true
+    },
+    {
+      "slide": 75,
+      "title": "cis-trans isomers of the peptide bond",
+      "content": "Due to partial double-bond character of the peptide bond, Cα-carbons can be in trans or cis position relative to the amide plane. Trans is much more stable; cis peptide groups are rare. Exception: X-Pro peptide bonds — because of proline's ring-like structure, the cis form is only slightly destabilized and ~20% of X-Pro peptides occur in cis configuration.",
+      "concepts": ["peptide_bond", "cis_trans_isomers", "proline", "amide_plane", "peptide_bond_geometry"],
+      "page_ref": 3,
+      "has_key_figure": true
+    },
+    {
+      "slide": 76,
+      "title": "Backbone flexibility: phi (Φ) and psi (Ψ) angles",
+      "content": "The peptide bond is rigid and planar (static). The only degrees of freedom in the polypeptide backbone are rotations around two bonds per residue: N-Cα bond (angle called phi, Φ) and Cα-C' bond (angle called psi, Ψ). Each amino acid residue is associated with two conformational angles Φ and Ψ. The conformation of the entire polypeptide backbone is completely determined when Φ and Ψ for each residue are defined.",
+      "concepts": ["phi_psi_angles", "backbone_conformation", "polypeptide_flexibility", "dihedral_angles", "peptide_bond"],
+      "page_ref": 4,
+      "has_key_figure": true
+    },
+    {
+      "slide": 77,
+      "title": "The Ramachandran plot",
+      "content": "Due to steric hindrance, most combinations of Φ and Ψ angles are not allowed. Ramachandran (Indian biophysicist) calculated allowed Φ/Ψ combinations. The plot shows: upper-left region = β-sheet; lower-left region = right-handed α-helix; small upper-right region = left-handed α-helix. Outliers in real protein data are mostly glycine (no side chain, less restricted). Prediction closely matches observed data, validating the model.",
+      "concepts": ["Ramachandran_plot", "phi_psi_angles", "steric_hindrance", "secondary_structure", "glycine"],
+      "page_ref": 5,
+      "has_key_figure": true
+    },
+    {
+      "slide": 78,
+      "title": "The special role of glycine",
+      "content": "Glycine has a very small side chain (only a hydrogen), allowing a much wider range of Φ and Ψ angles than other amino acids. Glycine can adopt unusual main-chain conformations in proteins. This structural role explains why glycine residues are highly conserved among evolutionarily related proteins (homologous proteins from different species sharing a common ancestor).",
+      "concepts": ["glycine", "phi_psi_angles", "Ramachandran_plot", "protein_evolution", "sequence_conservation"],
+      "page_ref": 6,
+      "has_key_figure": true
+    },
+    {
+      "slide": 79,
+      "title": "Proteins can be crystallized — structure determination and UV absorbance",
+      "content": "Proteins can be crystallized (colorless; require a very homogeneous population of molecules) for structural analysis. Protein concentration measured by UV absorbance at 280 nm using Beer-Lambert law: A = ε·c·d. Extinction coefficients at 280 nm: Trp ε = 5500 M⁻¹cm⁻¹; Tyr ~500 M⁻¹cm⁻¹; Phe ~200 M⁻¹cm⁻¹. Total protein ε₂₈₀ = Σ(Trp)(Tyr)(Phe) contributions. Examples of colored protein crystals: copper-containing (blue), riboflavin/vitamin B2-containing (yellow, absorbs blue), hemoglobin (red).",
+      "concepts": ["protein_crystallization", "UV_absorbance", "Beer_Lambert_law", "extinction_coefficient", "tryptophan", "tyrosine", "phenylalanine", "protein_concentration"],
+      "page_ref": 7,
+      "has_key_figure": true
+    },
+    {
+      "slide": 80,
+      "title": "Protein crystals diffract X-rays",
+      "content": "X-ray crystallography: protein crystals are irradiated with X-rays, producing a diffraction pattern. Mathematical analysis (Fourier transform) of diffraction spots yields an electron density map, from which the 3D atomic structure of the protein is built.",
+      "concepts": ["X_ray_crystallography", "protein_structure_determination", "diffraction", "electron_density_map"],
+      "page_ref": 8,
+      "has_key_figure": true
+    },
+    {
+      "slide": 81,
+      "title": "X-ray crystallography vs NMR spectroscopy",
+      "content": "Two main methods for protein structure determination: X-ray crystallography (dominant for proteins >15 kDa) and NMR spectroscopy (useful for small molecules and proteins <15 kDa). NMR-active nuclei: ¹H (most sensitive), ³¹P, ¹³C (~1.3% natural abundance, NMR active), ¹⁵N (rare). In organic chemistry, ¹H-NMR is standard. X-ray dominates PDB for large proteins.",
+      "concepts": ["X_ray_crystallography", "NMR_spectroscopy", "protein_structure_determination", "NMR_active_nuclei", "PDB"],
+      "page_ref": 9,
+      "has_key_figure": true
+    },
+    {
+      "slide": 82,
+      "title": "The surprising complexity of protein structures",
+      "content": "The first protein crystal structure (myoglobin) was reported in 1958. Scientists were surprised — they expected symmetry and simplicity similar to the DNA double helix (solved 5 years earlier). Instead, myoglobin revealed a complex, irregular topology. This initially seemed to make it impossible to derive general principles. However, common structural patterns (α-helices, β-sheets, loops) were subsequently recognized.",
+      "concepts": ["myoglobin", "protein_structure_history", "protein_fold_complexity", "tertiary_structure"],
+      "page_ref": 10,
+      "has_key_figure": true
+    },
+    {
+      "slide": 83,
+      "title": "The hydrophobic core",
+      "content": "The main driving force for protein folding is the packing of hydrophobic side chains into the interior of the protein (hydrophobic core). Hydrophilic side chains are located at the water-exposed surface. Problem: C=O (H-bond acceptor) and N-H (H-bond donor) of the peptide backbone are polar groups requiring a polar environment — even when the adjacent side chain is hydrophobic and buried in the interior. Solution: secondary structure elements α-helix and β-sheet satisfy these backbone H-bonding requirements.",
+      "concepts": ["hydrophobic_core", "protein_folding", "hydrophobic_effect", "hydrogen_bonding", "secondary_structure", "alpha_helix", "beta_sheet"],
+      "page_ref": 11
+    },
+    {
+      "slide": 84,
+      "title": "Protein folding is enthalpically driven",
+      "content": "Protein folding is entropically very unfavorable (loss of conformational freedom, ΔS < 0; −TΔS = +85 kcal/mol at 300 K). It is overcome by highly exothermic (enthalpic) stabilization from H-bonds and packing interactions (ΔH = −95 kcal/mol). Net ΔG = −10 kcal/mol → folding is thermodynamically favorable. α-helices and β-sheets are in a 'satisfied' H-bonding situation. States: unfolded (denatured) ⇌ folded (native).",
+      "concepts": ["protein_folding", "thermodynamics", "enthalpy", "entropy", "Gibbs_free_energy", "denaturation", "native_state"],
+      "page_ref": 12,
+      "has_key_figure": true
+    },
+    {
+      "slide": 85,
+      "title": "The α-helix — key parameters",
+      "content": "The α-helix was predicted in 1951 by Linus Pauling from crystallographic data on small model peptides. Key parameters: Ψ ≈ −60°, Φ ≈ −50°; 3.6 amino acids per turn (not 4!); H-bonds between C=O of residue n and N-H of residue n+4; rise of 1.5 Å per residue, 100° rotation per residue; length varies: 4–40 residues, average 10 residues (avg length ~15 Å); most α-helices are right-handed.",
+      "concepts": ["alpha_helix", "secondary_structure", "hydrogen_bonding", "phi_psi_angles", "Linus_Pauling", "helix_parameters"],
+      "page_ref": 13
+    },
+    {
+      "slide": 86,
+      "title": "α-helix structure: backbone and side chains",
+      "content": "Four views of the α-helix: (A) Cα trace — yellow ribbon showing 1.5 Å rise and 100° rotation per residue; (B) all backbone atoms; (C) H-bond pattern — C=O and N-H groups are internal, H-bonds indicated by dashed lines; (D) side chain positions — R groups project outward at ~90° from the helical axis, pointing in all directions.",
+      "concepts": ["alpha_helix", "backbone_atoms", "hydrogen_bonding", "side_chain_orientation", "helix_geometry"],
+      "page_ref": 14,
+      "has_key_figure": true
+    },
+    {
+      "slide": 87,
+      "title": "The α-helix has a significant dipole moment",
+      "content": "All backbone C=O groups in an α-helix point in the same direction (toward C-terminus), and all N-H groups point toward the N-terminus. This alignment creates a significant macrodipole: N-terminus is the positive end (+), C-terminus is the negative end (−). Consequence: negatively charged ligands (e.g., phosphate groups) often bind to the positively charged N-terminus of an α-helix.",
+      "concepts": ["alpha_helix", "helix_dipole", "electrostatics", "ligand_binding", "phosphate_binding"],
+      "page_ref": 15,
+      "has_key_figure": true
+    },
+    {
+      "slide": 88,
+      "title": "Variations from the canonical α-helix",
+      "content": "Three types of helices defined by their H-bond pattern: 3₁₀-helix (H-bond n to n+3; between n and n+3; ca. 10% of helical residues, found at helix ends); α-helix (canonical, n to n+4, 3.6 AA/turn); π-helix (n to n+5, rare). The 3₁₀-helix has a tighter, narrower conformation than the α-helix.",
+      "concepts": ["alpha_helix", "3_10_helix", "pi_helix", "helix_variants", "hydrogen_bonding", "secondary_structure"],
+      "page_ref": 16,
+      "has_key_figure": true
+    },
+    {
+      "slide": 89,
+      "title": "H-bond formation in different helix types",
+      "content": "Comparison of H-bond patterns: π-helix bridges residue i to i+5 (widest); α-helix bridges i to i+4 (canonical); 3₁₀-helix bridges i to i+3 (tightest). Cross-sectional views show that the α-helix has a larger central channel than the 3₁₀-helix. The π-helix with i to i+5 interaction is found embedded within α-helices.",
+      "concepts": ["alpha_helix", "3_10_helix", "pi_helix", "hydrogen_bonding", "helix_comparison"],
+      "page_ref": 17,
+      "has_key_figure": true
+    },
+    {
+      "slide": 90,
+      "title": "β-sheets: parallel and antiparallel",
+      "content": "β-sheets consist of β-strands (~5–10 residues each in almost fully extended conformation; upper-left in Ramachandran plot). Strands are aligned adjacent to each other so C=O and N-H of neighboring strands form hydrogen bonds. Two types: parallel sheet (all strands run N→C in same direction, arrows all pointing same way) and antiparallel sheet (adjacent strands run in opposite directions, arrows alternating). Usually 2–4 stranded.",
+      "concepts": ["beta_sheet", "beta_strand", "secondary_structure", "parallel_beta_sheet", "antiparallel_beta_sheet", "hydrogen_bonding"],
+      "page_ref": 18,
+      "has_key_figure": true
+    },
+    {
+      "slide": 91,
+      "title": "β-sheets: pleated geometry and twist",
+      "content": "Cα atoms in a β-strand alternate slightly above and below the plane with side chains pointing in opposite directions — called a 'pleated sheet.' β-strands can form parallel, antiparallel, or mixed sheets (20% mixed). All β-sheets have an inherent right-handed twist when viewed along the strand direction. Example: mixed parallel/antiparallel 5-stranded β-sheet of E. coli thioredoxin.",
+      "concepts": ["beta_sheet", "pleated_sheet", "beta_sheet_twist", "beta_strand", "thioredoxin"],
+      "page_ref": 19,
+      "has_key_figure": true
+    },
+    {
+      "slide": 92,
+      "title": "Fibroin — the protein of silk",
+      "content": "Fibroin is the structural protein of silk, consisting predominantly of antiparallel β-sheets. It is rich in small amino acids Ala and Gly, which allow dense packing of adjacent sheets (inter-sheet spacing: 3.5 Å for Gly side, 5.7 Å for Ala side). Produced by highly organized spinnerets of spiders and silkworms. Properties: strong, flexible.",
+      "concepts": ["fibroin", "silk", "antiparallel_beta_sheet", "glycine", "alanine", "fibrous_proteins"],
+      "page_ref": 20,
+      "has_key_figure": true
+    },
+    {
+      "slide": 94,
+      "title": "Visualization of protein topology",
+      "content": "Protein 3D topology is represented with: α-helices shown as cylinders or ribbons; β-strands shown as arrows (arrowhead indicates C-terminus direction). Loop regions connecting secondary structure elements are typically in contact with water (surface-exposed). Example shown: all-α protein hemoglobin (only helices and loops); mixed α/β structure.",
+      "concepts": ["protein_topology", "ribbon_diagram", "alpha_helix", "beta_strand", "loop_regions", "protein_visualization"],
+      "page_ref": 22,
+      "has_key_figure": true
+    },
+    {
+      "slide": 95,
+      "title": "Topology diagrams",
+      "content": "Topology diagrams are 2D schematic representations of protein fold using: red arrows for β-strands pointing N→C; blue arrows for other strands; helices as cylinders; loops as lines. Examples: (1) five-stranded parallel β-sheet of bacterial redox protein flavodoxin; (2) eight-stranded closed antiparallel β-barrel of plastocyanin (copper-containing electron carrier). Topology diagrams read N-terminus to C-terminus.",
+      "concepts": ["topology_diagram", "beta_barrel", "parallel_beta_sheet", "antiparallel_beta_sheet", "flavodoxin", "plastocyanin", "protein_visualization"],
+      "page_ref": 23,
+      "has_key_figure": true
+    },
+    {
+      "slide": 96,
+      "title": "Loop regions at the surface of proteins",
+      "content": "Secondary structure elements (α-helices, β-strands) are connected by short loop regions of variable length with irregular structure. Loops are located at the protein surface, exposed to polar aqueous environment → hydrophilic and charged amino acid residues are commonly found in loops. Special case: β-hairpin (β-turn) — a loop of 2 residues connecting two adjacent antiparallel β-strands, making a U-turn.",
+      "concepts": ["loop_regions", "beta_hairpin", "beta_turn", "protein_surface", "hydrophilic_residues", "secondary_structure"],
+      "page_ref": 24,
+      "has_key_figure": true
+    },
+    {
+      "slide": 97,
+      "title": "Loops: β-turn/hairpin and supersecondary structure motifs",
+      "content": "Loops participate in formation of binding sites (e.g., antigen-binding sites of antibodies) and enzyme active sites. Loop regions are responsible for flexibility. Loop regions connecting two adjacent antiparallel β-strands are called hairpins. An arrangement of secondary structure elements (e.g., a hairpin) is called a supersecondary structure or motif.",
+      "concepts": ["loop_regions", "beta_hairpin", "motif", "supersecondary_structure", "binding_site", "enzyme_active_site", "antibody"],
+      "page_ref": 25,
+      "has_key_figure": true
+    },
+    {
+      "slide": 98,
+      "title": "β-hairpin motifs in proteins",
+      "content": "Examples of β-hairpin motifs: (a) bovine trypsin inhibitor (one β-hairpin motif) — inhibits the protease trypsin; (b) erabutoxin (two β-hairpin motifs) — toxin from a sea snake that inhibits the acetylcholine receptor in nerve cells. Both proteins are small, predominantly β-sheet proteins stabilized by disulfide bonds.",
+      "concepts": ["beta_hairpin", "motif", "trypsin_inhibitor", "toxin", "acetylcholine_receptor", "protein_examples"],
+      "page_ref": 26,
+      "has_key_figure": true
+    },
+    {
+      "slide": 99,
+      "title": "The Greek key motif",
+      "content": "Four adjacent antiparallel β-strands are often arranged in a Greek key pattern (named after ornamental patterns on ancient Greek pottery). The Greek key motif has no specific function but occurs very frequently in protein structures. Example: Greek key motif in staphylococcal nuclease (a DNA-degrading enzyme).",
+      "concepts": ["Greek_key_motif", "antiparallel_beta_sheet", "supersecondary_structure", "nuclease", "protein_motifs"],
+      "page_ref": 27,
+      "has_key_figure": true
+    },
+    {
+      "slide": 100,
+      "title": "Natural occurrence of motifs",
+      "content": "Of the 24 topologically possible arrangements of two adjacent hairpin motifs (forming a 4-stranded β-sheet), only 8 are found commonly in nature (especially the Greek key). 16 arrangements have not been observed. This non-random distribution suggests that certain strand arrangements are preferred by evolution for structural or functional reasons.",
+      "concepts": ["protein_motifs", "beta_sheet_topology", "Greek_key_motif", "protein_evolution"],
+      "page_ref": 28,
+      "has_key_figure": true
+    },
+    {
+      "slide": 101,
+      "title": "Beta-alpha-beta motif and formation of parallel β-sheets",
+      "content": "To form a parallel β-sheet, the polypeptide chain must cross over between two adjacent strands. This crossover is very frequently made by an α-helix — creating the beta-alpha-beta (βαβ) motif. The loop at the beginning of the first beta-alpha unit (the 'binding loop') is very often involved in binding or active sites.",
+      "concepts": ["beta_alpha_beta_motif", "parallel_beta_sheet", "supersecondary_structure", "binding_site", "active_site", "motif"],
+      "page_ref": 29,
+      "has_key_figure": true
+    },
+    {
+      "slide": 102,
+      "title": "Large proteins — domains",
+      "content": "Large polypeptide chains often encompass separate independently folding units of function called domains. Specialized functional domains can be combined (fused) in a modular way to generate proteins of new or altered function. Example: pyruvate kinase has three domains — antiparallel β-strands domain, α/β-barrel domain, and α/β-structure domain.",
+      "concepts": ["protein_domains", "domain_structure", "modular_proteins", "alpha_beta_barrel", "pyruvate_kinase", "tertiary_structure"],
+      "page_ref": 30,
+      "has_key_figure": true
+    },
+    {
+      "slide": 103,
+      "title": "The four major classes of proteins",
+      "content": "Proteins are classified into four structural classes: (1) All-α: only α-helices and loops; example: globin (hemoglobin subunit). (2) All-β: only β-strands; very strong; example: γ-crystallin (lens protein). (3) α/β: α and β elements interleaved (not separated); TIM barrel is classic α/β structure; example: triose phosphate isomerase. (4) α+β: α and β regions spatially separated; example: staphylococcal nuclease.",
+      "concepts": ["protein_classification", "all_alpha_protein", "all_beta_protein", "alpha_beta_protein", "TIM_barrel", "globin", "crystallin", "triose_phosphate_isomerase", "nuclease"],
+      "page_ref": 31,
+      "has_key_figure": true
+    },
+    {
+      "slide": 104,
+      "title": "Structural hierarchy — summary",
+      "content": "Complete structural hierarchy: Primary structure (amino acid sequence) → Secondary structure (α-helix, β-sheet, loops) → Tertiary structure (motifs, domains; overall 3D shape of one polypeptide chain) → Quaternary structure (assembly of more than one polypeptide chain). Each level builds on the previous. The primary sequence ultimately determines all higher levels of structure.",
+      "concepts": ["protein_structure_levels", "primary_structure", "secondary_structure", "tertiary_structure", "quaternary_structure", "structural_hierarchy"],
+      "page_ref": 32,
+      "has_key_figure": true
+    }
+  ]
+}

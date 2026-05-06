@@ -1,0 +1,163 @@
+{
+  "source": "ch13",
+  "file": "chapter 13_2018.pdf",
+  "title": "Control of Glycolysis and the Pentose Phosphate Pathway",
+  "notes": "page_ref = PDF page number (1-indexed) within this chapter's file. Slide numbers: slide = page_ref + 407. Page 1 (title) skipped.",
+  "slides": [
+    {
+      "slide": 409,
+      "title": "Identifying flux control points — methodology",
+      "content": "Three steps to identify flux control in any metabolic pathway: 1) Identify rate-determining steps by measuring in vivo ΔG for each reaction — enzymes operating far from equilibrium (large negative ΔG) are potential control points. 2) Identify allosteric effectors of rate-limiting enzymes and characterize their kinetic effects in vitro. 3) Measure in vivo effector concentrations to check consistency with the proposed control model.",
+      "concepts": ["flux_control", "in_vivo_delta_G", "rate_limiting_step", "allosteric_effector", "metabolic_regulation_methodology"],
+      "page_ref": 2
+    },
+    {
+      "slide": 410,
+      "title": "Thermodynamics of glycolysis — which steps are rate-limiting?",
+      "content": "In heart muscle, only three reactions operate far from equilibrium (large negative in vivo ΔG): Hexokinase (ΔG=−27.2), PFK (ΔG=−25.9), Pyruvate kinase (ΔG=−13.9). All others are near equilibrium. Conclusion: hexokinase, PFK, and pyruvate kinase are potential flux-control points. Since G6P can come from glycogen (bypassing hexokinase) and PK is the last step, PFK is identified as the MAJOR control point.",
+      "concepts": ["glycolysis_thermodynamics", "in_vivo_delta_G_table", "hexokinase", "PFK", "pyruvate_kinase", "non_equilibrium_enzymes"],
+      "page_ref": 3,
+      "has_key_figure": true
+    },
+    {
+      "slide": 411,
+      "title": "PFK — major control point of glycolysis",
+      "content": "PFK has two states: T-state (low activity, inactive) and R-state (high activity). At low F6P: T-state. At high F6P: R-state (sigmoidal kinetics). Allosteric site binding: ATP shifts equilibrium toward T-state (inhibits). AMP shifts toward R-state (activates). Physiological logic: high [ATP]/low [AMP] = energy replete → inhibit glycolysis; low [ATP]/high [AMP] = energy deficit → activate glycolysis.",
+      "concepts": ["PFK_regulation", "T_state_R_state", "ATP_inhibition", "AMP_activation", "allosteric_regulation", "sigmoidal_kinetics"],
+      "page_ref": 4,
+      "has_key_figure": true
+    },
+    {
+      "slide": 412,
+      "title": "Structural basis for PFK allostery — T and R states",
+      "content": "PFK is a tetramer. The T-state structure shows the allosteric effector sites occupied by ATP (inhibitor), constraining the active site in a low-affinity conformation. In the R-state, binding of AMP or the substrate F6P shifts the quaternary structure, opening the active site for catalysis. Crystal structures of both states show distinct quaternary arrangements.",
+      "concepts": ["PFK_structure", "T_state", "R_state", "allostery_structural_basis", "quaternary_structure", "effector_site"],
+      "page_ref": 5,
+      "has_key_figure": true
+    },
+    {
+      "slide": 413,
+      "title": "Substrate cycling — near-equilibrium sensitivity",
+      "content": "Near-equilibrium reactions (vf ≈ vr, net flux ≈ 0) allow large fractional changes in flux for small changes in vf or vr. The PFK reaction is non-equilibrium (essentially irreversible). Substrate cycling imposes near-equilibrium conditions by adding fructose-1,6-bisphosphatase (FBPase): FBP → F6P. Now PFK and FBPase cycle F6P↔FBP → the net flux (PFK rate − FBPase rate) can be finely tuned.",
+      "concepts": ["substrate_cycling", "near_equilibrium", "FBPase", "PFK_cycle", "flux_sensitivity", "fructose_1_6_bisphosphatase"],
+      "page_ref": 6,
+      "has_key_figure": true
+    },
+    {
+      "slide": 414,
+      "title": "Substrate cycles — not futile; thermogenesis",
+      "content": "Substrate cycling consumes ATP (net hydrolysis). Is this wasteful? No: 1) Cycles allow ultra-sensitive metabolic control (amplify signals). 2) ATP hydrolysis in cycles dissipates free energy as HEAT → 'nonshivering thermogenesis' in mammals to maintain body temperature. Obese individuals with inborn enzyme defects show chronically reduced metabolic rates and impaired thermogenic capacity.",
+      "concepts": ["substrate_cycle_function", "nonshivering_thermogenesis", "metabolic_rate", "heat_production", "obesity", "ATP_futile_cycle"],
+      "page_ref": 7
+    },
+    {
+      "slide": 415,
+      "title": "Metabolism of other hexoses — fructose, galactose, mannose",
+      "content": "Other hexoses enter glycolysis during the investment stage: Fructose (muscle): hexokinase → F6P (2 steps). Fructose (liver): fructokinase → F1P → aldolase B → DHAP + GAP (4 steps). Aldolase B deficiency → hereditary fructose intolerance. Galactose: 4 steps → G6P. Galactosemia = genetic inability to convert galactose → G6P → mental retardation, liver damage. Mannose: 2 steps (hexokinase + phosphomannose isomerase) → F6P.",
+      "concepts": ["fructose_metabolism", "galactose_metabolism", "mannose_metabolism", "galactosemia", "fructose_intolerance", "aldolase_B", "hexose_entry_points"],
+      "page_ref": 8,
+      "has_key_figure": true
+    },
+    {
+      "slide": 416,
+      "title": "Pentose phosphate pathway — NADPH production",
+      "content": "Cells need reducing power (NADPH) for biosynthesis, separate from NADH used in oxidative phosphorylation. NAD⁺/NADH ratio kept HIGH (drives oxidation); NADP⁺/NADPH kept LOW (drives reduction). NADPH produced mainly by the pentose phosphate pathway (PPP), also called the hexose monophosphate shunt — a side branch of glycolysis starting from G6P. PPP also produces ribose-5-phosphate for nucleotide synthesis.",
+      "concepts": ["pentose_phosphate_pathway", "NADPH", "hexose_monophosphate_shunt", "anabolic_reducing_power", "NAD_NADP_distinction"],
+      "page_ref": 9
+    },
+    {
+      "slide": 417,
+      "title": "Three stages of the pentose phosphate pathway",
+      "content": "Stage 1 (Oxidative): 3 G6P + 6 NADP⁺ + 3 H₂O → 6 NADPH + 6 H⁺ + 3 CO₂ + 3 ribulose-5-P (Ru5P). Stage 2 (Isomerization): 3 Ru5P → ribose-5-P (R5P) + 2 xylulose-5-P (Xu5P). Stage 3 (Carbon reshuffling): Xu5P + R5P and Xu5P + E4P → 2 F6P + GAP via transketolase and transaldolase. Net: 3 C5 → 2 C6 + C3.",
+      "concepts": ["PPP_stages", "ribulose_5_phosphate", "ribose_5_phosphate", "xylulose_5_phosphate", "transketolase", "transaldolase", "NADPH_production"],
+      "page_ref": 10
+    },
+    {
+      "slide": 418,
+      "title": "PPP Stage 1 — oxidative reactions and NADPH generation",
+      "content": "Step 1: G6PDH (glucose-6-phosphate dehydrogenase): G6P + NADP⁺ → 6-phosphogluconolactone + NADPH (rate-controlling step). Step 2: Lactonase: 6-phosphogluconolactone + H₂O → 6-phosphogluconate. Step 3: 6-phosphogluconate dehydrogenase: 6-phosphogluconate + NADP⁺ → Ru5P + CO₂ + NADPH. Net: 1 G6P → 1 Ru5P + 2 NADPH + CO₂.",
+      "concepts": ["G6PDH", "glucose_6_phosphate_dehydrogenase", "6_phosphogluconate", "lactonase", "PPP_oxidative_phase", "NADPH_generation"],
+      "page_ref": 11,
+      "has_key_figure": true
+    },
+    {
+      "slide": 419,
+      "title": "PPP Stage 2 — isomerization and epimerization of Ru5P",
+      "content": "Ribulose-5-phosphate isomerase: Ru5P → ribose-5-phosphate (R5P) [C2 configuration change]. Ribulose-5-phosphate 3-epimerase: Ru5P → xylulose-5-phosphate (Xu5P) [C3 epimerization]. The ratio of R5P/Xu5P depends on cellular needs: rapidly dividing cells need more R5P for nucleotide biosynthesis.",
+      "concepts": ["Ru5P_isomerase", "Ru5P_epimerase", "ribose_5_phosphate", "xylulose_5_phosphate", "nucleotide_biosynthesis", "PPP_stage_2"],
+      "page_ref": 12,
+      "has_key_figure": true
+    },
+    {
+      "slide": 420,
+      "title": "PPP Stage 3 — carbon-carbon bond breaking and forming",
+      "content": "Three interconversion reactions involving 5-, 7-, 6-, and 4-carbon intermediates: Reaction 6: C5 (Xu5P) + C5 (R5P) → C7 (S7P) + C3 (GAP) [transketolase]. Reaction 7: C7 (S7P) + C3 (GAP) → C6 (F6P) + C4 (E4P) [transaldolase]. Reaction 8: C5 (Xu5P) + C4 (E4P) → C6 (F6P) + C3 (GAP) [transketolase]. Net: 3 C5 → 2 F6P + 1 GAP (re-enters glycolysis).",
+      "concepts": ["transketolase", "transaldolase", "sedoheptulose_7_phosphate", "erythrose_4_phosphate", "PPP_stage_3", "carbon_reshuffling"],
+      "page_ref": 13,
+      "has_key_figure": true
+    },
+    {
+      "slide": 421,
+      "title": "Utilization of pentose phosphate metabolites",
+      "content": "PPP metabolites serve multiple purposes: R5P → nucleotide biosynthesis (purines, pyrimidines, RNA, DNA). E4P → aromatic compound biosynthesis (phenylalanine, tyrosine, tryptophan biosynthesis via shikimate pathway in plants/bacteria; lignin, polyphenols in plants). F6P and GAP → re-enter glycolysis. The PPP is thus a nexus connecting sugar metabolism, nucleotide biosynthesis, and aromatic compound biosynthesis.",
+      "concepts": ["R5P_nucleotides", "E4P_aromatic_biosynthesis", "shikimate_pathway", "lignin", "polyphenols", "PPP_metabolites"],
+      "page_ref": 14,
+      "has_key_figure": true
+    },
+    {
+      "slide": 422,
+      "title": "Transketolase reactions — TPP mechanism",
+      "content": "Transketolase uses TPP (thiamine pyrophosphate) to transfer a 2-carbon ketol unit: Xu5P + R5P → GAP + S7P; and Xu5P + E4P → GAP + F6P. Mechanism: TPP ylide attacks the C2 ketol of Xu5P → cleaves C2–C3 bond → 2-carbon fragment remains on TPP → transferred to the acceptor aldose (R5P or E4P). Same TPP mechanism as in pyruvate decarboxylase.",
+      "concepts": ["transketolase_mechanism", "TPP_mechanism", "two_carbon_transfer", "ketol_transfer", "sedoheptulose_7_phosphate", "fructose_6_phosphate"],
+      "page_ref": 15,
+      "has_key_figure": true
+    },
+    {
+      "slide": 423,
+      "title": "Transaldolase reaction — Schiff base mechanism",
+      "content": "Transaldolase: S7P + GAP → E4P + F6P. Mechanism: active-site lysine forms a Schiff base (imine) with C2 ketone of S7P → dihydroxyacetone unit stabilized as enamine → C3–C4 bond cleaved → E4P released → enamine (on Lys) attacks C1 of GAP → F6P formed + Lys regenerated. Note: no TPP required — uses Schiff base instead (analogous to aldolase).",
+      "concepts": ["transaldolase_mechanism", "Schiff_base", "enamine", "three_carbon_transfer", "E4P", "F6P", "Lys_catalysis"],
+      "page_ref": 16,
+      "has_key_figure": true
+    },
+    {
+      "slide": 424,
+      "title": "Glycolysis and PPP — interconnection and regulation",
+      "content": "The major PPP products are NADPH and R5P. When NADPH demand > R5P demand: excess R5P → F6P + GAP → enter glycolysis. When R5P demand > NADPH demand: F6P + GAP used to synthesize R5P (pathway runs in reverse via transketolase/transaldolase). Flux control: G6PDH is rate-limiting (ΔG=−17.6 kJ/mol); regulated by [NADP⁺] — as NADP⁺ rises, PPP flux increases.",
+      "concepts": ["PPP_glycolysis_link", "G6PDH_regulation", "NADP_substrate_availability", "PPP_flexibility", "metabolic_flexibility"],
+      "page_ref": 17,
+      "has_key_figure": true
+    },
+    {
+      "slide": 425,
+      "title": "NADPH for peroxide detoxification — glutathione system",
+      "content": "NADPH is vital for detoxifying reactive oxygen species (ROS), especially in erythrocytes. Cycle: NADPH + H⁺ + GSSG → 2 GSH + NADP⁺ (glutathione reductase). GSH + ROOH → GSSG + ROH + H₂O (glutathione peroxidase). NADPH is continuously supplied by G6PDH (PPP). Erythrocytes lack mitochondria → PPP is the ONLY source of NADPH for protection against oxidative stress.",
+      "concepts": ["glutathione_system", "GSH", "GSSG", "glutathione_peroxidase", "glutathione_reductase", "NADPH_antioxidant", "erythrocyte_protection", "oxidative_stress"],
+      "page_ref": 18,
+      "has_key_figure": true
+    },
+    {
+      "slide": 426,
+      "title": "G6PDH deficiency — hemolytic anemia and favism",
+      "content": "G6PDH deficiency is the most widespread human genetic disease (~400 million carriers; X-linked). Deficient individuals have impaired ROS detoxification in erythrocytes. Triggered by: certain drugs (e.g. primaquine, an antimalarial) or food (raw fava beans, Vicia faba → 'favism'). Result: oxidative damage to hemoglobin → hemolysis → severe hemolytic anemia.",
+      "concepts": ["G6PDH_deficiency", "hemolytic_anemia", "favism", "Vicia_faba", "primaquine", "X_linked_disease", "erythrocyte_oxidative_damage"],
+      "page_ref": 19,
+      "has_key_figure": true
+    },
+    {
+      "slide": 427,
+      "title": "G6PDH deficiency as malaria adaptation",
+      "content": "G6PDH deficiency is most common in malaria-endemic regions (Africa, Asia, Middle East; up to 50% carriers in some areas). Homozygous females (and hemizygous males) are less susceptible to Plasmodium falciparum infection. Proposed mechanism: P. falciparum requires host NADPH for its own antioxidant defense; in G6PDH-deficient red blood cells, the parasite cannot survive the oxidative environment. Classic example of balancing selection.",
+      "concepts": ["G6PDH_malaria_protection", "Plasmodium_falciparum", "balancing_selection", "malaria_resistance", "sickle_cell_analogy", "X_linked_polymorphism"],
+      "page_ref": 20
+    },
+    {
+      "slide": 428,
+      "title": "The Warburg effect — aerobic glycolysis in cancer",
+      "content": "Cancer cells preferentially use glycolysis for energy even under aerobic conditions ('aerobic fermentation') — the Warburg effect (Otto Warburg, 1956). Mechanism: cancer cells express PKM2 (low-activity pyruvate kinase isozyme) → PEP accumulates → inhibits TIM → activates PPP (more NADPH). This prevents mitochondrial ROS production and provides NADPH for biosynthesis and antioxidant defense. Basis for PET scan diagnostics (high glucose uptake).",
+      "concepts": ["Warburg_effect", "aerobic_glycolysis", "cancer_metabolism", "PKM2", "PEP_accumulation", "PPP_activation", "NADPH_cancer", "Otto_Warburg"],
+      "page_ref": 21,
+      "has_key_figure": true
+    }
+  ]
+}

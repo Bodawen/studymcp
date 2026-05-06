@@ -1,0 +1,168 @@
+{
+  "source": "ch19",
+  "file": "chapter 19_2018.pdf",
+  "title": "Nucleotide Degradation",
+  "notes": "page_ref = PDF page number (1-indexed) within this chapter's file. Slide numbers: slide = page_ref + 584. Page 1 (title) skipped.",
+  "slides": [
+    {
+      "slide": 586,
+      "title": "Nucleotide degradation — overview",
+      "content": "Dietary nucleic acids are hydrolyzed by pancreatic nucleases and intestinal phosphodiesterases → nucleotides. Nucleotidases and phosphatases → nucleosides. Nucleosidases (or nucleoside phosphorylases, NP) cleave glycosidic bond → free base + ribose (or ribose-1-phosphate). The majority of dietary purines and pyrimidines are degraded (not salvaged). Nucleoside phosphorylase: nucleoside + Pi → base + ribose-1-phosphate. Nucleosidase: nucleoside + H₂O → base + ribose.",
+      "concepts": ["nucleotide_degradation_overview", "nucleases", "nucleotidases", "nucleoside_phosphorylase", "nucleosidase", "dietary_nucleic_acids"],
+      "page_ref": 2,
+      "has_key_figure": true
+    },
+    {
+      "slide": 587,
+      "title": "Purine catabolism in animals — pathway to uric acid",
+      "content": "AMP → IMP (AMP deaminase: −NH₃) or → adenosine (nucleotidase) → inosine (adenosine deaminase: −NH₃). GMP → guanosine (nucleotidase) → guanine (PNP) → xanthine (guanine deaminase: −NH₃). IMP → inosine (nucleotidase) → hypoxanthine (PNP). XMP → xanthosine (nucleotidase) → xanthine (PNP). Then: hypoxanthine → xanthine → uric acid (xanthine oxidase, 2 steps, produces H₂O₂ each). Note: AMP and adenosine are deaminated to IMP/inosine first (not directly processed by PNP) since AMP/adenosine are not substrates for purine nucleoside phosphorylase.",
+      "concepts": ["purine_catabolism", "AMP_deaminase", "adenosine_deaminase", "purine_nucleoside_phosphorylase", "xanthine_oxidase", "uric_acid", "hypoxanthine", "xanthine"],
+      "page_ref": 3,
+      "has_key_figure": true
+    },
+    {
+      "slide": 588,
+      "title": "Uric acid as end product — species variation",
+      "content": "Uric acid is always the final product of purine degradation in animals, but downstream pathways differ by organism. Uric acid exists in keto and enol forms (pKa = 5.4). In humans, uric acid is the final excretion product. Other organisms further degrade uric acid: allantoin (urate oxidase, Cu-dependent, in most mammals), allantoic acid (allantoinase), urea (allantoicase), ammonia (urease). The further degradation depends on water availability and evolutionary adaptation.",
+      "concepts": ["uric_acid_keto_enol", "urate_oxidase", "allantoin", "species_variation_purine", "evolutionary_adaptation", "Cu_dependent_oxidase"],
+      "page_ref": 4
+    },
+    {
+      "slide": 589,
+      "title": "Adenosine deaminase (ADA) deficiency — SCID",
+      "content": "ADA is a TIM barrel (8-stranded α/β barrel) with a Zn²⁺ in the active site. Nonfunctional ADA variants cause severe combined immunodeficiency disease (SCID, 'bubble boy disease'): complete loss of T- and B-lymphocyte-mediated immune response (both cellular and humoral immunity absent). Severely affected individuals die within the first years of life. X-ray structure: PDB shows ADA with a transition-state analog bound; mutations R101W/Q and K80R identified in SCID patients.",
+      "concepts": ["ADA_adenosine_deaminase", "SCID", "TIM_barrel", "zinc_active_site", "T_B_lymphocytes", "humoral_cellular_immunity"],
+      "page_ref": 5,
+      "has_key_figure": true
+    },
+    {
+      "slide": 590,
+      "title": "Molecular cause of SCID — dATP accumulation",
+      "content": "ADA deficiency causes 50–100-fold elevated dATP levels. dATP inhibits ribonucleotide reductase → blocks synthesis of other deoxyribonucleotides (dCTP, etc.) required for cell division → lymphocytes cannot proliferate. Tissue-specific effect: lymphoid tissue is highly active in producing phosphorylated deoxyadenosine. Additionally, deoxyadenosine causes suicide inhibition of SAHase (SAH hydrolase) → SAH accumulates → inhibits SAM-dependent methylases required for normal cell function. Treatment: gene therapy has cured several children (2002) but was suspended due to oncogenicity concerns.",
+      "concepts": ["dATP_accumulation", "ribonucleotide_reductase_inhibition", "lymphocyte_proliferation", "SAHase_inhibition", "SAH_accumulation", "methylation_blockade", "SCID_treatment"],
+      "page_ref": 6
+    },
+    {
+      "slide": 591,
+      "title": "Suicide inhibition of SAHase by 2'-deoxyadenosine",
+      "content": "SAHase uses tightly bound NAD⁺ to oxidize the 3'-OH of adenosine to a 3'-keto intermediate during hydrolysis. 2'-deoxyadenosine (lacking the 2'-OH) proceeds through the early oxidation step (NAD⁺ → NADH) to give a 3'-keto intermediate, but the subsequent steps cannot complete normally. The reduced enzyme (NADH form) dissociates the dead-end intermediate, trapping SAHase in its reduced, inactive state. This is suicide inhibition: the enzyme catalyzes the first step of its own inhibitor's conversion but cannot turn over. Natural substrate (adenosine) has 2'-OH and is processed normally.",
+      "concepts": ["SAHase_suicide_inhibition", "deoxyadenosine_mechanism", "NAD_NADH_trapped", "3_keto_intermediate", "2_deoxy_suicide", "dead_end_complex"],
+      "page_ref": 7,
+      "has_key_figure": true
+    },
+    {
+      "slide": 592,
+      "title": "ADA and sleep — D8N mutation and sleep homeostasis",
+      "content": "An asymptomatic ADA variant: G22A transition (D8N mutation) in humans. Heterozygous G/A individuals show 20–30% lower ADA activity in erythrocytes and leucocytes. Adenosine is an important neuromodulator in the brain, implicated in regulation of sleep homeostasis (adenosine promotes sleep drive). Hypothesis: lower ADA activity in D8N carriers leads to elevated adenosine → altered sleep homeostasis.",
+      "concepts": ["ADA_D8N_mutation", "adenosine_neuromodulator", "sleep_homeostasis", "ADA_G22A", "adenosine_sleep_drive", "heterozygous_effect"],
+      "page_ref": 8
+    },
+    {
+      "slide": 593,
+      "title": "Human sleep phases",
+      "content": "EEG characterization of sleep: During wakefulness, 10 Hz waves dominate. Deep sleep (stages 3+4): slow delta waves of 1–4 Hz. Deep sleep is followed by REM (Rapid Eye Movement) sleep: EEG activity is similar to wakefulness but eye movements are observable; this is when dreaming occurs. REM sleep is followed by another cycle starting at stage 2 Non-REM sleep.",
+      "concepts": ["sleep_phases", "EEG_waves", "delta_waves", "REM_sleep", "non_REM_sleep", "sleep_staging"],
+      "page_ref": 9,
+      "has_key_figure": true
+    },
+    {
+      "slide": 594,
+      "title": "Sleep cycles",
+      "content": "Humans have up to 5 sleep cycles per night. Each cycle: stage 2 NREM → deep sleep (stages 3+4) → REM sleep → back to stage 2 NREM. The duration of REM sleep increases in each successive cycle (later cycles have more dreaming). Deep sleep (slow-wave sleep) is concentrated in the earlier cycles. Source: Alexander Borbely, 'Das Geheimnis des Schlafs.'",
+      "concepts": ["sleep_cycles", "5_cycles_per_night", "REM_duration_increases", "slow_wave_sleep", "Borbely", "sleep_architecture"],
+      "page_ref": 10,
+      "has_key_figure": true
+    },
+    {
+      "slide": 595,
+      "title": "Spectral analysis of sleep waves",
+      "content": "Deep sleep is characterized by slow waves (especially 1–4 Hz, 'slow wave sleep'). During REM sleep, slow waves (1–16 Hz) are drastically reduced. The intensity of slow waves decreases across successive sleep cycles throughout the night. Spectral analysis allows quantitative measurement of sleep depth and quality.",
+      "concepts": ["spectral_analysis", "slow_wave_intensity", "REM_slow_wave_reduction", "sleep_depth_measurement", "1_4Hz_delta"],
+      "page_ref": 11,
+      "has_key_figure": true
+    },
+    {
+      "slide": 596,
+      "title": "ADA D8N mutation affects sleep quality",
+      "content": "Study (Retey et al., PNAS 2005): G/A genotype individuals (heterozygous D8N) had fewer nighttime awakenings than G/G. G/A individuals showed double the amount of stage 4 deep sleep and 30 min more slow-wave sleep per 8-hour period vs G/G. Conclusion: a single mutation in an adenosine-metabolizing enzyme affects the pattern and quality of sleep. This provides direct in vivo evidence that endogenous adenosine levels regulate slow-wave sleep intensity in humans.",
+      "concepts": ["ADA_D8N_sleep_study", "slow_wave_sleep_increase", "stage4_deep_sleep", "Retey_PNAS_2005", "adenosine_sleep_regulation", "genetic_variation_sleep"],
+      "page_ref": 12
+    },
+    {
+      "slide": 597,
+      "title": "The purine nucleotide cycle",
+      "content": "The purine nucleotide cycle operates in muscle tissue: AMP → (IMP + NH₄⁺) [AMP deaminase] → (adenylosuccinate) [adenylosuccinate synthetase, uses aspartate + GTP] → (AMP + fumarate) [adenylosuccinate lyase]. Net effect: deamination of aspartate → fumarate + NH₄⁺. In muscle, this cycle feeds fumarate into the TCA cycle (anaplerosis) to 'kick-start' the TCA cycle during intense exercise when intermediates are depleted.",
+      "concepts": ["purine_nucleotide_cycle", "AMP_deaminase", "adenylosuccinate_synthetase", "fumarate_anaplerosis", "muscle_TCA_cycle", "aspartate_deamination"],
+      "page_ref": 13,
+      "has_key_figure": true
+    },
+    {
+      "slide": 598,
+      "title": "Xanthine oxidase — structure and catalysis",
+      "content": "Xanthine oxidase (XO) is a large dimer (130 kDa per subunit). Each subunit contains: one FAD, two different Fe-S clusters, and one molybdopterin cofactor (Mo). Reaction: hypoxanthine + H₂O + O₂ → xanthine + H₂O₂ (and xanthine + H₂O + O₂ → uric acid + H₂O₂). Oxygen is the terminal electron acceptor, reduced to peroxide (H₂O₂), which must be degraded by catalase. The Mo cofactor undergoes Mo⁶⁺/Mo⁴⁺ cycling during hydroxylation.",
+      "concepts": ["xanthine_oxidase", "molybdopterin", "FAD_Fe_S", "H2O2_production", "Mo_cofactor", "hydroxylation", "catalase"],
+      "page_ref": 14,
+      "has_key_figure": true
+    },
+    {
+      "slide": 599,
+      "title": "Xanthine oxidase structure",
+      "content": "The xanthine oxidase subunit is organized with distinct cofactor domains: the Mo-pterin domain binds the molybdopterin cofactor where substrate oxidation occurs; two Fe-S cluster domains (FeS-I and FeS-II) conduct electrons; FAD is the final electron carrier before O₂. Electrons flow: substrate → Mo → FeS-I → FeS-II → FAD → O₂ (generating H₂O₂). This structural organization allows electron transfer across ~40 Å.",
+      "concepts": ["xanthine_oxidase_structure", "Mo_pterin_domain", "FeS_clusters", "FAD_terminal", "electron_transfer_chain", "substrate_to_O2"],
+      "page_ref": 15,
+      "has_key_figure": true
+    },
+    {
+      "slide": 600,
+      "title": "The fate of uric acid — species-dependent degradation",
+      "content": "Uric acid degradation pathway (species-dependent): uric acid → allantoin (urate oxidase, Cu-dependent, 2H₂O + O₂ → H₂O₂ + CO₂; in most non-primate mammals) → allantoic acid (allantoinase, + H₂O; in bony fish) → urea + glyoxylic acid (allantoicase; in cartilaginous fish) → 4 NH₄⁺ + 2 CO₂ (urease; in marine invertebrates). Primates, birds, and reptiles all excrete uric acid. Birds/reptiles/insects also excrete amino acid nitrogen as uric acid via purine biosynthesis (not urea). Excreted as uric acid crystals (paste) in birds/reptiles.",
+      "concepts": ["uric_acid_degradation", "allantoin", "allantoic_acid", "species_variation", "urate_oxidase", "Cu_dependent", "glyoxylic_acid"],
+      "page_ref": 16,
+      "has_key_figure": true
+    },
+    {
+      "slide": 601,
+      "title": "Guano — historical and biological context",
+      "content": "Guano (seabird droppings, uric acid crystals from birds) was introduced to Europe from Peru by Alexander von Humboldt in 1804. By 1840, guano became the dominant agricultural fertilizer. Main source: Peru (Chincha Islands off the coast), deposited by pelicans and cormorants along the Humboldt current. 1848–1875: Peru exported 20 million tons of guano to the US and Europe (net profit: $60/ton). Peru's major income source; led to the 'Guano War' with Spain (1865–1866). Deposits grew up to 50 m thick over 2500 years due to dry climate.",
+      "concepts": ["guano", "uric_acid_fertilizer", "von_Humboldt", "Chincha_Islands", "guano_war", "Humboldt_current"],
+      "page_ref": 17
+    },
+    {
+      "slide": 602,
+      "title": "Gout — hyperuricemia and uric acid crystallization",
+      "content": "Gout is caused by elevated uric acid levels in body fluids (hyperuricemia). Uric acid crystals (monosodium urate) deposit in joints (typically toes/fingers first), causing intense inflammation. Crystals can also form in kidneys (kidney stones) and ureters. Causes: impaired uric acid excretion, excessive purine intake, or metabolic defects (e.g., HGPRT deficiency causing Lesch-Nyhan syndrome with excessive purine synthesis). Treatments: low-purine diet (avoid meat/seafood), allopurinol (XO inhibitor), colchicine (for acute attacks).",
+      "concepts": ["gout", "hyperuricemia", "uric_acid_crystals", "monosodium_urate", "HGPRT_deficiency", "Lesch_Nyhan", "allopurinol", "colchicine"],
+      "page_ref": 18
+    },
+    {
+      "slide": 603,
+      "title": "Colchicine — first treatment for gout (>2000 years)",
+      "content": "Colchicine has been used for >2000 years to relieve gout symptoms. Source: autumn crocus (Colchicum autumnale, lily family). Mechanism: colchicine binds to tubulin and prevents macrophage and leukocyte migration and phagocytosis, thus reducing pain and inflammation. Colchicine is highly toxic: lethal dose ~43 µg/kg body weight (inhibits mitosis). Still used in modern therapy for acute gout attacks. Greek physician Aretaeus (2nd century AD) documented gout pain.",
+      "concepts": ["colchicine", "Colchicum_autumnale", "tubulin_binding", "anti_inflammatory", "gout_treatment", "mitosis_inhibition", "toxicity"],
+      "page_ref": 19
+    },
+    {
+      "slide": 604,
+      "title": "Allopurinol — mechanism of XO inhibition",
+      "content": "Allopurinol (a hypoxanthine isomer with N-C transposition at positions 7,8) is metabolized by xanthine oxidase → alloxanthine. Alloxanthine is a tight-binding inhibitor: it does not dissociate from the reduced (Mo⁴⁺) form of XO, trapping XO in an inactive state. Thus XO cannot oxidize hypoxanthine → xanthine → uric acid. Result: hypoxanthine and xanthine (both more soluble than uric acid: 1.4 g/L and 0.15 g/L vs 0.05 g/L for uric acid) are excreted instead of uric acid. Developed by Gertrude Elion and George Hitchings (Nobel Prize 1988).",
+      "concepts": ["allopurinol", "alloxanthine", "XO_inhibition", "tight_binding_inhibitor", "Mo4_reduced_state", "hypoxanthine_solubility", "Elion_Hitchings"],
+      "page_ref": 20
+    },
+    {
+      "slide": 605,
+      "title": "Pyrimidine degradation — reductive pathway",
+      "content": "Pyrimidines (CMP, UMP, dTMP) are first dephosphorylated (nucleotidases), then: CMP/cytidine → UMP/uridine by cytidine deaminase (−NH₃). Nucleoside phosphorylase cleaves glycosidic bond → uracil or thymine + (d)ribose-1-P. Unlike purines, pyrimidines are degraded reductively (not oxidatively): uracil + NADPH + H⁺ → dihydrouracil (dihydrouracil dehydrogenase); thymine → dihydrothymine. Dihydrouracil then proceeds to β-alanine; dihydrothymine to β-aminoisobutyrate.",
+      "concepts": ["pyrimidine_degradation", "cytidine_deaminase", "uridine_phosphorylase", "dihydrouracil", "reductive_pathway", "NADPH_pyrimidine", "beta_alanine"],
+      "page_ref": 21,
+      "has_key_figure": true
+    },
+    {
+      "slide": 606,
+      "title": "Pyrimidine degradation — β-alanine and TCA intermediates",
+      "content": "Continuation: dihydrouracil + H₂O → β-ureidopropionate (hydropyrimidine hydratase). β-Ureidopropionate + H₂O → β-alanine + NH₄⁺ + CO₂ (β-ureidopropionase). β-Alanine + α-KG → malonic semialdehyde + Glu (aminotransferase). Malonic semialdehyde + CoA + NAD⁺ → malonyl-CoA + NADH → fatty acid biosynthesis. For thymine: dihydrothymine → β-ureidoisobutyrate → β-aminoisobutyrate → methylmalonic semialdehyde → methylmalonyl-CoA → succinyl-CoA → TCA cycle. Both uracil and thymine degradation products ultimately connect to central metabolism.",
+      "concepts": ["beta_ureidopropionase", "beta_alanine", "malonyl_CoA", "methylmalonyl_CoA", "succinyl_CoA", "pyrimidine_TCA_connection", "hydropyrimidine_hydratase"],
+      "page_ref": 22,
+      "has_key_figure": true
+    }
+  ]
+}

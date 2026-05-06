@@ -1,0 +1,228 @@
+{
+  "source": "ch15",
+  "file": "chapter 15_2018.pdf",
+  "title": "Citric Acid Cycle",
+  "notes": "page_ref = PDF page number (1-indexed) within this chapter's file. Slide numbers: slide = page_ref + 450. Page 1 (title) skipped.",
+  "slides": [
+    {
+      "slide": 452,
+      "title": "Citric acid cycle — role as metabolic hub",
+      "content": "The citric acid cycle (TCA cycle) continues where glycolysis left off: oxidizes pyruvate to CO₂. Electrons from oxidation are ultimately transferred to O₂. The cycle is a central metabolic hub that also oxidizes acetyl-CoA derived from fatty acids and amino acids. All fatty acids are broken down to acetyl-CoA. The cycle is therefore described as the 'hub of metabolic chemistry'.",
+      "concepts": ["citric_acid_cycle", "TCA_cycle", "metabolic_hub", "pyruvate_oxidation", "fatty_acid_catabolism", "amino_acid_catabolism"],
+      "page_ref": 2,
+      "has_key_figure": true
+    },
+    {
+      "slide": 453,
+      "title": "Citric acid cycle — overview and energy yield",
+      "content": "8 reactions convert one acetyl-CoA into 2 CO₂. Net equation: 3NAD⁺ + FAD + GDP + Pi + acetyl-CoA + 2H₂O → 3NADH + FADH₂ + GTP + CoA + 2CO₂ + 3H⁺. First recognized as a cycle by Hans Krebs (1937) → also called Krebs cycle or tricarboxylic acid (TCA) cycle. In eukaryotes: cycle occurs in the mitochondrial matrix. Cycle intermediates are also precursors for biosynthetic reactions.",
+      "concepts": ["TCA_overview", "Hans_Krebs", "Krebs_cycle", "NADH_yield", "FADH2_yield", "GTP_yield", "mitochondrial_matrix"],
+      "page_ref": 3
+    },
+    {
+      "slide": 454,
+      "title": "The citric acid cycle — full diagram",
+      "content": "8 steps: 1) Citrate synthase: OAA + acetyl-CoA → citrate. 2) Aconitase: citrate → isocitrate. 3) Isocitrate dehydrogenase: isocitrate → α-ketoglutarate + CO₂ + NADH. 4) α-Ketoglutarate dehydrogenase: α-KG → succinyl-CoA + CO₂ + NADH. 5) Succinyl-CoA synthetase: succinyl-CoA → succinate + GTP. 6) Succinate dehydrogenase: succinate → fumarate + FADH₂. 7) Fumarase: fumarate → malate. 8) Malate dehydrogenase: malate → OAA + NADH.",
+      "concepts": ["TCA_steps", "citrate_synthase", "aconitase", "isocitrate_dehydrogenase", "alpha_ketoglutarate_dehydrogenase", "succinyl_CoA_synthetase", "succinate_dehydrogenase", "fumarase", "malate_dehydrogenase"],
+      "page_ref": 4,
+      "has_key_figure": true
+    },
+    {
+      "slide": 455,
+      "title": "Pyruvate dehydrogenase complex (PDC) — synthesis of acetyl-CoA",
+      "content": "The fuel for the TCA cycle is acetyl-CoA. Pyruvate (from glycolysis) is converted to acetyl-CoA by the pyruvate dehydrogenase multienzyme complex. Three enzymes: E1 = pyruvate dehydrogenase (TPP), E2 = dihydrolipoyl transacetylase (lipoamide, CoA), E3 = dihydrolipoyl dehydrogenase (FAD, NAD⁺). Net: pyruvate + NAD⁺ + CoA → acetyl-CoA + CO₂ + NADH. Irreversible oxidative decarboxylation.",
+      "concepts": ["pyruvate_dehydrogenase_complex", "PDC", "E1_E2_E3", "acetyl_CoA_synthesis", "oxidative_decarboxylation", "pyruvate_to_acetyl_CoA"],
+      "page_ref": 5
+    },
+    {
+      "slide": 456,
+      "title": "PDC structure — multienzyme complex advantages",
+      "content": "E. coli PDC: 4600 kDa particle, ~300 Å diameter. Core: 24 E2 subunits forming a cube; surrounded by 24 E1 + 12 E3. Advantages of multienzyme complexes: 1) Short substrate traveling distances → enhanced reaction rates. 2) Substrate channeling → minimizes substrate loss to side reactions. 3) Coordinated regulation of all three reactions.",
+      "concepts": ["PDC_structure", "multienzyme_complex", "substrate_channeling", "E2_core", "coordinated_regulation"],
+      "page_ref": 6,
+      "has_key_figure": true
+    },
+    {
+      "slide": 457,
+      "title": "PDC — five reaction steps",
+      "content": "Step 1 (E1, TPP): Pyruvate decarboxylated → hydroxyethyl-TPP (CO₂ released). Step 2 (E2, lipoamide): Hydroxyethyl group transferred to lipoamide → acetyl-dihydrolipoamide (oxidized). Step 3 (E2, CoA): CoA displaces acetyl group from lipoamide → acetyl-CoA + dihydrolipoamide. Steps 4–5 (E3, FAD/NAD⁺): Dihydrolipoamide reoxidized by FAD → FADH₂; FADH₂ reoxidized by NAD⁺ → NADH. Lipoamide regenerated.",
+      "concepts": ["PDC_mechanism_steps", "hydroxyethyl_TPP", "lipoamide", "acetyl_CoA_formation", "FAD_NAD_regeneration", "five_step_mechanism"],
+      "page_ref": 7,
+      "has_key_figure": true
+    },
+    {
+      "slide": 458,
+      "title": "Cofactors of the pyruvate dehydrogenase reaction",
+      "content": "5 cofactors: TPP (bound to E1) → decarboxylates pyruvate to hydroxyethyl-TPP. Lipoic acid (covalently linked to Lys on E2, as lipoamide) → accepts hydroxyethyl from TPP as an acetyl group. CoA (substrate for E2) → accepts acetyl from lipoamide → acetyl-CoA. FAD (bound to E3) → reoxidizes dihydrolipoamide. NAD⁺ (substrate for E3) → accepts electrons from FADH₂ → NADH.",
+      "concepts": ["PDC_cofactors", "TPP", "lipoamide", "lipoic_acid", "CoA", "FAD", "NAD", "cofactor_roles"],
+      "page_ref": 8,
+      "has_key_figure": true
+    },
+    {
+      "slide": 459,
+      "title": "PDC E1 — pyruvate decarboxylase reaction",
+      "content": "E1 reaction is identical to yeast pyruvate decarboxylase: TPP ylide attacks pyruvate carbonyl → covalent adduct → CO₂ released → hydroxyethyl-TPP-E1 formed. The hydroxyethyl carbanion is stabilized by the thiazolium ring. Key difference from free pyruvate decarboxylase: in PDC, the hydroxyethyl group is transferred to E2's lipoamide rather than released as acetaldehyde.",
+      "concepts": ["E1_mechanism", "pyruvate_decarboxylase", "TPP_ylide", "hydroxyethyl_TPP", "thiazolium_carbanion"],
+      "page_ref": 9,
+      "has_key_figure": true
+    },
+    {
+      "slide": 460,
+      "title": "PDC E2 — dihydrolipoyl transacetylase and the lipoyllysyl arm",
+      "content": "E2 contains lipoic acid covalently attached to a specific Lys residue via an amide bond → lipoyllysyl arm (like biocytin). Arm is fully extended: 14 Å (like biotin). The flexible arm allows the lipoamide head to visit both the E1 active site (pick up hydroxyethyl group as acetyl) and the E3 active site (get reoxidized). The E2-bound acetyl group is then transferred to CoA.",
+      "concepts": ["E2_dihydrolipoyl_transacetylase", "lipoyllysyl_arm", "lipoamide", "swinging_arm", "14_A_arm", "substrate_channeling"],
+      "page_ref": 10,
+      "has_key_figure": true
+    },
+    {
+      "slide": 461,
+      "title": "PDC — transesterification and E3 regeneration",
+      "content": "E2 second reaction: CoA-SH displaces acetyl from acetyl-dihydrolipoamide (transesterification) → acetyl-CoA + dihydrolipoamide. E3 regeneration (3 steps): 1) Internal disulfide of E3 oxidizes dihydrolipoamide (disulfide interchange) → lipoamide-S-S reformed. 2) Reduced E3-SH groups reoxidized by FAD → FADH₂. 3) FADH₂ reoxidized by NAD⁺ → NADH + H⁺. Lipoamide and FAD are prosthetic groups; CoA and NAD⁺ are cosubstrates.",
+      "concepts": ["E3_regeneration", "transesterification", "disulfide_interchange", "FAD_regeneration", "NAD_reduction", "lipoamide_regeneration"],
+      "page_ref": 11,
+      "has_key_figure": true
+    },
+    {
+      "slide": 462,
+      "title": "Arsenic toxicity — dihydrolipoamide inhibition",
+      "content": "Arsenite and organic arsenicals react with sulfhydryl compounds including dihydrolipoamide → form stable cyclic arsenical chelates. This inhibits E2 of both pyruvate dehydrogenase and α-ketoglutarate dehydrogenase → halts respiration. Interestingly, bacterial enzymes are more sensitive than mammalian enzymes → this selectivity was exploited in early 20th century antibiotics (e.g. Salvarsan against Treponema pallidum).",
+      "concepts": ["arsenic_toxicity", "arsenite", "dihydrolipoamide_inhibition", "lipoamide_sulfhydryl", "respiration_inhibition", "Salvarsan", "antibiotic_selectivity"],
+      "page_ref": 12,
+      "has_key_figure": true
+    },
+    {
+      "slide": 463,
+      "title": "Lipoic acid derivatives in asparagus — smelly urine",
+      "content": "Asparagus (Asparagus officinalis) contains lipoic acid derivatives including asparagus acid (1,2-dithiolan-4-carbonic acid) and its methyl ester. Enzymatic degradation of these sulfur-containing compounds by ~40% of humans (genetic variation) produces volatile odorous metabolites (S-methylthioacrylate, S-methyl-3-(methylthio)thiopropionate) → characteristic asparagus urine odor.",
+      "concepts": ["asparagus_acid", "lipoic_acid_derivatives", "volatile_sulfur_compounds", "genetic_variation", "secondary_metabolites"],
+      "page_ref": 13
+    },
+    {
+      "slide": 464,
+      "title": "TCA step 1 — Citrate synthase: C-C bond formation",
+      "content": "Citrate synthase condenses OAA + acetyl-CoA → citryl-CoA → citrate + CoA. Mechanism: acid-base catalysis using His320 and His274 (abstracts protons) and Asp375. Notable: one of the few enzymes that forms a C-C bond WITHOUT metal ion catalysis. Thermodynamic driving force: hydrolysis of the thioester bond in citryl-CoA (−31.5 kJ/mol) makes the reaction essentially irreversible (ΔG°'≈−32 kJ/mol).",
+      "concepts": ["citrate_synthase", "C_C_bond_formation", "acid_base_catalysis", "OAA_acetyl_CoA", "thioester_hydrolysis", "His320_His274_Asp375"],
+      "page_ref": 14,
+      "has_key_figure": true
+    },
+    {
+      "slide": 465,
+      "title": "TCA step 2 — Aconitase: citrate to isocitrate",
+      "content": "Aconitase reversibly isomerizes citrate → cis-aconitate → isocitrate (two dehydration/rehydration steps). Contains an iron-sulfur ([4Fe-4S]) cluster: unusual here because aconitase catalyzes a redox-NEUTRAL reaction. The Fe-S cluster likely stabilizes a transient hydroxyl anion during the reaction. Iron availability affects aconitase activity → potential regulation of TCA cycle.",
+      "concepts": ["aconitase", "iron_sulfur_cluster", "citrate_to_isocitrate", "cis_aconitate", "redox_neutral_isomerization", "Fe_S_cluster"],
+      "page_ref": 15,
+      "has_key_figure": true
+    },
+    {
+      "slide": 466,
+      "title": "Fluoroacetate — lethal biosynthesis via aconitase inhibition",
+      "content": "Fluoroacetic acid (occurs naturally in S. African and Australian plants) is a potent TCA cycle inhibitor via 'lethal biosynthesis': Fluoroacetate itself is NOT toxic, but is converted in vivo to fluoroacetyl-CoA → condenses with OAA via citrate synthase → fluorocitrate. Fluorocitrate is a pseudosubstrate that binds aconitase and CANNOT undergo dehydration → blocks the TCA cycle. First biochemical example of lethal biosynthesis.",
+      "concepts": ["fluoroacetate", "lethal_biosynthesis", "fluorocitrate", "aconitase_inhibition", "pseudosubstrate", "toxic_plant_compound"],
+      "page_ref": 16,
+      "has_key_figure": true
+    },
+    {
+      "slide": 467,
+      "title": "Fluoroacetate toxicity — kangaroos and Gastrolobium",
+      "content": "Fluoroacetate lethal dose: ~1 mg/kg body weight for most mammals. 34 species of Gastrolobium and Oxylobium (legumes, Western Australia) contain up to 2.65 g fluoroacetate/kg fresh leaf. Bettongia kangaroos have evolved tolerance through detoxification by glutathione conjugation. Classic example of co-evolutionary chemical arms race between plant and herbivore.",
+      "concepts": ["fluoroacetate_ecology", "Gastrolobium", "Bettongia_kangaroos", "glutathione_detoxification", "plant_defense", "co_evolution"],
+      "page_ref": 17
+    },
+    {
+      "slide": 468,
+      "title": "TCA step 3 — Isocitrate dehydrogenase: first CO₂ and NADH",
+      "content": "Isocitrate dehydrogenase (IDH) catalyzes oxidative decarboxylation of isocitrate → α-ketoglutarate + CO₂ + NADH. Mechanism: oxidation to oxalosuccinate intermediate → decarboxylation. Requires Mn²⁺ (or Mg²⁺). First CO₂ and NADH in the cycle. Note: this carbon was originally part of OAA (not the acetyl-CoA that entered). Similar to 6-phosphogluconate dehydrogenase in PPP.",
+      "concepts": ["isocitrate_dehydrogenase", "IDH", "oxidative_decarboxylation", "alpha_ketoglutarate", "first_CO2", "Mn_cofactor", "oxalosuccinate"],
+      "page_ref": 18,
+      "has_key_figure": true
+    },
+    {
+      "slide": 469,
+      "title": "TCA step 4 — α-Ketoglutarate dehydrogenase: second CO₂ and NADH",
+      "content": "α-Ketoglutarate dehydrogenase complex catalyzes oxidative decarboxylation of α-ketoglutarate → succinyl-CoA + CO₂ + NADH. Chemically identical to the pyruvate dehydrogenase reaction (both are α-keto acid dehydrogenases). Uses same multienzyme complex architecture (analogous E1-E2-E3 with TPP, lipoamide, FAD, NAD⁺). E3 subunit is IDENTICAL to that of PDC. Second CO₂ also from OAA carbon (not acetyl-CoA).",
+      "concepts": ["alpha_ketoglutarate_dehydrogenase", "succinyl_CoA", "second_CO2", "alpha_keto_acid_dehydrogenase", "PDC_analogy", "E3_shared"],
+      "page_ref": 19,
+      "has_key_figure": true
+    },
+    {
+      "slide": 470,
+      "title": "TCA step 5 — Succinyl-CoA synthetase: GTP synthesis",
+      "content": "Succinyl-CoA synthetase (succinate thiokinase) couples thioester hydrolysis to GTP synthesis in 3 steps: 1) Succinyl-CoA + Pi → succinyl-phosphate + CoA (acyl phosphate formation). 2) Succinyl-P + His → succinate + phospho-His (kinase). 3) Phospho-His + GDP → His + GTP. The phosphohistidine is a transiently 'hot potato' passed between active sites. Net: substrate-level phosphorylation via thioester energy.",
+      "concepts": ["succinyl_CoA_synthetase", "substrate_level_phosphorylation", "GTP_synthesis", "phosphohistidine", "thioester_hydrolysis", "succinate"],
+      "page_ref": 20,
+      "has_key_figure": true
+    },
+    {
+      "slide": 471,
+      "title": "TCA step 6 — Succinate dehydrogenase: covalently bound FAD",
+      "content": "Succinate dehydrogenase (SDH, Complex II of ETC) oxidizes succinate → fumarate + FADH₂. Unlike most flavoenzymes, SDH has FAD COVALENTLY bound (via C8a to a His residue). This raises the FAD reduction potential to match the succinate/fumarate couple. SDH is the only membrane-bound enzyme of the TCA cycle and directly links the cycle to the electron transport chain.",
+      "concepts": ["succinate_dehydrogenase", "FADH2_production", "covalently_bound_FAD", "fumarate", "ETC_complex_II", "membrane_bound"],
+      "page_ref": 21,
+      "has_key_figure": true
+    },
+    {
+      "slide": 472,
+      "title": "TCA step 7 — Fumarase: hydration via carbanion",
+      "content": "Fumarase hydrates fumarate → L-malate (anti addition of H₂O across the double bond). Mechanism proceeds via a carbanion transition state. Stereospecific: only the L-isomer of malate is produced (trans addition). Fumarase is highly efficient (near-diffusion limit).",
+      "concepts": ["fumarase", "fumarate_hydration", "malate", "carbanion_transition_state", "stereospecificity", "anti_addition"],
+      "page_ref": 22,
+      "has_key_figure": true
+    },
+    {
+      "slide": 473,
+      "title": "TCA step 8 — Malate dehydrogenase: regenerating OAA",
+      "content": "Malate dehydrogenase oxidizes malate → oxaloacetate + NADH. Endergonic under standard conditions (ΔG°'=+29.7 kJ/mol) → [OAA] at equilibrium is very low. However, the subsequent citrate synthase reaction is strongly exergonic (ΔG°'≈−32 kJ/mol) → pulls step 8 forward. This 'thermodynamic coupling' between adjacent reactions drives the cycle forward despite the endergonic step 8.",
+      "concepts": ["malate_dehydrogenase", "OAA_regeneration", "endergonic_step", "thermodynamic_coupling", "NAD_reduction", "citrate_synthase_coupling"],
+      "page_ref": 23,
+      "has_key_figure": true
+    },
+    {
+      "slide": 474,
+      "title": "ATP accounting — complete oxidation of glucose",
+      "content": "Per glucose: Glycolysis: 2 NADH (cytosol) → 6 ATP (via shuttle); 2 ATP direct. Pyruvate→acetyl-CoA: 2 NADH → 6 ATP. TCA cycle (×2): 6 NADH → 18 ATP; 2 FADH₂ → 4 ATP; 2 GTP → 2 ATP. Total: 38 ATP/glucose (or ~36 when cytosolic NADH enters via glycerophosphate shuttle). Per acetyl-CoA: 3 NADH + 1 FADH₂ + 1 GTP = ~12 ATP. Aerobic oxidation vs. fermentation (2 ATP) represents an ~19× increase in energy yield.",
+      "concepts": ["ATP_accounting", "total_38_ATP", "NADH_ATP_ratio", "FADH2_ATP_ratio", "aerobic_vs_anaerobic", "metabolic_efficiency"],
+      "page_ref": 24,
+      "has_key_figure": true
+    },
+    {
+      "slide": 475,
+      "title": "Regulation of the citric acid cycle",
+      "content": "Potential regulation points = exergonic steps: citrate synthase, isocitrate dehydrogenase (IDH), α-ketoglutarate dehydrogenase. Three regulatory mechanisms: 1) Substrate availability (acetyl-CoA, OAA, NAD⁺). 2) Product inhibition: NADH inhibits IDH and α-KGDH; succinyl-CoA inhibits citrate synthase and α-KGDH; citrate inhibits citrate synthase. 3) Competitive feedback: ATP inhibits IDH; ADP activates IDH.",
+      "concepts": ["TCA_regulation", "isocitrate_dehydrogenase_regulation", "NADH_inhibition", "citrate_synthase_regulation", "ATP_ADP_regulation", "product_inhibition"],
+      "page_ref": 25,
+      "has_key_figure": true
+    },
+    {
+      "slide": 476,
+      "title": "Citric acid cycle — amphibolic nature and anaplerosis",
+      "content": "Amphibolic = both catabolic and anabolic: TCA intermediates serve as precursors for biosynthesis (OAA → gluconeogenesis; α-KG → amino acid synthesis; succinyl-CoA → porphyrin synthesis; acetyl-CoA → fatty acid biosynthesis). Acetyl-CoA for fatty acid biosynthesis leaves the mitochondria as citrate (no acetyl-CoA transporter) → cytosolic ATP-citrate lyase cleaves citrate → OAA + acetyl-CoA. Anaplerosis: pyruvate carboxylase replenishes OAA.",
+      "concepts": ["amphibolic_pathway", "anaplerosis", "OAA_gluconeogenesis", "ATP_citrate_lyase", "citrate_export", "fatty_acid_biosynthesis_link"],
+      "page_ref": 26,
+      "has_key_figure": true
+    },
+    {
+      "slide": 477,
+      "title": "Glyoxylate cycle — plants only",
+      "content": "Plants (and some microorganisms, NOT animals) have the glyoxylate cycle — a modified TCA cycle that allows net conversion of acetyl-CoA to OAA (for gluconeogenesis). Requires two additional enzymes: isocitrate lyase (isocitrate → succinate + glyoxylate) and malate synthase (glyoxylate + acetyl-CoA → malate). Net: 2 acetyl-CoA → OAA (vs 2 CO₂ in TCA). Glyoxylate cycle operates in glyoxysomes (mitochondrion + cytosol).",
+      "concepts": ["glyoxylate_cycle", "isocitrate_lyase", "malate_synthase", "plants_only", "glyoxysome", "acetyl_CoA_to_OAA", "gluconeogenesis_from_fat"],
+      "page_ref": 27,
+      "has_key_figure": true
+    },
+    {
+      "slide": 478,
+      "title": "Glyoxylate cycle — diagram",
+      "content": "The glyoxylate cycle avoids the two CO₂-releasing steps (isocitrate dehydrogenase and α-ketoglutarate dehydrogenase). Instead, isocitrate is cleaved by isocitrate lyase → succinate + glyoxylate. Glyoxylate reacts with acetyl-CoA (malate synthase) → malate → OAA. Net: 2 acetyl-CoA + 2NAD⁺ + FAD + 3H₂O → OAA + 2NADH + FADH₂ + 4H⁺.",
+      "concepts": ["glyoxylate_cycle_diagram", "glyoxylate", "succinate", "malate", "carbon_conservation", "acetyl_CoA_net_fixation"],
+      "page_ref": 28,
+      "has_key_figure": true
+    },
+    {
+      "slide": 479,
+      "title": "Glyoxylate cycle in germinating plant seeds",
+      "content": "In germinating seeds, glyoxysomes are surrounded by lipid bodies (triacylglycerides). Triglycerides are degraded → fatty acids → β-oxidation → acetyl-CoA. Acetyl-CoA enters glyoxylate cycle (in glyoxysome + mitochondrion) → OAA → gluconeogenesis (in cytosol) → glucose and sucrose for growing seedling. Animals lacking isocitrate lyase CANNOT make net glucose from acetyl-CoA (explains why fat cannot be net converted to glucose).",
+      "concepts": ["germinating_seeds", "seed_lipid_mobilization", "glyoxysome", "beta_oxidation_link", "fatty_acid_to_glucose", "animal_limitation"],
+      "page_ref": 29,
+      "has_key_figure": true
+    }
+  ]
+}

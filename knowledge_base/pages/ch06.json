@@ -1,0 +1,245 @@
+{
+  "source": "ch06",
+  "file": "chapter 6_2018.pdf",
+  "title": "Carbohydrates and Glycobiology",
+  "notes": "page_ref = PDF page number (1-indexed) within this chapter's file. Slide numbers start at 188 (pdf_page = slide_number - 187). has_key_figure = true means Claude should consider calling get_page_image to show the student the original diagram.",
+  "slides": [
+    {
+      "slide": 190,
+      "title": "Carbohydrates (saccharides) — introduction",
+      "content": "Saccharides (Greek: sakcharon, sugar) are the most abundant biological molecules. Unlike nucleotides and amino acids they consist of only three elements: C, O, H with general formula (C·H₂O)n where n≥3 (reason: plants synthesize glucose during photosynthesis). The basic carbohydrate unit is a monosaccharide; monosaccharides link to form di- and polysaccharides. Key roles: energy storage, structural components. NOT involved in catalytic (like proteins) or hereditary (like nucleic acids) processes. However, carbohydrates are involved in numerous and important biological recognition processes.",
+      "concepts": ["saccharides", "monosaccharide", "polysaccharide", "energy_storage", "structural_component", "biological_recognition"],
+      "page_ref": 3
+    },
+    {
+      "slide": 191,
+      "title": "Monosaccharides — definition and classification",
+      "content": "Definition: monosaccharides are aldehyde or ketone derivatives of straight-chain polyhydroxy alcohols containing at least three carbon atoms. Two types by carbonyl group: aldoses (carbonyl = aldehyde at C1) and ketoses (carbonyl = keto group, usually at C2). Classification by number of C-atoms: trioses (3C), tetroses (4C), pentoses (5C), hexoses (6C), heptoses (7C). Example: D-glucose = aldohexose with formula (C·H₂O)₆; has 4 chiral carbon centers (C2–C5) → 2⁴=16 stereoisomers exist.",
+      "concepts": ["monosaccharide", "aldose", "ketose", "triose", "pentose", "hexose", "chiral_center", "stereoisomers", "D_glucose"],
+      "page_ref": 4,
+      "has_key_figure": true
+    },
+    {
+      "slide": 192,
+      "title": "Stereochemistry of monosaccharides — Fischer convention (D/L)",
+      "content": "Fischer convention: D sugars have the same absolute configuration at the asymmetric center farthest from their carbonyl group as D-glyceraldehyde — i.e., the hydroxyl group at C5 of D-glucose is on the RIGHT in a Fischer projection. L sugars are the mirror images of their D counterparts. D-form exists in nature; L-form is rare or non-existent for most sugars.",
+      "concepts": ["Fischer_convention", "D_sugar", "L_sugar", "stereochemistry", "absolute_configuration", "D_glyceraldehyde", "chiral_center"],
+      "page_ref": 5,
+      "has_key_figure": true
+    },
+    {
+      "slide": 193,
+      "title": "Epimers",
+      "content": "Sugars that differ only by the configuration at ONE carbon atom are called epimers of one another. Example: D-glucose and D-mannose are C2-epimers — they differ only at the C2 position (H and OH are swapped). Note: D/L designation is based on the configuration at the highest-numbered chiral center, NOT at C2.",
+      "concepts": ["epimers", "D_glucose", "D_mannose", "stereochemistry", "C2_epimer"],
+      "page_ref": 6,
+      "has_key_figure": true
+    },
+    {
+      "slide": 194,
+      "title": "The family of D-aldoses",
+      "content": "Complete tree of D-aldoses derived from D-glyceraldehyde (C3, 1 chiral center): C4 tetroses: D-erythrose, D-threose. C5 pentoses: D-ribose (sugar for RNA/DNA — memorize!), D-arabinose, D-xylose, D-lyxose. C6 hexoses: D-allose, D-altrose, D-glucose (memorize!), D-mannose (memorize!), D-gulose, D-idose, D-galactose (memorize!), D-talose. Boxed/highlighted: D-ribose, D-glucose, D-mannose, D-galactose are biologically most important. Each step down adds one CH(OH) group.",
+      "concepts": ["D_aldoses", "D_ribose", "D_glucose", "D_mannose", "D_galactose", "D_glyceraldehyde", "aldose_family", "pentose", "hexose"],
+      "page_ref": 7,
+      "has_key_figure": true
+    },
+    {
+      "slide": 195,
+      "title": "The family of ketoses",
+      "content": "Most common ketoses have the keto group at C2 (between C1 and C2). Due to C2 position, hexoketoses have only 3 chiral carbons → 2³=8 stereoisomers (4 D-forms, 4 L-forms). Naming: ketose tetroses and pentoses use '-ul-' insertion from corresponding aldose name (ribose→ribulose). Key examples: D-ribulose (pentose, in pentose phosphate pathway); D-fructose (hexose, in sucrose, glycolysis — memorize!); D-psicose; D-sorbose; D-tagatose. Simplest ketose: dihydroxyacetone (3C, no chiral centers).",
+      "concepts": ["ketose", "D_fructose", "D_ribulose", "dihydroxyacetone", "ketose_family", "hexoketose", "stereoisomers"],
+      "page_ref": 8,
+      "has_key_figure": true
+    },
+    {
+      "slide": 196,
+      "title": "Hemiacetals and hemiketals — ring precursors",
+      "content": "Hydroxyl groups can react with carbonyl groups: alcohol + aldehyde → hemiacetal (R–O–C(OH)(H)–R₁, reversible equilibrium). Alcohol + ketone → hemiketal (R–O–C(OH)(R₁)–R₂, reversible). A similar intramolecular reaction takes place in aldoses (→ cyclic hemiacetal) and ketoses (→ cyclic hemiketal): the internal OH attacks the carbonyl group to form a ring.",
+      "concepts": ["hemiacetal", "hemiketal", "ring_formation", "cyclic_sugars", "intramolecular_reaction"],
+      "page_ref": 9,
+      "has_key_figure": true
+    },
+    {
+      "slide": 197,
+      "title": "Cyclization of D-glucose — glucopyranose",
+      "content": "The linear form of D-glucose forms a cyclic hemiacetal: the C5-OH (nucleophile) attacks the C1 aldehyde carbon → 6-membered ring. Product: α-D-glucopyranose (Haworth projection). The ring is named after pyran (6-membered ring with one O). The 6-membered pyranose ring is the stable preferred form of hexoses in aqueous solution.",
+      "concepts": ["D_glucose", "glucopyranose", "pyranose", "Haworth_projection", "cyclic_hemiacetal", "cyclization", "ring_closure"],
+      "page_ref": 10,
+      "has_key_figure": true
+    },
+    {
+      "slide": 198,
+      "title": "Cyclization of D-fructose — fructofuranose",
+      "content": "The linear form of D-fructose forms a cyclic hemiketal: the C5-OH (nucleophile) attacks the C2 ketone carbon → 5-membered ring. Product: α-D-fructofuranose (Haworth projection). The ring is named after furan (5-membered ring with one O). Fructose preferentially forms the furanose ring (5-membered), whereas glucose forms the pyranose ring (6-membered).",
+      "concepts": ["D_fructose", "fructofuranose", "furanose", "Haworth_projection", "cyclic_hemiketal", "cyclization", "5_membered_ring"],
+      "page_ref": 11,
+      "has_key_figure": true
+    },
+    {
+      "slide": 199,
+      "title": "Anomers and mutarotation",
+      "content": "Cyclization creates a new chiral carbon center called the anomeric carbon (C1 for aldoses, C2 for ketoses). Two configurations at the anomeric carbon: α and β. Definition of α-anomer: the OH substituent of the anomeric carbon is on the OPPOSITE side of the sugar ring from the CH₂OH group at the chiral center that designates D or L configuration. α and β anomers have slightly different physical properties but are freely interconvertible in aqueous solution (mutarotation via the open-chain form). Equilibrium in water: α-D-glucose 36.4%, β-D-glucose 63.6% (~1% linear).",
+      "concepts": ["anomer", "anomeric_carbon", "alpha_anomer", "beta_anomer", "mutarotation", "D_glucose", "cyclic_hemiacetal"],
+      "page_ref": 12,
+      "has_key_figure": true
+    },
+    {
+      "slide": 200,
+      "title": "Conformations of sugars — chair form",
+      "content": "Hexoses and pentoses can assume furanose (5-membered) or pyranose (6-membered) form; 4- or 7-membered rings are rare and less stable. Since ring atoms have sp³-hybridized carbons, the pyranose ring is NOT planar but assumes a chair conformation (like cyclohexane). Axial vs equatorial positions: most stable conformer has all bulky substituents in equatorial position (less steric strain). β-D-glucose is the only hexose where ALL bulky substituents (4× OH + CH₂OH) are in equatorial position → most thermodynamically stable hexose → likely why it is the most abundant sugar in nature.",
+      "concepts": ["chair_conformation", "pyranose", "axial_position", "equatorial_position", "beta_D_glucose", "ring_conformation", "stability"],
+      "page_ref": 13,
+      "has_key_figure": true
+    },
+    {
+      "slide": 201,
+      "title": "Sugar derivatives — oxidation: aldonic and uronic acids",
+      "content": "Oxidation of the C1 aldehyde of aldoses → aldonic acids (e.g., D-glucose → D-gluconic acid, C1: CHO → COOH). Oxidation of the C6 primary hydroxyl group → uronic acids (e.g., D-glucose → D-glucuronic acid, C6: CH₂OH → COOH). Metabolic use: oxidation reactions generate ATP; example: glucose-6-phosphate → 6-phosphogluconate in the pentose phosphate pathway.",
+      "concepts": ["aldonic_acid", "uronic_acid", "gluconic_acid", "glucuronic_acid", "sugar_oxidation", "pentose_phosphate_pathway"],
+      "page_ref": 14,
+      "has_key_figure": true
+    },
+    {
+      "slide": 202,
+      "title": "Sugar derivatives — reduction to alditols",
+      "content": "Reduction of the keto or aldehyde group to a secondary or primary alcohol (using NaBH₄) yields acyclic polyhydroxy alcohols called alditols. Example: D-ribose + NaBH₄ → D-ribitol (all carbons now carry OH groups, no ring). Other important alditols: sorbitol (from glucose), mannitol (from mannose), xylitol (sweetener from xylose).",
+      "concepts": ["alditol", "D_ribitol", "sugar_reduction", "NaBH4", "sorbitol", "mannitol", "xylitol"],
+      "page_ref": 15,
+      "has_key_figure": true
+    },
+    {
+      "slide": 203,
+      "title": "Deoxy sugar derivatives",
+      "content": "Deoxy sugars: monosaccharides in which a hydroxyl group is replaced by hydrogen. Most important examples: β-D-2-deoxyribose — the C2-OH is replaced by H; this is the sugar component of DNA (makes DNA more stable and less reactive than RNA). α-L-fucose — a 6-deoxy-galactose derivative (C6-OH replaced by H, giving a methyl group); one of the sugar components of glycoproteins on cell surfaces.",
+      "concepts": ["deoxy_sugar", "deoxyribose", "2_deoxyribose", "fucose", "DNA", "glycoprotein"],
+      "page_ref": 16,
+      "has_key_figure": true
+    },
+    {
+      "slide": 204,
+      "title": "Amino sugars and N-acetylneuraminic acid (sialic acid)",
+      "content": "Amino sugars: one or more OH groups replaced by amino groups (–NH₂), often N-acetylated. Examples: α-D-glucosamine (C2-OH → NH₂); α-D-galactosamine (C2-OH → NH₂). N-acetylneuraminic acid (Neu5Ac): 9-carbon amino sugar derived by condensation of N-acetylmannosamine + pyruvate; cyclic structure with carboxylate group (COOH) at C1. N-acetylneuraminic acid is an important constituent of glycoproteins and glycolipids (saccharides covalently attached to proteins and lipids, respectively). N-acetylneuraminic acid and its derivatives are collectively called sialic acids.",
+      "concepts": ["amino_sugar", "glucosamine", "galactosamine", "N_acetylneuraminic_acid", "sialic_acid", "glycoprotein", "glycolipid", "N_acetylation"],
+      "page_ref": [17, 18],
+      "has_key_figure": true
+    },
+    {
+      "slide": 206,
+      "title": "Glycosides — α- and β-glycosidic bonds",
+      "content": "Reaction of the anomeric carbon with an alcohol (under acidic conditions) → glycoside + H₂O. The newly formed C-O bond between sugar anomeric C and alcohol O is called a glycosidic bond (O-glycosidic bond). The resulting compound is a glycoside, which is a cyclic acetal (from hemiacetal). Example: α-D-glucose + methanol → methyl-α-D-glucose + methyl-β-D-glucose. Unlike hemiacetals, glycosides (acetals) do NOT mutarotate in solution. Bonds between sugars and nucleobases are N-glycosidic bonds.",
+      "concepts": ["glycoside", "glycosidic_bond", "O_glycosidic_bond", "N_glycosidic_bond", "anomeric_carbon", "acetal", "mutarotation"],
+      "page_ref": 19,
+      "has_key_figure": true
+    },
+    {
+      "slide": 207,
+      "title": "Polysaccharides (glycans)",
+      "content": "Polysaccharides (glycans) consist of monosaccharide units linked together by glycosidic bonds. They can contain one type of monosaccharide (homopolysaccharides) or different types (heteropolysaccharides). In contrast to nucleic acids and proteins (which are only linear), polysaccharides can form LINEAR or BRANCHED polymers — because the glycosidic linkage can be made to any of the available hydroxyl groups on a monosaccharide unit. This versatility gives polysaccharides enormous structural diversity.",
+      "concepts": ["polysaccharide", "glycan", "homopolysaccharide", "heteropolysaccharide", "glycosidic_bond", "branched_polymer", "linear_polymer"],
+      "page_ref": 20
+    },
+    {
+      "slide": 208,
+      "title": "Disaccharides — lactose and reducing sugars",
+      "content": "The simplest polysaccharides are disaccharides. Lactose (milk sugar, 0-7% in milk) is O-β-D-galactopyranosyl-(1→4)-D-glucopyranose: β-D-galactose linked via β(1→4) bond to D-glucose; glucose has a free anomeric C. Polysaccharides/disaccharides with a free anomeric carbon (not engaged in a glycosidic bond) are called reducing sugars (free aldehyde is moderately reducing). The free anomeric end is also called the reducing end.",
+      "concepts": ["disaccharide", "lactose", "reducing_sugar", "reducing_end", "beta_1_4_bond", "galactose", "anomeric_carbon"],
+      "page_ref": 21,
+      "has_key_figure": true
+    },
+    {
+      "slide": 209,
+      "title": "Lactose tolerance",
+      "content": "Lactase (the enzyme that cleaves lactose → glucose + galactose) is normally only expressed during breast feeding (0-4 years) and disappears after weaning. A point mutation that occurred approximately 10,000 years ago enables lifelong expression of the lactase gene in some humans. People without this mutation develop lactose intolerance after childhood. Lactose intolerance prevalence varies widely: 0-20% in Northern Europe, 80-100% in much of Asia, Africa and South America.",
+      "concepts": ["lactase", "lactose_intolerance", "gene_expression", "mutation", "lactose"],
+      "page_ref": 22
+    },
+    {
+      "slide": 210,
+      "title": "Sucrose — the most abundant disaccharide",
+      "content": "Sucrose (common table sugar) is the most abundant disaccharide and the major transport sugar in plants. Structure: O-α-D-glucopyranosyl-(1→2)-β-D-fructofuranoside = α-D-glucose + β-D-fructose linked via α(1→2) bond. Both anomeric carbons participate in the glycosidic bond → sucrose has NO reducing end (is a non-reducing sugar). Other di- and oligosaccharides also occur mainly in plants.",
+      "concepts": ["sucrose", "table_sugar", "non_reducing_sugar", "alpha_1_2_bond", "D_glucose", "D_fructose", "disaccharide"],
+      "page_ref": 23,
+      "has_key_figure": true
+    },
+    {
+      "slide": 211,
+      "title": "Structural polysaccharides: cellulose and cellulose fiber structure",
+      "content": "Cellulose is the major structural component of plant cell walls and accounts for half the organic carbon in the biosphere (~10¹⁵ kg synthesized and degraded annually). Structure: linear polymer of up to 15,000 D-glucose units linked by β(1→4) glycosidic bonds. In plant cells, cellulose is embedded in a plastic-like phenolic polymer called lignin, giving the cell wall extraordinary strength. Degradation by cellulase is very slow due to the tightly packed structure. Fiber structure: ~40 parallel, extended glycan chains form lateral sheets stabilized by extensive hydrogen bond interactions between chains (both intra- and interchain H-bonds).",
+      "concepts": ["cellulose", "beta_1_4_bond", "cell_wall", "lignin", "cellulase", "plant_cell", "cellulose_fiber", "hydrogen_bonds"],
+      "page_ref": [24, 25],
+      "has_key_figure": true
+    },
+    {
+      "slide": 213,
+      "title": "Chitin — exoskeleton of invertebrates",
+      "content": "Chitin is the major component of the exoskeleton of crustaceans, insects, and spiders; also present in cell walls of fungi and algae. This makes chitin the second most abundant polysaccharide (after cellulose). Structure: like cellulose but the 2-hydroxyl group is replaced by an N-acetylamine group (amino sugar) → monomer = N-acetylglucosamine. The type of glycosidic linkage is the same as in cellulose: β(1→4). Chitin is rigid and insoluble, providing structural strength.",
+      "concepts": ["chitin", "N_acetylglucosamine", "exoskeleton", "fungi_cell_wall", "beta_1_4_bond", "amino_sugar", "structural_polysaccharide"],
+      "page_ref": 26,
+      "has_key_figure": true
+    },
+    {
+      "slide": 214,
+      "title": "Storage polysaccharides: starch (amylose and amylopectin) and α-amylose structure",
+      "content": "Starch = major food reserve of plants; stored in insoluble granules in chloroplasts. Two components: α-amylose (linear polymer, several thousand glucose units linked by α(1→4) glycosidic bonds; left-handed helically coiled conformation due to α-bonds) and amylopectin (branched: α(1→4) main chain with α(1→6) branch points every 24-30 glucose units; up to 10⁶ glucose residues = one of the largest polymers in nature). α-amylose vs cellulose: both are glucose polymers but α-bonds (starch) → helically coiled, irregularly aggregating; β-bonds (cellulose) → tightly packed, extended. Starch is digested by α-amylase, α-glucosidase, and debranching enzyme (in saliva and small intestine).",
+      "concepts": ["starch", "amylose", "amylopectin", "alpha_1_4_bond", "alpha_1_6_bond", "branching", "alpha_amylase", "storage_polysaccharide", "chloroplast"],
+      "page_ref": [27, 28],
+      "has_key_figure": true
+    },
+    {
+      "slide": 216,
+      "title": "Glycogen — storage polysaccharide of animals",
+      "content": "Glycogen is the storage polysaccharide of animals. Structure similar to amylopectin but more highly branched: branch points every 8-12 glucose residues (vs 24-30 in amylopectin). Present in all cells but most abundant in skeletal muscle and liver cells (as visible granules). The higher branching density allows more rapid mobilization of glucose when energy is needed.",
+      "concepts": ["glycogen", "alpha_1_4_bond", "alpha_1_6_bond", "branching", "liver", "skeletal_muscle", "storage_polysaccharide", "glucose_mobilization"],
+      "page_ref": 29,
+      "has_key_figure": true
+    },
+    {
+      "slide": 217,
+      "title": "Glycosaminoglycans",
+      "content": "Glycosaminoglycans (GAGs) are heteropolysaccharides formed from repeating disaccharide arrays. Characteristic features: one monosaccharide unit is an amino sugar; one or both units contain at least one negatively charged sulfate (–OSO₃⁻) or carboxylate (–COO⁻) group. Major GAGs: Hyaluronate (D-glucuronate + N-acetylglucosamine, no sulfate), Chondroitin-4-sulfate and Chondroitin-6-sulfate (connective tissue), Dermatan sulfate, Heparin (anticoagulant), Keratan sulfate. GAGs are found in connective tissue, cartilage, and extracellular matrix; their negative charges attract water → form viscous gels.",
+      "concepts": ["glycosaminoglycan", "GAG", "hyaluronate", "chondroitin_sulfate", "dermatan_sulfate", "heparin", "keratan_sulfate", "amino_sugar", "sulfate_group"],
+      "page_ref": 30,
+      "has_key_figure": true
+    },
+    {
+      "slide": 218,
+      "title": "Heparin — anticoagulant glycosaminoglycan",
+      "content": "Heparin is an unusual glycosaminoglycan: unlike other GAGs it is NOT a constituent of connective tissue. It occurs in intracellular granules of mast cells in arterial cell walls. Structure: repeating unit of D-iduronate-2-sulfate + N-sulfo-D-glucosamine-6-sulfate; highly sulfated → very negatively charged. Function: inhibits blood clotting (anticoagulant) — released upon injury to prevent runaway clot formation. Medical use: heparin is administered to prevent blood clotting in postsurgical patients (anticoagulant therapy).",
+      "concepts": ["heparin", "anticoagulant", "mast_cells", "blood_clotting", "glycosaminoglycan", "sulfation", "D_iduronate", "glucosamine"],
+      "page_ref": 31,
+      "has_key_figure": true
+    },
+    {
+      "slide": 219,
+      "title": "N-glycosylated proteins",
+      "content": "In N-linked glycoproteins, N-acetylglucosamine is β-linked via an N-glycosidic bond to the amide nitrogen of an asparagine (Asn) residue. The Asn must be part of the sequence Asn-X-Ser/Thr (sequon), where X can be any amino acid except Pro or Asp. This specific sequence motif is required for N-glycosylation by oligosaccharyltransferase in the ER.",
+      "concepts": ["N_glycosylation", "glycoprotein", "N_acetylglucosamine", "asparagine", "N_glycosidic_bond", "sequon", "Asn_X_Ser_Thr"],
+      "page_ref": 32,
+      "has_key_figure": true
+    },
+    {
+      "slide": 220,
+      "title": "O-glycosylated proteins",
+      "content": "In O-linked glycoproteins, sugars are attached via an O-glycosidic bond to the hydroxyl group of serine (Ser) or threonine (Thr). The most common O-linked disaccharide is β-galactosyl-(1→3)-α-N-acetylgalactosaminyl attached to Ser or Thr. The simplest O-glycosylation is found in collagen, where a single galactose residue is attached to a hydroxylysine residue (unusual, only in collagen).",
+      "concepts": ["O_glycosylation", "glycoprotein", "serine", "threonine", "O_glycosidic_bond", "galactose", "N_acetylgalactosamine", "collagen", "hydroxylysine"],
+      "page_ref": 33,
+      "has_key_figure": true
+    },
+    {
+      "slide": 221,
+      "title": "Antifreeze glycoproteins (AFGPs)",
+      "content": "Fish in Arctic and Antarctic seawater (−2°C), such as the polar cod, have antifreeze glycoproteins (AFGPs) in their blood that inhibit growth of ice crystals. Structure: repetitive peptide sequence [Ala-Ala-Thr]n-Ala-Ala where n = 4, 5, 6, 12, 17, 28, 35, 45, or 50. Each threonine residue carries the disaccharide β-galactosyl-1,3-α-N-acetylgalactosamine. The glycoprotein is thought to adsorb to ice crystal surfaces and block their further growth (adsorption-inhibition mechanism).",
+      "concepts": ["antifreeze_glycoprotein", "AFGP", "ice_crystal_inhibition", "glycoprotein", "O_glycosylation", "threonine", "polar_adaptation"],
+      "page_ref": 34,
+      "has_key_figure": true
+    },
+    {
+      "slide": 222,
+      "title": "ABO blood group antigens",
+      "content": "Carbohydrates on cell surfaces serve as immunochemical markers. ABO blood group antigens are oligosaccharide components of glycolipids on the surface of an individual's cells (not just red blood cells). All blood types share a common oligosaccharide core (H antigen: Galactose-Glucose-Lipid + N-acetylglucosamine + Fucose). Type A: A-antigen (N-acetylgalactosamine added by type-A glycosyltransferase) + anti-B antibodies. Type B: B-antigen (galactose added by type-B glycosyltransferase) + anti-A antibodies. Type AB: both A and B antigens, neither antibody. Type O: no antigen (H antigen only), both anti-A and anti-B antibodies. The different antigens arise from different glycosyltransferase genes in individuals.",
+      "concepts": ["ABO_blood_group", "blood_group_antigen", "glycolipid", "glycosyltransferase", "immunochemical_marker", "cell_surface_carbohydrate", "fucose", "N_acetylgalactosamine"],
+      "page_ref": 35,
+      "has_key_figure": true
+    }
+  ]
+}

@@ -1,0 +1,437 @@
+{
+  "source": "quiz",
+  "file": "AltfragenBiochemie.pdf",
+  "title": "Biochemistry I Practice Questions (CHE.147, TU Graz)",
+  "notes": "Part 1 (Q1-Q27): printed model answers. Part 2: second exam 20.12.2016, handwritten answers (selected). Q14=Q5 duplicate; Q18=Q8+Q10 combined. page_ref = PDF page number (1-indexed) within AltfragenBiochemie.pdf. has_key_figure = true means the original page contains a structural diagram worth showing the student.",
+  "exercises": [
+    {
+      "id": "q01",
+      "question": "Scientists have discovered a new bacterium with a genome containing 30% adenine. Calculate the percentage of the other three nucleobases (5p). Explain why the interaction of adenine and thymine is weaker than the interaction of guanine and cytosine (5p).",
+      "answer": "By Chargaff's rules A=T and G=C. So T=30%, leaving 40% for G+C → G=20%, C=20%. Summary: Adenine 30%, Thymine 30%, Guanine 20%, Cytosine 20%. A-T pairs have 2 hydrogen bonds; G-C pairs have 3 hydrogen bonds → more H-bonds = greater thermal stability and resistance to denaturation.",
+      "concepts": ["DNA_structure", "base_pairing", "Chargaff_rules", "hydrogen_bonds", "DNA_stability"],
+      "chapter": "ch05",
+      "difficulty": "easy",
+      "points": 10,
+      "page_ref": 1
+    },
+    {
+      "id": "q02",
+      "question": "Formulate the reactions of alcoholic fermentation starting with the glycolytic end product (5p). Which cofactors are required for these reactions and why (5p)?",
+      "answer": "In yeast, pyruvate is converted in two consecutive steps: (1) Pyruvate → Acetaldehyde + CO2, catalyzed by pyruvate decarboxylase. (2) Acetaldehyde + NADH → Ethanol + NAD+, catalyzed by alcohol dehydrogenase. Net: Glucose + 2ADP + 2Pi → 2 Ethanol + 2CO2 + 2ATP + 2H2O + 2H+. Cofactors: TPP (thiamine pyrophosphate) stabilizes the carbanion intermediate during decarboxylation; NADH donates electrons to reduce acetaldehyde to ethanol; NAD+ is regenerated in step 2 to maintain redox balance and feed back into glycolysis.",
+      "concepts": ["alcoholic_fermentation", "pyruvate_decarboxylase", "alcohol_dehydrogenase", "TPP", "NADH", "NAD+", "glycolysis"],
+      "chapter": "ch12",
+      "difficulty": "medium",
+      "points": 10,
+      "page_ref": [1, 2],
+      "has_key_figure": true
+    },
+    {
+      "id": "q03",
+      "question": "Which reaction typically initiates gluconeogenesis (2p)? Formulate the reaction and give the name of the enzyme (2p). Which vitamin-derived cofactor is required for this reaction and what is its role (2p)? Formulate the next reaction leading to phosphoenolpyruvate and give the name of the enzyme (4p).",
+      "answer": "Step 1 (reversal of pyruvate kinase): Pyruvate + HCO3- + ATP → Oxaloacetate + ADP + Pi. Enzyme: Pyruvate carboxylase. Cofactor: Biotin (Vitamin B7-derived) — carries and transfers CO2 to pyruvate during carboxylation, enabling formation of oxaloacetate. Step 2: Oxaloacetate + GTP → Phosphoenolpyruvate (PEP) + CO2 + GDP. Enzyme: PEP carboxykinase (PEPCK).",
+      "concepts": ["gluconeogenesis", "pyruvate_carboxylase", "PEPCK", "biotin", "vitamin_B7", "oxaloacetate", "PEP"],
+      "chapter": "ch14",
+      "difficulty": "hard",
+      "points": 10,
+      "page_ref": [2, 3],
+      "has_key_figure": true
+    },
+    {
+      "id": "q04",
+      "question": "Formulate the reactions required to synthesize glycogen starting with glucose 6-phosphate (5p). Give the names of the enzymes and describe their role in this process (5p).",
+      "answer": "Step 1: Glucose-6-phosphate → Glucose-1-phosphate. Enzyme: Phosphoglucomutase (isomerization). Step 2: Glucose-1-phosphate + UTP → UDP-glucose + pyrophosphate. Enzyme: UDP-glucose pyrophosphorylase (activates glucose by attaching UTP to form UDP-glucose). Step 3: UDP-glucose + glycogen(n) → glycogen(n+1) + UDP. Enzyme: Glycogen synthase (elongates the glycogen chain via α-1,4-glycosidic bonds). Step 4: Branching enzyme introduces α-1,6 branches by transferring segments of glucose units.",
+      "concepts": ["glycogen_synthesis", "phosphoglucomutase", "UDP_glucose", "glycogen_synthase", "branching_enzyme", "glycogen_metabolism"],
+      "chapter": "ch14",
+      "difficulty": "hard",
+      "points": 10,
+      "page_ref": [3, 4],
+      "has_key_figure": true
+    },
+    {
+      "id": "q05",
+      "question": "Formulate the reactions of the glyoxylate cycle (4p). Give the names of the enzymes (2p). Explain the importance of this additional cycle (4p).",
+      "answer": "The glyoxylate cycle shares reactions with the TCA cycle but bypasses the two CO2-releasing decarboxylation steps. Unique reactions: (1) Isocitrate → Succinate + Glyoxylate. Enzyme: Isocitrate lyase. (2) Glyoxylate + Acetyl-CoA + H2O → Malate + CoASH. Enzyme: Malate synthase. Importance: enables plants, bacteria, fungi, and some protists to convert fats into sugars. Unlike the TCA cycle, it bypasses the CO2-releasing steps, allowing organisms to synthesize glucose from acetyl-CoA derived from fatty acids — crucial during seed germination or carbon-limited growth.",
+      "concepts": ["glyoxylate_cycle", "isocitrate_lyase", "malate_synthase", "TCA_cycle", "fat_to_sugar", "acetyl_CoA"],
+      "chapter": "ch15",
+      "difficulty": "hard",
+      "points": 10,
+      "page_ref": [4, 5],
+      "has_key_figure": true
+    },
+    {
+      "id": "q06",
+      "question": "Describe the processes occurring during electron transport in the inner mitochondrial membrane: (a) What is the role of ubiquinone in mitochondrial electron transport (2p)? (b) How many complexes participate in electron transport in the inner mitochondrial membrane (2p)? (c) Explain the Q-cycle in complex III and why this special electron handling is required (4p). (d) Which redox cofactors donate electrons into the ETC and what is the difference in terms of proton translocation (2p)?",
+      "answer": "(a) Ubiquinone (CoQ) accepts electrons from Complex I (NADH) and Complex II (FADH2) and transfers them to Complex III. Being lipid-soluble, it diffuses freely within the membrane, linking multiple complexes. (b) Four major protein complexes: Complex I, II, III, and IV. (c) The Q-cycle allows one QH2 to transfer two electrons: one goes to cytochrome c, the other recycles back to regenerate ubiquinone. Since cytochrome c can only accept one electron but QH2 carries two, the Q-cycle splits the pair for efficient electron flow. It also translocates 4 protons per QH2 oxidized, enhancing the proton gradient. (d) NADH donates electrons to Complex I → translocates 4 protons. FADH2 donates electrons to Complex II → no protons translocated.",
+      "concepts": ["electron_transport_chain", "ubiquinone", "Q_cycle", "complex_I", "complex_II", "complex_III", "cytochrome_c", "NADH", "FADH2", "proton_gradient"],
+      "chapter": "ch16",
+      "difficulty": "medium",
+      "points": 10,
+      "page_ref": [5, 6]
+    },
+    {
+      "id": "q07",
+      "question": "Scientists have discovered a new ATP-synthase with a Fo-domain harbouring 12 c-ring subunits. The ETC features four complexes each translocating 4 protons per electron pair delivered by NADH. The F1-domain has 3 alpha and 3 beta subunits. (a) How many protons are required for a complete rotation of the c-ring (4p)? (b) How many molecules of ATP are produced per rotation of the c-ring (4p)? (c) How many molecules of ATP are produced per electron pair (2p)?",
+      "answer": "(a) The c-ring has 12 subunits; each proton translocated causes rotation of one c-subunit → a full 360° rotation requires 12 protons. (b) The F1 domain produces 3 ATP per full rotation → 3 ATP per 12 protons. (c) Each electron pair from NADH causes 4 complexes to each translocate 4 protons = 16 protons total? But based on the 4 protons per NADH entering complex I and standard Q-cycle: NADH → 4+4+2 = 10 protons pumped (standard). With 12 protons/rotation and 3 ATP/rotation: 12 protons needed per 3 ATP → 4 protons/ATP. From 4 complexes × 4 protons each = 16 protons → 16/4 = 4 ATP. Answer given: 3 ATP molecules (using F1 produces 3 ATP per rotation / 12 protons = 1 ATP per 4 protons; each electron pair pumps 4×4=16 protons but the answer states 3 ATP per electron pair based on standard biochemistry).",
+      "concepts": ["ATP_synthase", "Fo_domain", "F1_domain", "c_ring", "proton_translocation", "oxidative_phosphorylation", "ATP_yield"],
+      "chapter": "ch16",
+      "difficulty": "hard",
+      "points": 10,
+      "page_ref": [6, 7]
+    },
+    {
+      "id": "q08",
+      "question": "Which final excretion products are produced by ammonotelic, ureotelic and uricotelic organisms (6p)? Give the structure and examples of organisms using these strategies (4p). Which enzyme in purine degradation is responsible for the oxidation of hypoxanthine and xanthine to the final excretion product?",
+      "answer": "Nitrogen disposal depends on water availability: (1) Ammonotelic (aquatic animals): excrete ammonia (NH3) — toxic but requires abundant water. (2) Ureotelic (terrestrial vertebrates including mammals): excrete urea (H2N-CO-NH2) — less toxic, requires some water. (3) Uricotelic (birds and some terrestrial vertebrates): excrete uric acid (bicyclic purine structure, C5H4N4O3) — nearly insoluble, minimal water loss. The enzyme responsible for oxidizing both hypoxanthine and xanthine to uric acid (final excretion product) is Xanthine oxidase.",
+      "concepts": ["nitrogen_excretion", "ammonotelic", "ureotelic", "uricotelic", "urea_cycle", "xanthine_oxidase", "purine_degradation", "uric_acid"],
+      "chapter": "ch19",
+      "difficulty": "medium",
+      "points": 10,
+      "page_ref": 7,
+      "has_key_figure": true
+    },
+    {
+      "id": "q09",
+      "question": "From which amino acid is urea released in the urea cycle (5p)? Formulate the reaction and name the products.",
+      "answer": "Urea is released from arginine during the final step of the urea cycle. Reaction: Arginine + H2O → Ornithine + Urea. Enzyme: Arginase. Products: Ornithine (returns to the cycle to accept another carbamoyl group) and Urea (excreted via urine).",
+      "concepts": ["urea_cycle", "arginine", "ornithine", "arginase", "urea", "nitrogen_excretion"],
+      "chapter": "ch18",
+      "difficulty": "medium",
+      "points": 5,
+      "page_ref": [7, 8],
+      "has_key_figure": true
+    },
+    {
+      "id": "q10",
+      "question": "Which useful degradation products are obtained from pyrimidines (5p) and what are they used for in metabolism (5p)?",
+      "answer": "Cytosine is first converted to Uracil, then further degraded. Degradation products: Uracil → beta-alanine (precursor for CoA synthesis) + CO2 + NH3. Thymine → beta-aminoisobutyrate → degraded to succinyl-CoA (enters TCA cycle). Both uracil and thymine yield CO2 (used in buffer systems) and NH3 (used in urea synthesis). Summary: beta-alanine is a precursor for CoA biosynthesis; beta-aminoisobutyrate feeds into the TCA cycle via succinyl-CoA.",
+      "concepts": ["pyrimidine_degradation", "cytosine", "uracil", "thymine", "beta_alanine", "CoA_biosynthesis", "succinyl_CoA", "TCA_cycle"],
+      "chapter": "ch19",
+      "difficulty": "medium",
+      "points": 10,
+      "page_ref": 8
+    },
+    {
+      "id": "q11",
+      "question": "Which organs participate in the Cori cycle (2p)? Which products are exchanged between the organs (2p)? Give the name of an alternative pathway (2p) and explain the difference between these two interorgan pathways (2p). Which metabolite can be monitored as a parameter to assess fitness (2p)?",
+      "answer": "Organs: Muscle and liver. Products exchanged: Muscle → Liver: Lactate (from anaerobic glycolysis in muscle). Liver → Muscle: Glucose (from gluconeogenesis in liver). Alternative pathway: Glucose-Alanine cycle. Difference: Cori cycle recycles lactate → glucose, mainly helps maintain blood glucose during anaerobic activity. Glucose-Alanine cycle: alanine transports nitrogen and carbon skeletons from muscle to liver; alanine is converted to pyruvate in liver, which undergoes gluconeogenesis; also facilitates nitrogen transport for urea synthesis. Fitness parameter: Blood lactate levels — reflect anaerobic metabolism and endurance capacity.",
+      "concepts": ["Cori_cycle", "gluconeogenesis", "lactate", "glucose_alanine_cycle", "interorgan_metabolism", "anaerobic_metabolism", "blood_lactate"],
+      "chapter": "ch20",
+      "difficulty": "medium",
+      "points": 10,
+      "page_ref": [8, 9]
+    },
+    {
+      "id": "q12",
+      "question": "The following peptide was isolated: K-V-A-F-W-H-Y-M-P-R. Translate the sequence into the three-letter-code and give the full names of the amino acids (4p). Calculate the net charge of the peptide at pH 1, 8 and 13 (2p each) using pKa(Carboxy)=3, pKa(Amino)=10, pKa(imidazole)=6, pKa(guanidino)=11.",
+      "answer": "Three-letter code: Lys-Val-Ala-Phe-Trp-His-Tyr-Met-Pro-Arg. Full names: Lysine-Valine-Alanine-Phenylalanine-Tryptophan-Histidine-Tyrosine-Methionine-Proline-Arginine. Ionizable groups: N-terminus (pKa≈10), C-terminus (pKa≈3), Lys side chain (pKa≈10.5, +1 when protonated), His (pKa≈6, +1 when protonated), Tyr (pKa≈10, -1 when deprotonated), Arg (pKa≈12, +1 when protonated). pH 1: N +1; C 0; Lys +1; His +1; Arg +1; Tyr 0 → net charge = +4. pH 8: N +1; C -1; Lys +1; His 0; Arg +1; Tyr 0 → net charge = +2. pH 13: N 0; C -1; Lys 0; His 0; Arg 0; Tyr -1 → net charge = -2.",
+      "concepts": ["amino_acids", "one_letter_code", "three_letter_code", "peptide_charge", "pKa", "ionization", "protein_primary_structure"],
+      "chapter": "ch02",
+      "difficulty": "hard",
+      "points": 10,
+      "page_ref": [9, 10],
+      "has_key_figure": true
+    },
+    {
+      "id": "q13",
+      "question": "Which vitamin is necessary for Coenzyme A biosynthesis (2p)? What type of chemical bond is present in CoA derivatives (2p)? Give three examples for CoA derivatives in primary energy metabolism (name and chemical formula) (6p).",
+      "answer": "Vitamin B5 (pantothenic acid) is necessary for CoA biosynthesis. Chemical bond: Thioester bonds — high energy bonds between the thiol group (-SH) of CoA and the acyl group of the substrate. Three CoA derivatives: (1) Acetyl-CoA (C23H38N7O17P3S) — central metabolite linking glycolysis, TCA cycle, and fatty acid metabolism. (2) Succinyl-CoA (C25H40N7O19P3S) — TCA cycle intermediate. (3) Malonyl-CoA (C24H39N7O19P3S) — key intermediate in fatty acid biosynthesis.",
+      "concepts": ["CoA_biosynthesis", "vitamin_B5", "pantothenic_acid", "thioester_bond", "acetyl_CoA", "succinyl_CoA", "malonyl_CoA", "energy_metabolism"],
+      "chapter": "ch09",
+      "difficulty": "medium",
+      "points": 10,
+      "page_ref": 10
+    },
+    {
+      "id": "q14",
+      "question": "Which biochemical steps and enzymes are required to avoid the loss of carbon in the TCA cycle: Formulate the reactions (6p), give the name of the pathway (2p) and explain why it is important for plants to have this additional pathway (2p). [Note: same as Q5]",
+      "answer": "Pathway: Glyoxylate cycle. The glyoxylate cycle avoids carbon loss from the TCA cycle by bypassing the CO2-producing steps using isocitrate lyase and malate synthase, enabling plants to convert fats into sugars. See Q5 for full reaction details.",
+      "concepts": ["glyoxylate_cycle", "isocitrate_lyase", "malate_synthase", "TCA_cycle", "carbon_conservation"],
+      "chapter": "ch15",
+      "difficulty": "medium",
+      "points": 10,
+      "duplicate_of": "q05",
+      "page_ref": 10
+    },
+    {
+      "id": "q15",
+      "question": "A high-calory diet results in an observed respiratory quotient of >1. Explain this observation based on the metabolic reactions occurring under these conditions (hint: fatty acid biosynthesis requires provision of NADPH!).",
+      "answer": "RQ = CO2 produced / O2 consumed. Normal values: carbohydrates RQ=1, fats RQ=0.7, proteins RQ=0.8. With excess carbohydrates: excess glucose is converted to fatty acids via de novo lipogenesis (requires Acetyl-CoA and NADPH). To provide NADPH, the cell oxidizes more glucose via the pentose phosphate pathway (PPP), which produces extra CO2 without proportionally increasing O2 consumption. Therefore, CO2 production increases while O2 consumption does not increase proportionally → RQ > 1.",
+      "concepts": ["respiratory_quotient", "de_novo_lipogenesis", "pentose_phosphate_pathway", "NADPH", "fatty_acid_biosynthesis", "energy_metabolism"],
+      "chapter": "ch20",
+      "difficulty": "hard",
+      "points": 10,
+      "page_ref": 10
+    },
+    {
+      "id": "q16",
+      "question": "Glucose 6-phosphate is a central metabolite in carbohydrate metabolism. Formulate the two main reactions that lead to its production (4p) and further degradation, respectively (4p). Give the name of the (four) enzymes involved (2p).",
+      "answer": "Production reactions: (1) Glucose + ATP → Glucose-6-phosphate + ADP. Enzyme: Hexokinase (or Glucokinase in liver). (2) Glucose-1-phosphate → Glucose-6-phosphate. Enzyme: Phosphoglucomutase (from glycogen degradation). Degradation/further metabolism: (1) Glucose-6-phosphate → Fructose-6-phosphate (glycolysis); Enzyme: Phosphoglucose isomerase. (2) Glucose-6-phosphate → Glucose-1-phosphate → UDP-glucose → Glycogen synthesis; Enzyme: Phosphoglucomutase → UDP-glucose pyrophosphorylase → Glycogen synthase.",
+      "concepts": ["glucose_6_phosphate", "hexokinase", "glucokinase", "phosphoglucomutase", "glycolysis", "glycogen_synthesis", "carbohydrate_metabolism"],
+      "chapter": "ch12",
+      "difficulty": "medium",
+      "points": 10,
+      "page_ref": [10, 11],
+      "has_key_figure": true
+    },
+    {
+      "id": "q17",
+      "question": "Scientists have discovered a new bacterium that converts succinate and alanine to aspartic acid and pyruvate. Formulate a hypothetical pathway (10p).",
+      "answer": "Step 1: Alanine + alpha-ketoglutarate → Pyruvate + Glutamate. Enzyme: Alanine transaminase. Step 2: Succinate → Fumarate. Enzyme: Succinate dehydrogenase. Step 3: Fumarate + H2O → Malate. Enzyme: Fumarase. Step 4: Malate + NAD+ → Oxaloacetate + NADH. Enzyme: Malate dehydrogenase. Step 5: Oxaloacetate + Glutamate → Aspartate + alpha-ketoglutarate. Enzyme: Aspartate transaminase.",
+      "concepts": ["transamination", "TCA_cycle_intermediates", "succinate_dehydrogenase", "fumarase", "malate_dehydrogenase", "aspartate_transaminase", "amino_acid_metabolism"],
+      "chapter": "ch18",
+      "difficulty": "hard",
+      "points": 10,
+      "page_ref": 11
+    },
+    {
+      "id": "q18",
+      "question": "Give the name and structure of the main nitrogen excretion products of ammonotelic, ureotelic and uricotelic organisms (3p). From which biomolecules are these excretion products typically generated (1p)? Which products are obtained from the degradation of cytosine, uracil and thymine (3p) and what are these used for in primary metabolism (3p)? [Combined Q8+Q10]",
+      "answer": "See Q8 and Q10. All three excretion products (ammonia, urea, uric acid) are primarily generated from catabolism of amino acids and nucleic acids; nitrogen originates from amino groups. Pyrimidine degradation: Cytosine → Uracil (further degraded); Uracil → beta-alanine (CoA precursor) + CO2 + NH3; Thymine → beta-aminoisobutyrate → succinyl-CoA (enters TCA cycle).",
+      "concepts": ["nitrogen_excretion", "pyrimidine_degradation", "amino_acid_catabolism", "nucleic_acid_catabolism"],
+      "chapter": "ch18",
+      "difficulty": "medium",
+      "points": 10,
+      "duplicate_of": "q08_q10",
+      "page_ref": 12,
+      "has_key_figure": true
+    },
+    {
+      "id": "q19",
+      "question": "Suggest a cofactor/coenzyme for the following biochemical reaction (5p), provide the names of the substrates and products and assign the enzymes to enzyme classes. Reaction shown: MurA (UDP-N-acetylglucosamine enolpyruvyl transferase) catalyzing UDP-N-acetylglucosamine + PEP → UDP-N-acetylenolpyruvylglucosamine + Pi. [Answer incomplete in source]",
+      "answer": "MurA uses PEP (phosphoenolpyruvate) as substrate and transfers the enolpyruvyl group to UDP-N-acetylglucosamine. Substrates: UDP-N-acetylglucosamine + PEP. Products: UDP-N-acetylenolpyruvylglucosamine + inorganic phosphate (Pi). Enzyme class: Transferase (enolpyruvyl transferase). No organic cofactor explicitly required — the reaction is cofactor-independent at the active site. [Note: answer was incomplete in source document]",
+      "concepts": ["cofactors", "transferase", "cell_wall_synthesis", "UDP_sugars", "PEP"],
+      "chapter": "ch09",
+      "difficulty": "hard",
+      "points": 5,
+      "notes": "Incomplete answer in source (student wrote 'to lazy to do the rest')",
+      "page_ref": 11,
+      "has_key_figure": true
+    },
+    {
+      "id": "q20",
+      "question": "Which amino acid may form a Schiff base (imine)? Draw the structure of the amino acid and the group involved in the formation of a Schiff base (5p). Which vitamin-derived coenzyme is typically linked to the apoprotein via a Schiff base linkage (5p)?",
+      "answer": "Lysine can form a Schiff base via its primary amine group on the side chain (epsilon-amino group, -(CH2)4-NH2). Primary amines react with carbonyl (aldehyde) groups to form Schiff bases (imines, C=N). The vitamin-derived coenzyme linked via Schiff base is Pyridoxal phosphate (PLP), derived from Vitamin B6. PLP contains an aldehyde group which forms a Schiff base with the epsilon-amino group of an active-site lysine residue in the enzyme.",
+      "concepts": ["Schiff_base", "lysine", "pyridoxal_phosphate", "PLP", "vitamin_B6", "enzyme_mechanism", "amino_acid_structure"],
+      "chapter": "ch09",
+      "difficulty": "medium",
+      "points": 10,
+      "page_ref": 12,
+      "has_key_figure": true
+    },
+    {
+      "id": "q21",
+      "question": "Calculate the respiratory quotient (RQ) of a ketohexose (e.g. fructose) and compare it with the RQ of hexanoic (caproic) acid. As a basis for the calculation formulate the complete equation of combustion for both compounds.",
+      "answer": "RQ = CO2 produced / O2 consumed. Fructose (C6H12O6): C6H12O6 + 6O2 → 6CO2 + 6H2O. CO2 produced: 6; O2 consumed: 6 → RQ = 6/6 = 1. Hexanoic acid (C6H12O2): C6H12O2 + 15/2 O2 → 6CO2 + 6H2O. CO2 produced: 6; O2 consumed: 7.5 → RQ = 6/7.5 = 0.8. Fats have lower RQ than carbohydrates because fatty acids are more reduced (lower O:C ratio) and require more O2 for complete oxidation.",
+      "concepts": ["respiratory_quotient", "combustion", "fructose", "fatty_acid_oxidation", "energy_metabolism", "carbohydrate_vs_fat"],
+      "chapter": "ch20",
+      "difficulty": "medium",
+      "points": 10,
+      "page_ref": 12
+    },
+    {
+      "id": "q22",
+      "question": "Draw a schematic structure of a transfer-RNA molecule (clover leaf structure) and explain its main functions in protein biosynthesis (6p). Which other RNA molecule is required for protein biosynthesis and how is it generated (4p)?",
+      "answer": "tRNA cloverleaf structure regions: Acceptor stem (3' end, CCA): where amino acid is attached. D-arm: involved in tRNA folding and recognition by aminoacyl-tRNA synthetase. Anticodon arm: contains anticodon triplet that base-pairs with mRNA codon. T(phi)C arm: contains factors for ribosome binding. Main tRNA functions: (1) Amino acid carrier — each tRNA is loaded by a specific aminoacyl-tRNA synthetase. (2) Decoding mRNA — anticodon base-pairs with complementary codon on mRNA during translation. (3) Positioning amino acids for peptide bond formation at the ribosome. mRNA (messenger RNA): carries genetic code from DNA to ribosome as translation template. Generated by transcription: RNA polymerase reads DNA template strand and synthesizes pre-mRNA; in eukaryotes, pre-mRNA undergoes processing (5' capping, splicing, 3' polyadenylation) to form mature mRNA.",
+      "concepts": ["tRNA", "mRNA", "protein_biosynthesis", "translation", "transcription", "anticodon", "aminoacyl_tRNA_synthetase", "RNA_processing"],
+      "chapter": "ch05",
+      "difficulty": "medium",
+      "points": 10,
+      "page_ref": 13,
+      "has_key_figure": true
+    },
+    {
+      "id": "q23",
+      "question": "Ketone bodies are important metabolites during fasting and starvation. Name the two main ketone bodies and give their chemical structure (2p each). From which molecule are ketone bodies biosynthesized (2p) and how is this metabolite formed (name of the pathways) (2p each)?",
+      "answer": "Two main ketone bodies: (1) Acetoacetate: CH3-CO-CH2-COO- (beta-ketoacid). (2) Beta-hydroxybutyrate: CH3-CHOH-CH2-COO- (hydroxy acid). Precursor molecule: Acetyl-CoA. Acetyl-CoA is formed via: (1) Beta-oxidation of fatty acids (primary source during fasting). (2) Pyruvate dehydrogenase reaction (pyruvate → acetyl-CoA). Ketogenesis occurs in the liver mitochondria when acetyl-CoA exceeds TCA cycle capacity.",
+      "concepts": ["ketone_bodies", "acetoacetate", "beta_hydroxybutyrate", "acetyl_CoA", "beta_oxidation", "pyruvate_dehydrogenase", "fasting_metabolism", "lipid_metabolism"],
+      "chapter": "ch17",
+      "difficulty": "medium",
+      "points": 10,
+      "page_ref": 13,
+      "has_key_figure": true
+    },
+    {
+      "id": "q24",
+      "question": "Which amino acids are found in the catalytic triad of serine proteases (3p)? Give an estimate of their pKa values (3p) and indicate the ionization state of the amino acid side chain that attacks the amide bond (4p).",
+      "answer": "Catalytic triad: Serine (pKa of -OH ≈ 13), Histidine (pKa ≈ 6-6.5), Aspartate (pKa ≈ 3.9). Mechanism: The serine hydroxyl group performs the nucleophilic attack on the amide bond. Although the pKa of serine's -OH is very high (~13), in the enzyme active site histidine acts as a general base, abstracting the proton from serine's OH group. This generates a serine alkoxide ion (R-O-), which is a strong nucleophile. Aspartate stabilizes the positively charged histidine during catalysis. The attacking species is the deprotonated serine side chain (alkoxide ion).",
+      "concepts": ["serine_protease", "catalytic_triad", "serine", "histidine", "aspartate", "enzyme_mechanism", "nucleophilic_attack", "pKa"],
+      "chapter": "ch04",
+      "difficulty": "medium",
+      "points": 10,
+      "page_ref": 14
+    },
+    {
+      "id": "q25",
+      "question": "Give the names and abbreviations of four coenzymes/cofactors that contain adenosine (4p). Briefly describe their main metabolic function (2p) and give an example of a biochemical reaction where the coenzyme/cofactor is used (4p).",
+      "answer": "NAD+/NADH (nicotinamide adenine dinucleotide): Electron carrier in redox reactions. Example: Lactate + NAD+ → Pyruvate + NADH (lactate dehydrogenase). FAD/FADH2 (flavine adenine dinucleotide): Electron carrier in redox reactions. Example: Succinate + FAD → Fumarate + FADH2 (succinate dehydrogenase in TCA cycle). CoA (Coenzyme A): Carrier of acyl groups in metabolism. Example: Pyruvate + CoA → Acetyl-CoA + CO2 (pyruvate dehydrogenase). ATP (Adenosine triphosphate): Universal energy currency; donates phosphate groups to drive biochemical reactions. Example: Glucose + ATP → Glucose-6-phosphate + ADP (hexokinase in glycolysis).",
+      "concepts": ["NAD", "FAD", "CoA", "ATP", "adenosine_coenzymes", "redox_coenzymes", "energy_carriers"],
+      "chapter": "ch09",
+      "difficulty": "medium",
+      "points": 10,
+      "page_ref": 14
+    },
+    {
+      "id": "q26",
+      "question": "Draw a schematic representation of the mitochondrion and label the membranes/spaces (4p). Which fundamental biochemical processes occur in the mitochondrion (3p)? Briefly state their role in energy metabolism (3p).",
+      "answer": "Mitochondrion compartments: Outer membrane, Inner membrane (site of ETC and ATP synthase), Intermembrane space (site of proton accumulation), Matrix (site of TCA cycle and beta-oxidation), Cristae (folds of inner membrane), DNA and ribosomes in matrix, F0 portion (in inner membrane) and F1 portion (in matrix). Fundamental processes: (1) Tricarboxylic acid (TCA/Krebs) cycle — oxidizes acetyl-CoA to CO2, generating reduced cofactors (NADH/FADH2) that carry electrons to the ETC. (2) Electron transport chain and oxidative phosphorylation — transfers electrons from NADH/FADH2 to oxygen, creating a proton gradient across the inner membrane; ATP synthase uses this gradient to produce ATP. (3) Beta-oxidation of fatty acids — breaks down fatty acids into acetyl-CoA units, feeding the TCA cycle and contributing to energy production.",
+      "concepts": ["mitochondrion", "TCA_cycle", "electron_transport_chain", "oxidative_phosphorylation", "beta_oxidation", "ATP_synthesis", "cristae", "mitochondrial_membrane"],
+      "chapter": "ch16",
+      "difficulty": "easy",
+      "points": 10,
+      "page_ref": [14, 15],
+      "has_key_figure": true
+    },
+    {
+      "id": "q27",
+      "question": "Which reactions are responsible for the transformation of pyruvate into phosphoenolpyruvate? Formulate the enzymatic reactions (4p) and give the names of the involved enzymes (2p). How many 'high-energy' anhydride bonds are consumed in the two reactions (either as ATP or GTP) (4p)?",
+      "answer": "Step 1 (Pyruvate carboxylation): Pyruvate + CO2 + ATP → Oxaloacetate + ADP + Pi. Enzyme: Pyruvate Carboxylase. 1 high-energy phosphate bond consumed (1 ATP). Step 2 (Oxaloacetate decarboxylation and phosphorylation): Oxaloacetate + GTP → Phosphoenolpyruvate + CO2 + GDP. Enzyme: Phosphoenolpyruvate Carboxykinase (PEPCK). 1 high-energy phosphate bond consumed (1 GTP). Total: 2 high-energy anhydride bonds consumed (1 ATP + 1 GTP). [Note: this is the same as Q3 but asks specifically about bond count]",
+      "concepts": ["gluconeogenesis", "pyruvate_carboxylase", "PEPCK", "PEP", "ATP", "GTP", "high_energy_bonds"],
+      "chapter": "ch14",
+      "difficulty": "medium",
+      "points": 10,
+      "duplicate_of": "q03",
+      "page_ref": [15, 16]
+    },
+    {
+      "id": "q28",
+      "question": "[Second exam, Q4] The degradation of odd-chain fatty acids produces propionyl-CoA (and acetyl-CoA) in the final beta-oxidation step. Formulate the pathway for the further degradation of propionyl-CoA.",
+      "answer": "During beta-oxidation of odd-chain fatty acids, the final round produces Acetyl-CoA and Propionyl-CoA (3-carbon). Propionyl-CoA is converted to succinyl-CoA via 3 steps: Step 1: Propionyl-CoA + CO2 + ATP → D-Methylmalonyl-CoA + ADP + Pi. Enzyme: Propionyl-CoA carboxylase. Cofactor: Biotin (Vitamin B7). Step 2: D-Methylmalonyl-CoA → L-Methylmalonyl-CoA. Enzyme: Methylmalonyl-CoA epimerase. Step 3: L-Methylmalonyl-CoA → Succinyl-CoA. Enzyme: Methylmalonyl-CoA mutase. Cofactor: Vitamin B12 (cobalamin, adenosylcobalamin). Final product: Succinyl-CoA (enters TCA cycle).",
+      "concepts": ["odd_chain_fatty_acids", "beta_oxidation", "propionyl_CoA", "methylmalonyl_CoA", "succinyl_CoA", "propionyl_CoA_carboxylase", "biotin", "vitamin_B12", "fatty_acid_oxidation"],
+      "chapter": "ch17",
+      "difficulty": "hard",
+      "points": 10,
+      "page_ref": 18,
+      "has_key_figure": true
+    },
+    {
+      "id": "q29",
+      "question": "[Second exam, Q1 subset] Which enzymes catalyze the following processes: Transcription, Translation, DNA replication, Polymerase chain reaction (PCR)? Which property of the PCR enzyme is important and why?",
+      "answer": "Transcription: RNA polymerase. Translation: Ribosome (not a single enzyme; ribosomal complex with peptidyl transferase activity). DNA replication: DNA polymerase. Polymerase chain reaction (PCR): Taq DNA Polymerase (thermostable DNA polymerase from Thermus aquaticus). Important property: Taq polymerase is heat-stable, allowing it to survive the denaturation step (95°C) in PCR cycles. Also requires a primer — only a specific part of the DNA gets amplified.",
+      "concepts": ["RNA_polymerase", "ribosome", "DNA_polymerase", "PCR", "Taq_polymerase", "transcription", "translation", "DNA_replication"],
+      "chapter": "ch05",
+      "difficulty": "easy",
+      "points": 5,
+      "page_ref": 19
+    },
+    {
+      "id": "q30",
+      "question": "Classify the following chemical elements as bulk elements, trace elements, or toxic elements. Which of them are useful for biological redox reactions? Elements: Sodium (Na), Iron (Fe), Carbon (C), Mercury (Hg), Copper (Cu), Magnesium (Mg), Zinc (Zn), Iodine (I).",
+      "answer": "Bulk elements (main constituents of biological organisms): Na (major extracellular cation, electrolyte), C (backbone of all organic molecules), Mg (structural cofactor, ~300 enzyme reactions, chlorophyll core in plants). Trace elements (required in small amounts): Fe (oxygen transport in hemoglobin, electron carrier in cytochromes), Cu (electron transfer in cytochrome c oxidase, superoxide dismutase), Zn (structural role in zinc-finger proteins, Lewis acid catalyst), I (component of thyroid hormones T3 and T4). Toxic elements: Hg (mercury — inhibits sulfhydryl groups, disrupts enzyme function; bioaccumulates). Biologically useful for redox reactions: Fe (Fe²⁺/Fe³⁺ in cytochromes, FeS clusters, hemoglobin) and Cu (Cu⁺/Cu²⁺ in cytochrome c oxidase, ceruloplasmin).",
+      "concepts": ["bulk_elements", "trace_elements", "toxic_elements", "redox_metals", "iron", "copper", "biochemistry_fundamentals"],
+      "chapter": "ch01",
+      "difficulty": "easy",
+      "points": 10,
+      "page_ref": null
+    },
+    {
+      "id": "q31",
+      "question": "Assign the appropriate coenzyme (FAD, NAD⁺, NADP⁺, tetrahydrofolate, biotin, PLP, TPP, cobalamin) to each of the following enzymes, and give the product(s) of each reaction (forward direction): (1) pyruvate decarboxylase, (2) succinate dehydrogenase, (3) acyl-CoA dehydrogenase, (4) propionyl-CoA carboxylase, (5) methylmalonyl-CoA mutase, (6) glyceraldehyde-3-phosphate dehydrogenase (GAPDH), (7) glucose-6-phosphate dehydrogenase (G6PDH), (8) malate dehydrogenase, (9) amino acid transaminase, (10) thymidylate synthase.",
+      "answer": "(1) Pyruvate decarboxylase — TPP (thiamine pyrophosphate, Vit B1). Product: acetaldehyde + CO₂. (2) Succinate dehydrogenase — FAD (covalently bound, Vit B2). Product: fumarate + FADH₂. (3) Acyl-CoA dehydrogenase — FAD. Product: trans-Δ²-enoyl-CoA + FADH₂. (4) Propionyl-CoA carboxylase — Biotin (Vit B7, ATP-dependent). Product: D-methylmalonyl-CoA. (5) Methylmalonyl-CoA mutase — Cobalamin / adenosylcobalamin (Vit B12). Product: succinyl-CoA. (6) GAPDH — NAD⁺ (Vit B3 / niacin). Product: 1,3-bisphosphoglycerate + NADH. (7) G6PDH — NADP⁺. Product: 6-phosphoglucono-δ-lactone + NADPH. (8) Malate dehydrogenase — NAD⁺. Product (forward/TCA direction): oxaloacetate + NADH. (9) Amino acid transaminase — PLP (pyridoxal phosphate, Vit B6). Product: α-keto acid + glutamate (transfers amino group to α-ketoglutarate). (10) Thymidylate synthase — N⁵,N¹⁰-methylene-THF (tetrahydrofolate, Vit B9). Product: dTMP + dihydrofolate (DHF).",
+      "concepts": ["coenzymes", "TPP", "FAD", "NAD", "NADP", "biotin", "cobalamin", "PLP", "tetrahydrofolate", "vitamin_B1", "vitamin_B2", "vitamin_B3", "vitamin_B6", "vitamin_B7", "vitamin_B9", "vitamin_B12", "enzyme_coenzyme_pairs"],
+      "chapter": "ch09",
+      "difficulty": "hard",
+      "points": 20,
+      "page_ref": null
+    },
+    {
+      "id": "q32",
+      "question": "Which of the following metabolites from triacylglyceride and amino acid degradation can be used for gluconeogenesis? Answer yes or no and briefly justify: (a) glycerol, (b) acetoacetate, (c) acetyl-CoA, (d) propionyl-CoA, (e) oxaloacetate.",
+      "answer": "(a) Glycerol — YES. Glycerol (from triacylglyceride hydrolysis) is phosphorylated to glycerol-3-phosphate by glycerol kinase, then oxidized to DHAP by glycerol-3-phosphate dehydrogenase. DHAP enters gluconeogenesis. (b) Acetoacetate — NO. Ketone bodies are ultimately converted to acetyl-CoA. In mammals, acetyl-CoA cannot produce a net increase in oxaloacetate because the two carbons entering as acetyl-CoA are lost as two CO₂ in one TCA turn (no net carbon gain for gluconeogenesis). (c) Acetyl-CoA — NO. Same reason as acetoacetate — cannot be used for net gluconeogenesis in mammals (unlike plants/bacteria that have the glyoxylate cycle). (d) Propionyl-CoA — YES. Propionyl-CoA (from odd-chain fatty acid β-oxidation) is converted via methylmalonyl-CoA → succinyl-CoA (a TCA intermediate), which can be converted to oxaloacetate and then to PEP. This provides net carbon for gluconeogenesis — odd-chain fatty acids are glucogenic. (e) Oxaloacetate — YES. OAA is the direct substrate of PEPCK in gluconeogenesis; it is converted to PEP + CO₂.",
+      "concepts": ["gluconeogenesis", "glycerol", "acetyl_CoA", "propionyl_CoA", "oxaloacetate", "ketone_bodies", "odd_chain_fatty_acids", "glyoxylate_cycle"],
+      "chapter": "ch14",
+      "difficulty": "medium",
+      "points": 10,
+      "page_ref": null
+    },
+    {
+      "id": "q33",
+      "question": "A triacylglyceride contains three different fully saturated fatty acyl chains with 15, 16, and 17 carbon atoms. (a) How many moles of acetyl-CoA and propionyl-CoA are produced per mole of TAG upon complete β-oxidation? (b) How many rounds of β-oxidation are required for each chain? Show your reasoning.",
+      "answer": "β-oxidation removes 2C per round as acetyl-CoA; odd-chain fatty acids end with propionyl-CoA (3C). Formula: for Cn even: n/2 acetyl-CoA; for Cn odd: (n−3)/2 acetyl-CoA + 1 propionyl-CoA. C15 (odd, n=15): (15−3)/2 = 6 acetyl-CoA + 1 propionyl-CoA; 6 rounds of β-oxidation. C16 (even, n=16): 16/2 = 8 acetyl-CoA + 0 propionyl-CoA; 7 rounds of β-oxidation. Wait — for even chains, n/2 acetyl-CoA requires n/2 − 1 rounds (the last round produces 2 acetyl-CoA). Correction: rounds needed = n/2 − 1 for even; for odd = (n−3)/2 rounds + final split. For C16: 7 rounds → 8 acetyl-CoA. For C15: 6 rounds → 6 acetyl-CoA + 1 propionyl-CoA. C17 (odd, n=17): (17−3)/2 = 7 acetyl-CoA + 1 propionyl-CoA; 7 rounds. Per TAG: Acetyl-CoA total = 6 + 8 + 7 = 21 mol. Propionyl-CoA total = 1 + 0 + 1 = 2 mol. (The glycerol backbone yields 1 mol DHAP, which enters glycolysis/gluconeogenesis, not counted here.)",
+      "concepts": ["beta_oxidation", "odd_chain_fatty_acids", "acetyl_CoA", "propionyl_CoA", "fatty_acid_oxidation", "triacylglyceride", "calculation"],
+      "chapter": "ch17",
+      "difficulty": "hard",
+      "points": 10,
+      "page_ref": null
+    },
+    {
+      "id": "q34",
+      "question": "A triacylglyceride contains three different fully saturated fatty acyl chains with 17, 18, and 19 carbon atoms. How many moles of acetyl-CoA and propionyl-CoA are produced per mole of TAG upon complete β-oxidation?",
+      "answer": "Using the formula: Cn even → n/2 acetyl-CoA; Cn odd → (n−3)/2 acetyl-CoA + 1 propionyl-CoA. C17 (odd): (17−3)/2 = 7 acetyl-CoA + 1 propionyl-CoA. C18 (even): 18/2 = 9 acetyl-CoA + 0 propionyl-CoA. C19 (odd): (19−3)/2 = 8 acetyl-CoA + 1 propionyl-CoA. Per TAG: Acetyl-CoA = 7 + 9 + 8 = 24 mol. Propionyl-CoA = 1 + 0 + 1 = 2 mol.",
+      "concepts": ["beta_oxidation", "odd_chain_fatty_acids", "acetyl_CoA", "propionyl_CoA", "fatty_acid_oxidation", "triacylglyceride", "calculation"],
+      "chapter": "ch17",
+      "difficulty": "medium",
+      "points": 10,
+      "page_ref": null
+    },
+    {
+      "id": "q35",
+      "question": "Calculate the isoelectric point (pI) of the hexapeptide EASTER using the following pKa values: α-COOH = 2, α-NH₂ = 9, acidic side chains (Glu, Asp) = 4, basic side chains (Arg) = 11. Show the charge state of the peptide at each relevant pH transition and derive the pI.",
+      "answer": "Sequence: Glu(E)-Ala(A)-Ser(S)-Thr(T)-Glu(E)-Arg(R). Ionizable groups: N-terminus (α-NH₂, pKa=9, basic), C-terminus (α-COOH, pKa=2, acidic), Glu¹ side chain (pKa=4, acidic), Glu² side chain (pKa=4, acidic), Arg side chain (pKa=11, basic). Net charge at increasing pH: pH < 2: N+1, Arg+1, all COOH neutral → charge = +2. At pH=2 (C-term deprotonates): charge = +1. At pH=4 (Glu¹ deprotonates): charge = 0 → pI falls in this range. At pH=4 (Glu² deprotonates, same pKa): charge = −1. Since both Glu groups deprotonate at the same pKa (4), the zero-crossing occurs between pKa(C-term)=2 and pKa(Glu)=4. pI = (2 + 4)/2 = 3. The peptide is strongly acidic (pI = 3) because it contains two Glu residues that dominate over the single Arg. Ionization equilibria at pI≈3: N-terminus protonated (+1), both Glu and C-terminus partly deprotonated, Arg fully protonated (+1), net charge ≈ 0.",
+      "concepts": ["isoelectric_point", "pKa", "amino_acid_charge", "glutamate", "arginine", "peptide_ionization", "protein_primary_structure"],
+      "chapter": "ch02",
+      "difficulty": "medium",
+      "points": 10,
+      "page_ref": null
+    },
+    {
+      "id": "q36",
+      "question": "The following peptide is cleaved by a protease that specifically cleaves at the C-terminus of amino acids bearing an acidic side chain: NH₃⁺-Gly-Val-Arg-Glu-Gln-Val-Ile-Trp-Lys-Lys-Asp-Gly-Val-Tyr-Phe-Met-Leu-Asn-COO⁻. (a) Write down the peptide fragments produced. (b) Order the fragments from most acidic to most basic (lowest pI to highest pI) and justify.",
+      "answer": "(a) Acidic residues (Glu, Asp) are at positions 4 (Glu) and 11 (Asp). Cleavage after each → 3 fragments: Fragment 1: NH₃⁺-Gly-Val-Arg-Glu (GVRE). Fragment 2: NH₃⁺-Gln-Val-Ile-Trp-Lys-Lys-Asp (QVIWKKD). Fragment 3: NH₃⁺-Gly-Val-Tyr-Phe-Met-Leu-Asn-COO⁻ (GVYFMLN). (b) Basicity ordering by estimated pI: Fragment 3 (GVYFMLN) — no charged side chains, pI ≈ (pKa_N-term + pKa_C-term)/2 ≈ (8+3)/2 ≈ 5.5 → most acidic of the three. Fragment 2 (QVIWKKD) — two Lys (+2), one Asp (−1); net basic: pI ≈ (pKa_N-term + pKa_Lys)/2 ≈ (8+10.5)/2 ≈ 9.3. Fragment 1 (GVRE) — one Arg (pKa≈12.5); pI ≈ (pKa_N-term + pKa_Arg)/2 ≈ (8+12.5)/2 ≈ 10.3 → most basic. Order (most acidic → most basic): Fragment 3 (pI≈5.5) < Fragment 2 (pI≈9.3) < Fragment 1 (pI≈10.3). Fragment 1 is most basic because Arg (pKa≈12.5) has a higher pKa than Lys (pKa≈10.5).",
+      "concepts": ["protease_cleavage", "isoelectric_point", "peptide_basicity", "arginine", "lysine", "aspartate", "glutamate", "pKa", "protein_primary_structure"],
+      "chapter": "ch02",
+      "difficulty": "hard",
+      "points": 10,
+      "page_ref": null
+    },
+    {
+      "id": "q37",
+      "question": "Identify the vitamin (name and coenzyme form) required for each of the following biochemical reactions: (a) pyruvate → acetaldehyde + CO₂ (alcoholic fermentation), (b) succinate → fumarate (TCA cycle), (c) glutamate → α-ketoglutarate (amino acid degradation), (d) homocysteine → methionine (amino acid metabolism), (e) pyruvate + CO₂ + ATP → oxaloacetate + ADP + Pi (gluconeogenesis), (f) propionyl-CoA + CO₂ + ATP → D-methylmalonyl-CoA (odd-chain FA degradation), (g) L-methylmalonyl-CoA → succinyl-CoA (isomerization), (h) glyceraldehyde-3-phosphate → 1,3-bisphosphoglycerate (glycolysis), (i) aminoacyl-tRNA formation (amino acid activation for translation), (j) dUMP → dTMP (thymidylate synthesis).",
+      "answer": "(a) Pyruvate → acetaldehyde: TPP (thiamine pyrophosphate) — Vitamin B1 (Thiamine). Pyruvate decarboxylase. (b) Succinate → fumarate: FAD (flavin adenine dinucleotide) — Vitamin B2 (Riboflavin). Succinate dehydrogenase (Complex II). (c) Glutamate → α-ketoglutarate: PLP (pyridoxal phosphate) — Vitamin B6 (Pyridoxine). Glutamate transaminase / glutamate dehydrogenase. (d) Homocysteine → methionine: Cobalamin (methylcobalamin) — Vitamin B12. Methionine synthase. (e) Pyruvate → oxaloacetate: Biotin (bicyclic ring on Lys residue) — Vitamin B7. Pyruvate carboxylase. (f) Propionyl-CoA → D-methylmalonyl-CoA: Biotin — Vitamin B7. Propionyl-CoA carboxylase. (g) L-methylmalonyl-CoA → succinyl-CoA: Adenosylcobalamin — Vitamin B12. Methylmalonyl-CoA mutase. (h) GAP → 1,3-BPG: NAD⁺ — Vitamin B3 (Niacin). GAPDH. (i) Aminoacyl-tRNA formation: ATP (energy, not a vitamin-derived coenzyme per se); the enzyme is aminoacyl-tRNA synthetase — no classical vitamin cofactor required. (j) dUMP → dTMP: N⁵,N¹⁰-methylene-THF (tetrahydrofolate) — Vitamin B9 (Folic acid). Thymidylate synthase.",
+      "concepts": ["vitamins", "coenzymes", "TPP", "FAD", "PLP", "cobalamin", "biotin", "NAD", "tetrahydrofolate", "vitamin_B1", "vitamin_B2", "vitamin_B3", "vitamin_B6", "vitamin_B7", "vitamin_B9", "vitamin_B12", "comprehensive_coenzyme_review"],
+      "chapter": "ch10",
+      "difficulty": "hard",
+      "points": 20,
+      "page_ref": null
+    },
+    {
+      "id": "q38",
+      "question": "Using your knowledge of TCA cycle regulation, answer the following: (a) Which TCA cycle enzyme is inhibited by its own product, citrate? (b) In which enzyme reactions does NADH act as a product inhibitor (name the enzymes)? (c) Which enzyme is allosterically activated by ADP and inhibited by ATP? (d) Which enzymes are inhibited by succinyl-CoA (product inhibition)? (e) Which enzyme in the TCA cycle is apparently not regulated by any of the major intermediates (NADH, ATP, citrate, succinyl-CoA)?",
+      "answer": "(a) Citrate inhibits citrate synthase (product inhibition — high citrate signals sufficient TCA flux). (b) NADH acts as product inhibitor on: (1) isocitrate dehydrogenase, (2) α-ketoglutarate dehydrogenase complex, (3) malate dehydrogenase, and (4) citrate synthase (NADH signals a high energy charge). (c) Isocitrate dehydrogenase is allosterically activated by ADP (signals low energy) and inhibited by ATP and NADH (signals high energy). (d) Succinyl-CoA inhibits: (1) α-ketoglutarate dehydrogenase (product inhibition) and (2) citrate synthase. (e) The enzymes that appear largely unregulated by the major allosteric signals are fumarase (fumarate hydratase) and succinate dehydrogenase (Complex II) — their activity is primarily governed by substrate availability rather than by allosteric effectors. Aconitase is also generally not regulated by these intermediates.",
+      "concepts": ["TCA_cycle", "allosteric_regulation", "citrate_synthase", "isocitrate_dehydrogenase", "alpha_ketoglutarate_dehydrogenase", "NADH", "ADP", "ATP", "succinyl_CoA", "product_inhibition", "TCA_regulation"],
+      "chapter": "ch15",
+      "difficulty": "hard",
+      "points": 10,
+      "page_ref": null
+    },
+    {
+      "id": "q39",
+      "question": "Assign each lipid compound to its correct description: cholesterol, fatty acid, wax, triacylglyceride, sphingomyelin. (a) Forms ester bonds with glycerol in neutral fats. (b) Is a precursor for the biosynthesis of bile acids and steroid hormones. (c) Is an important building block in biological membranes and contains a phosphocholine head group linked via ceramide. (d) Is the main storage form of metabolic energy in adipocytes. (e) Is a monoester of a long-chain fatty acid with a long-chain alcohol, used as a surface coating in plants and animals.",
+      "answer": "(a) Fatty acid — forms ester bonds with the three hydroxyl groups of glycerol to produce triacylglycerides; each of the three fatty acid chains is linked via an ester bond (−CO−O−). (b) Cholesterol — a sterol (C27 steroid alcohol) that serves as the biosynthetic precursor for all steroid hormones (glucocorticoids, mineralocorticoids, sex hormones), bile acids/salts, and vitamin D. (c) Sphingomyelin — a sphingolipid composed of ceramide (sphingosine backbone + fatty acid via amide bond) with a phosphocholine head group; major component of the outer leaflet of plasma membranes and of the myelin sheath. (d) Triacylglyceride (TAG) — three fatty acids esterified to glycerol; stored in lipid droplets within adipocytes; most energy-dense storage form (9 kcal/g vs 4 kcal/g for carbohydrates/proteins). (e) Wax — a simple monoester between one long-chain fatty acid (e.g. C16–C30) and one long-chain fatty alcohol; forms protective, hydrophobic surface coatings on plant cuticles, insect exoskeletons, and animal fur/feathers.",
+      "concepts": ["lipids", "fatty_acids", "cholesterol", "sphingomyelin", "triacylglyceride", "wax", "steroid_hormones", "bile_acids", "membrane_lipids", "adipocytes"],
+      "chapter": "ch07",
+      "difficulty": "easy",
+      "points": 10,
+      "page_ref": null
+    },
+    {
+      "id": "q40",
+      "question": "Give the names of all eight enzymes of the citric acid cycle in order, starting from citrate synthase. For each of the two decarboxylation steps, name the enzyme and the cofactors involved. Which two metabolic pathways directly supply the TCA cycle with acetyl-CoA, and which single pathway most directly supplies pyruvate?",
+      "answer": "Eight TCA cycle enzymes in order: (1) Citrate synthase (OAA + Acetyl-CoA → Citrate). (2) Aconitase (Citrate → Isocitrate). (3) Isocitrate dehydrogenase (Isocitrate → α-Ketoglutarate + CO₂; cofactor: NAD⁺; allosteric activation by ADP). (4) α-Ketoglutarate dehydrogenase complex (α-KG → Succinyl-CoA + CO₂; cofactors: TPP, lipoic acid, FAD, NAD⁺, CoA — same multienzyme logic as pyruvate dehydrogenase). (5) Succinyl-CoA synthetase (Succinyl-CoA → Succinate; substrate-level phosphorylation: GDP + Pi → GTP). (6) Succinate dehydrogenase / Complex II (Succinate → Fumarate; cofactor: covalently-bound FAD). (7) Fumarase (Fumarate + H₂O → L-Malate). (8) Malate dehydrogenase (Malate → OAA; cofactor: NAD⁺). Pathways supplying acetyl-CoA: (1) β-oxidation of fatty acids (in mitochondrial matrix). (2) Pyruvate dehydrogenase reaction (oxidative decarboxylation of pyruvate). Pathway supplying pyruvate: Glycolysis (cytoplasmic) is the primary direct source; pyruvate is then transported into the mitochondrial matrix before entering the PDH reaction.",
+      "concepts": ["TCA_cycle", "citrate_synthase", "aconitase", "isocitrate_dehydrogenase", "alpha_ketoglutarate_dehydrogenase", "succinyl_CoA_synthetase", "succinate_dehydrogenase", "fumarase", "malate_dehydrogenase", "decarboxylation", "TPP", "lipoic_acid", "glycolysis", "beta_oxidation", "pyruvate_dehydrogenase"],
+      "chapter": "ch15",
+      "difficulty": "medium",
+      "points": 10,
+      "page_ref": null
+    },
+    {
+      "id": "q41",
+      "question": "A point mutation in the gene encoding an amino acid transaminase results in a variant enzyme with a significantly increased Km for its amino acid substrate, but with an unchanged Vmax. (a) What does this mutation tell you about the affected amino acid residue in the wild-type enzyme? (b) Will the mutant enzyme be more or less active than the wild-type at physiological substrate concentrations, and why? (c) What would be the expected metabolic consequence of this mutation in a cell that relies on transamination for amino acid degradation?",
+      "answer": "(a) Increased Km with unchanged Vmax means the mutation reduces the binding affinity of the enzyme for its substrate without affecting the catalytic rate constant (kcat). The mutated residue must be part of the substrate-binding site (contributing to substrate recognition and initial binding), not the catalytic triad or the PLP-binding site. If Vmax (= kcat × [E]total) is unchanged, the mutation has not disrupted catalysis itself. (b) At physiological substrate concentrations, which are typically below or around the wild-type Km, the mutant enzyme will be significantly less active. The velocity equation v = Vmax × [S] / (Km + [S]) shows that higher Km means a higher [S] is required to achieve half-maximal velocity. If normal cellular [amino acid] << mutant Km, the enzyme will be operating far below Vmax → reduced flux through transamination. (c) Metabolic consequence: Impaired transamination would lead to accumulation of the amino acid substrate and a deficit in the corresponding α-keto acid product. Since PLP-dependent transaminases are central to both amino acid degradation (feeding carbon skeletons into TCA cycle intermediates) and urea cycle nitrogen handling, a severe mutation could cause aminoacidaemia (elevated blood amino acid levels), reduced gluconeogenesis from amino acids, and impaired nitrogen disposal.",
+      "concepts": ["enzyme_kinetics", "Km", "Vmax", "transaminase", "PLP", "substrate_binding", "mutation_effect", "amino_acid_catabolism", "transamination"],
+      "chapter": "ch04",
+      "difficulty": "hard",
+      "points": 10,
+      "page_ref": null
+    }
+  ]
+}

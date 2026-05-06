@@ -1,0 +1,173 @@
+{
+  "source": "ch14",
+  "file": "chapter 14_2018.pdf",
+  "title": "Glycogenolysis and Gluconeogenesis",
+  "notes": "page_ref = PDF page number (1-indexed) within this chapter's file. Slide numbers: slide = page_ref + 428. Page 1 (title) skipped.",
+  "slides": [
+    {
+      "slide": 430,
+      "title": "Overview of glucose metabolism",
+      "content": "Blood glucose maintained at ~5 mM (essential for brain and red blood cells). Central metabolite = glucose-6-phosphate. Key pathways: glycolysis, gluconeogenesis, glycogen synthesis, glycogen breakdown, PPP, citric acid cycle. Liver stores glycogen (capacity ~1 day). Glucose also gives ribose-5-phosphate (nucleotides) and enters the citric acid cycle via pyruvate/acetyl-CoA.",
+      "concepts": ["glucose_metabolism_overview", "blood_glucose", "glycogen", "gluconeogenesis", "liver_glycogen", "glucose_homeostasis"],
+      "page_ref": 2,
+      "has_key_figure": true
+    },
+    {
+      "slide": 431,
+      "title": "Glycogen structure and degradation overview",
+      "content": "Glycogen = polymer of α(1→4)-linked D-glucose with α(1→6)-linked branches every 8–14 residues. ~120,000 glucose units per granule. Prominent in muscle (1–2% by weight) and liver (up to 10%). Degradation starts at non-reducing ends (many simultaneous sites due to branching). Degradation enzymes are associated with glycogen granules.",
+      "concepts": ["glycogen_structure", "alpha_1_4_linkage", "alpha_1_6_branches", "non_reducing_end", "glycogen_granules", "muscle_liver_glycogen"],
+      "page_ref": 3
+    },
+    {
+      "slide": 432,
+      "title": "Glycogenolysis — three enzymes",
+      "content": "Glycogen breakdown (glycogenolysis) requires 3 enzymes: 1) Glycogen phosphorylase: cleaves α(1→4) bond using Pi → glucose-1-phosphate (G1P). Stops 4–5 units from a branch point. 2) Glycogen debranching enzyme: α(1→4)-transglycosylase transfers trisaccharide to another chain end; then α(1→6)-glucosidase hydrolyzes the remaining branch glucose → free glucose (~10% of released sugar). 3) Phosphoglucomutase: G1P → G6P.",
+      "concepts": ["glycogen_phosphorylase", "debranching_enzyme", "phosphoglucomutase", "glucose_1_phosphate", "glycogenolysis_enzymes", "branch_point"],
+      "page_ref": 4,
+      "has_key_figure": true
+    },
+    {
+      "slide": 433,
+      "title": "Glycogen phosphorylase — regulation and PLP cofactor",
+      "content": "Glycogen phosphorylase is regulated at multiple levels: Allosteric inhibition by ATP, G6P, glucose; activation by AMP. Covalent modification: phosphorylation of a serine residue activates the enzyme (phosphorylase a = active, b = inactive). Unique feature: PLP (pyridoxal phosphate, vitamin B6) is bound as a Schiff base to Lys680. The PHOSPHATE GROUP of PLP (not the pyridine ring) acts as a general acid-base catalyst.",
+      "concepts": ["glycogen_phosphorylase", "allosteric_regulation", "covalent_modification", "phosphorylase_a_b", "PLP_cofactor", "Lys680", "Schiff_base"],
+      "page_ref": 5,
+      "has_key_figure": true
+    },
+    {
+      "slide": 434,
+      "title": "Glycogen debranching enzyme",
+      "content": "When phosphorylase reaches within 4–5 residues of a branch point, it stops. Debranching enzyme then acts in two steps: 1) α(1→4)-transglycosylase activity: transfers the terminal trisaccharide from the branch to the non-reducing end of another chain. 2) α(1→6)-glucosidase activity: hydrolyzes the remaining α(1→6)-linked glucose → releases free glucose. Consequence: ~10% of glycogen-derived sugar is free glucose (not G1P).",
+      "concepts": ["debranching_enzyme", "transglycosylase", "alpha_1_6_glucosidase", "free_glucose_release", "glycogen_structure"],
+      "page_ref": 6,
+      "has_key_figure": true
+    },
+    {
+      "slide": 435,
+      "title": "Phosphoglucomutase — Ser phosphoenzyme mechanism",
+      "content": "Phosphoglucomutase converts G1P → G6P (intramolecular phosphoryl transfer). Similar to phosphoglycerate mutase in glycolysis, but uses a phosphoserine residue (not phosphohistidine). Mechanism: the phosphoenzyme (Ser-P) transfers its phosphate to the 6-OH of G1P → glucose-1,6-bisphosphate intermediate → phosphate transferred from 1-position back to Ser → G6P released.",
+      "concepts": ["phosphoglucomutase", "phosphoserine_mechanism", "G1P_to_G6P", "glucose_1_6_bisphosphate", "mutase_mechanism"],
+      "page_ref": 7,
+      "has_key_figure": true
+    },
+    {
+      "slide": 436,
+      "title": "Glycogen synthesis — overview and strategy",
+      "content": "Glycogen breakdown is exergonic → synthesis is endergonic → cannot be the simple reversal. Glycogen synthesis uses a different pathway with activated glucose (UDP-glucose). Pathway: G6P → G1P (phosphoglucomutase) → UDP-glucose (UDP-glucose pyrophosphorylase, driven by PPi hydrolysis) → glycogen chain elongation (glycogen synthase) → branching (branching enzyme). Genetic defects: McArdle's disease (phosphorylase), GSD types.",
+      "concepts": ["glycogen_synthesis", "UDP_glucose", "glycogen_synthase", "branching_enzyme", "anabolic_pathway", "McArdle_disease"],
+      "page_ref": 8,
+      "has_key_figure": true
+    },
+    {
+      "slide": 437,
+      "title": "UDP-glucose pyrophosphorylase — activated glucose",
+      "content": "G1P + UTP → UDP-glucose + PPi (ΔG ≈ 0; anhydride exchange). PPi immediately hydrolyzed by inorganic pyrophosphatase: PPi + H₂O → 2 Pi (ΔG = −33.5 kJ/mol). Overall: G1P + UTP + H₂O → UDP-glucose + 2 Pi (ΔG = −33.5 kJ/mol). UDP-glucose = 'activated glucose' — has high glycosyl transfer potential. The PPi hydrolysis is the thermodynamic driving force for the synthesis.",
+      "concepts": ["UDP_glucose_pyrophosphorylase", "UDP_glucose", "PPi_hydrolysis", "activated_glucose", "glycosyl_transfer", "UTP_cost"],
+      "page_ref": 9,
+      "has_key_figure": true
+    },
+    {
+      "slide": 438,
+      "title": "Glycogen synthase and glycogenin priming",
+      "content": "Glycogen synthase transfers glucose from UDP-glucose to the C4-OH of the non-reducing end → extends the α(1→4) chain; exergonic (activated donor). Cost: 1 UTP/glucose unit (equivalent to 1 ATP via nucleoside diphosphate kinase). Priming: glycogen synthase cannot initiate chains de novo. Glycogenin (37 kDa protein with Tyr glucosyltransferase activity) autocatalytically builds a primer of up to 7 glucose units on its own Tyr194 → used as primer by glycogen synthase.",
+      "concepts": ["glycogen_synthase", "UDP_glucose_donor", "glycogenin", "Tyr194", "chain_priming", "de_novo_synthesis"],
+      "page_ref": 10,
+      "has_key_figure": true
+    },
+    {
+      "slide": 439,
+      "title": "Branching enzyme",
+      "content": "Amylo-(1,4→1,6)-transglycosylase (branching enzyme) creates α(1→6) branch points: transfers a 7-residue segment from the non-reducing end of a chain to the C6-OH of an internal glucose → creates a new branch. New branch must be ≥4 residues from the nearest existing branch. Branching increases the number of non-reducing ends → faster mobilization of glucose in response to energy demand.",
+      "concepts": ["branching_enzyme", "alpha_1_6_branch", "transglycosylase", "glycogen_structure", "non_reducing_ends", "mobilization"],
+      "page_ref": 11,
+      "has_key_figure": true
+    },
+    {
+      "slide": 440,
+      "title": "Control of glycogen metabolism — allosteric and hormonal",
+      "content": "Glycogen phosphorylase: phosphorylated (Ser) = phosphorylase a (active); dephosphorylated = phosphorylase b (less active). Glycogen synthase: phosphorylated (9 Ser sites) = inactive; dephosphorylated = active. OPPOSITE regulation — ensures that breakdown and synthesis do not occur simultaneously. Both enzymes also subject to allosteric regulation: AMP activates phosphorylase; ATP/G6P inhibit. Hormonal regulation occurs via cAMP cascade.",
+      "concepts": ["glycogen_metabolism_control", "reciprocal_regulation", "phosphorylase_a_b", "glycogen_synthase_regulation", "allosteric_hormonal"],
+      "page_ref": 12
+    },
+    {
+      "slide": 441,
+      "title": "Regulation of glycogen phosphorylase — cAMP cascade",
+      "content": "Phosphorylase b (inactive) → phosphorylase a (active): requires phosphorylase kinase (activated by cAMP-dependent protein kinase or by Ca²⁺/calmodulin). Phosphorylase kinase b (less active) → phosphorylase kinase a (active): requires cAMP-dependent protein kinase (cAPK). cAPK is activated by cAMP. Reversal: phosphoprotein phosphatase-1 removes phosphates. This creates a cAMP signal amplification cascade.",
+      "concepts": ["cAMP_cascade", "phosphorylase_kinase", "phosphorylase_regulation", "cAMP_dependent_protein_kinase", "phosphoprotein_phosphatase", "signal_amplification"],
+      "page_ref": 13,
+      "has_key_figure": true
+    },
+    {
+      "slide": 442,
+      "title": "cAMP as second messenger",
+      "content": "cAMP (3',5'-cyclic AMP) is a 'second messenger': synthesized from ATP by adenylate cyclase (stimulated by hormone binding to cell-surface receptors) → releases cAMP into cytosol. cAMP degraded to AMP by phosphodiesterase (termination). cAMP acts as intracellular relay signal for hormones like glucagon and epinephrine that cannot cross the plasma membrane.",
+      "concepts": ["cAMP", "second_messenger", "adenylate_cyclase", "phosphodiesterase", "hormone_signaling", "signal_transduction"],
+      "page_ref": 14,
+      "has_key_figure": true
+    },
+    {
+      "slide": 443,
+      "title": "cAMP-dependent protein kinase (cAPK) — activation mechanism",
+      "content": "cAPK (PKA) is a tetramer: 2 regulatory (R) subunits + 2 catalytic (C) subunits (inactive). 4 cAMP bind to R subunits → R subunits dissociate → 2 active C subunits released. Active C subunits phosphorylate targets containing the consensus sequence Arg-Arg-X-Ser/Thr-Y (X = small aa, Y = large hydrophobic aa). Intracellular [cAMP] directly determines degree of cAPK activation.",
+      "concepts": ["cAPK", "PKA", "regulatory_subunit", "catalytic_subunit", "cAMP_activation", "consensus_phosphorylation_sequence"],
+      "page_ref": 15,
+      "has_key_figure": true
+    },
+    {
+      "slide": 444,
+      "title": "Hormonal regulation of glycogen metabolism",
+      "content": "Liver: glucagon (from pancreatic α-cells, signal = low blood glucose) → glucagon receptor → β-type signaling → ↑cAMP → ↑glycogen breakdown → glucose released into blood. Muscle: epinephrine (fight-or-flight, from adrenal gland) → β-adrenergic receptor → ↑cAMP → ↑glycogen breakdown + ↑glycolysis. Insulin (from pancreatic β-cells, signal = high blood glucose) → insulin receptor → activates glycogen synthase → ↑glycogen synthesis + suppresses glycogenolysis.",
+      "concepts": ["glucagon", "insulin", "epinephrine", "adrenergic_receptor", "glycogen_hormonal_control", "blood_glucose_homeostasis", "pancreatic_hormones"],
+      "page_ref": 16,
+      "has_key_figure": true
+    },
+    {
+      "slide": 445,
+      "title": "Gluconeogenesis — overview",
+      "content": "When dietary glucose is unavailable and liver glycogen is depleted, the liver synthesizes glucose de novo from non-carbohydrate precursors (gluconeogenesis). Precursors: lactate, pyruvate, citric acid cycle intermediates, and amino acid carbon skeletons. Central intermediate = oxaloacetate (OAA). Exception: fatty acids and the amino acids Leu/Lys cannot contribute (their degradation yields acetyl-CoA, which cannot be converted to OAA in animals). Gluconeogenesis ≈ reverse glycolysis except at 3 irreversible steps.",
+      "concepts": ["gluconeogenesis", "oxaloacetate", "non_carbohydrate_precursors", "lactate", "amino_acids", "acetyl_CoA_barrier"],
+      "page_ref": 17
+    },
+    {
+      "slide": 446,
+      "title": "Bypassing pyruvate kinase — pyruvate to PEP",
+      "content": "Pyruvate kinase (glycolysis) is irreversible → gluconeogenesis must use two enzymes to convert pyruvate → PEP: 1) Pyruvate carboxylase (biotin, mitochondria): pyruvate + HCO₃⁻ + ATP → oxaloacetate + ADP + Pi. 2) PEPCK (GTP, cytosol): oxaloacetate + GTP → PEP + CO₂ + GDP. Net: pyruvate → PEP costs 1 ATP + 1 GTP (vs 1 ATP released in PK step of glycolysis).",
+      "concepts": ["pyruvate_to_PEP", "pyruvate_carboxylase", "PEPCK", "oxaloacetate", "GTP_cost", "gluconeogenesis_bypass"],
+      "page_ref": 18,
+      "has_key_figure": true
+    },
+    {
+      "slide": 447,
+      "title": "Pyruvate carboxylase mechanism — Phase 1: activated CO₂",
+      "content": "Phase 1: ATP + HCO₃⁻ → 'activated bicarbonate' (carboxyphosphate, an acyl-phosphate). The activated CO₂ is then transferred to the N1 of biotin → carboxybiotin (N1-carboxybiotin). The enolate-like structure of pyruvate attacks the CO₂ of carboxybiotin. Biotin acts as a CO₂ carrier on its long flexible arm (14 Å) between the biotin carboxylase and carboxyl transferase active sites.",
+      "concepts": ["pyruvate_carboxylase_mechanism", "carboxyphosphate", "carboxybiotin", "biotin_arm", "CO2_activation", "biotin_mechanism"],
+      "page_ref": 19,
+      "has_key_figure": true
+    },
+    {
+      "slide": 448,
+      "title": "Pyruvate carboxylase mechanism — Phase 2: CO₂ transfer to pyruvate",
+      "content": "Phase 2: Carboxybiotin carries CO₂ to the carboxyl transferase active site. The α-carbon of pyruvate attacks the CO₂ from carboxybiotin → oxaloacetate formed + biotin regenerated. Net: pyruvate + CO₂ + ATP → oxaloacetate + ADP + Pi. Oxaloacetate is a 'high-energy' intermediate since the energy invested in its formation drives PEP synthesis in the next step (PEPCK).",
+      "concepts": ["pyruvate_carboxylase_phase_2", "carboxyl_transfer", "oxaloacetate_formation", "biotin_regeneration", "pyruvate_alpha_carbon"],
+      "page_ref": 20,
+      "has_key_figure": true
+    },
+    {
+      "slide": 449,
+      "title": "PEPCK and energetics of gluconeogenesis",
+      "content": "PEPCK (phosphoenolpyruvate carboxykinase): OAA + GTP → PEP + CO₂ + GDP. The carboxylate introduced by pyruvate carboxylase is removed here, driving PEP formation via GTP. Net cost of full gluconeogenesis: 6 ATP (2 each from pyruvate carboxylase, PEPCK, and phosphoglycerate kinase steps). Net cost of the futile cycle (glucose → pyruvate → glucose) = 4 ATP. This energy cost is the 'thermodynamic price' of independent control of opposing pathways.",
+      "concepts": ["PEPCK", "GTP_dependent_decarboxylation", "gluconeogenesis_energetics", "six_ATP_cost", "futile_cycle", "thermodynamic_price"],
+      "page_ref": 21,
+      "has_key_figure": true
+    },
+    {
+      "slide": 450,
+      "title": "OAA shuttle — transport during gluconeogenesis",
+      "content": "Pyruvate carboxylase (mitochondria) forms OAA, but gluconeogenesis occurs in the cytosol. No OAA transporter → OAA must be shuttled: Route 1: OAA → malate (mitochondrial malate dehydrogenase) → exported → cytosolic malate dehydrogenase → OAA in cytosol. Route 2: OAA + glutamate → aspartate + α-ketoglutarate (mitochondrial AAT) → aspartate exported → cytosolic AAT reforms OAA. Route 2 also transports reducing equivalents (NADH) to the cytosol.",
+      "concepts": ["OAA_transport", "malate_shuttle", "aspartate_shuttle", "malate_dehydrogenase", "aminotransferase", "gluconeogenesis_compartmentation", "NADH_transfer"],
+      "page_ref": 22,
+      "has_key_figure": true
+    }
+  ]
+}

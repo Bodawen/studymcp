@@ -1,0 +1,311 @@
+{
+  "source": "ch10",
+  "file": "chapter 10_2018.pdf",
+  "title": "Vitamins II: Cofactors and Coenzymes",
+  "notes": "page_ref = PDF page number (1-indexed) within this chapter's file. Slide numbers: slide = page_ref + 302. Page 1 (title) skipped.",
+  "slides": [
+    {
+      "slide": 304,
+      "title": "Pyridoxal phosphate (PLP) — structure and role",
+      "content": "PLP = pyridoxal phosphate = active coenzyme form of vitamin B6 (pyridoxine). Required by enzymes catalyzing transformations of amino acids. Structure: pyridine ring + 4-aldehyde group + 5-phosphate. The aldehyde is the key reactive group.",
+      "concepts": ["pyridoxal_phosphate", "PLP", "vitamin_B6", "pyridoxine", "amino_acid_transformations"],
+      "page_ref": 2,
+      "has_key_figure": true
+    },
+    {
+      "slide": 305,
+      "title": "PLP covalently linked to enzyme — internal aldimine",
+      "content": "PLP is covalently bound to the enzyme active site via an imine (Schiff base) linkage between the PLP aldehyde and the ε-amino group of a lysine residue → internal aldimine (enzyme-bound PLP). This linkage is displaced by the substrate amino group in the transimination step.",
+      "concepts": ["internal_aldimine", "Schiff_base", "lysine_linkage", "PLP_enzyme_binding", "imine"],
+      "page_ref": 3,
+      "has_key_figure": true
+    },
+    {
+      "slide": 306,
+      "title": "Reactions catalyzed by PLP enzymes (I) — decarboxylation, transamination, racemization",
+      "content": "PLP-enzymes catalyze multiple reaction types depending on which bond to the α-carbon is broken: 1) Decarboxylation: break Cα–COO⁻ → amine product + CO₂. 2) Transamination: break Cα–H → α-keto acid + pyridoxamine (PMP); second half transfers amino group to α-ketoglutarate → glutamate. 3) Racemization: break Cα–H → reprotonation from opposite face → L→D or D→L amino acid.",
+      "concepts": ["PLP_decarboxylation", "transamination", "racemization", "alpha_carbon", "pyridoxamine"],
+      "page_ref": 4,
+      "has_key_figure": true
+    },
+    {
+      "slide": 307,
+      "title": "Reactions catalyzed by PLP enzymes (II) — Cα–Cβ cleavage and α,β-elimination",
+      "content": "4) Cα–Cβ bond cleavage (β-elimination): break Cα–Cβ bond → aldehyde + glycine (serine aldolase). 5) α,β-Elimination: break Cβ–X bond → unsaturated intermediate → new product. These diverse reaction types are all catalyzed by the same core PLP mechanism — the enzyme controls which bond is broken via active site geometry.",
+      "concepts": ["Ca_Cb_cleavage", "alpha_beta_elimination", "serine_aldolase", "PLP_reactions", "beta_elimination"],
+      "page_ref": 5,
+      "has_key_figure": true
+    },
+    {
+      "slide": 308,
+      "title": "PLP — selecting which bond is broken",
+      "content": "The α-carbon of the substrate (after transimination) is connected to: (1) COO⁻ (broken in decarboxylation), (2) H (broken in transamination/racemization/α,β-elimination), (3) Cβ (broken in Cα–Cβ cleavage). The ENZYME controls which bond is cleaved by positioning the substrate so the desired bond is perpendicular to the pyridine ring π-system (allows electron delocalization).",
+      "concepts": ["PLP_bond_selection", "enzyme_control", "orbital_alignment", "electron_delocalization", "reaction_specificity"],
+      "page_ref": 6,
+      "has_key_figure": true
+    },
+    {
+      "slide": 309,
+      "title": "First step in PLP reactions — transimination",
+      "content": "Substrate amino acid displaces the enzyme lysine from the internal aldimine → external aldimine (amino acid-bound PLP). This transimination positions the substrate α-carbon adjacent to the PLP pyridinium ring for subsequent electron delocalization.",
+      "concepts": ["transimination", "external_aldimine", "internal_aldimine", "PLP_first_step", "Schiff_base_exchange"],
+      "page_ref": 7,
+      "has_key_figure": true
+    },
+    {
+      "slide": 310,
+      "title": "How PLP works — electron sink mechanism",
+      "content": "When a bond to the α-carbon is broken, the electrons left on the α-carbon are delocalized into the pyridine ring (toward the positively charged nitrogen) → PLP acts as an 'electron sink'. The 3-OH group of pyridoxal participates via a hydrogen bond to the imine nitrogen, facilitating bond breakage. Removing the OH group greatly reduces catalytic activity.",
+      "concepts": ["electron_sink", "PLP_mechanism", "electron_delocalization", "pyridine_ring", "3_OH_group", "carbanion_stabilization"],
+      "page_ref": 8,
+      "has_key_figure": true
+    },
+    {
+      "slide": 311,
+      "title": "Orbital alignment determines reaction in PLP enzymes",
+      "content": "For electrons to delocalize from the α-carbon into the pyridine ring, the orbital of the bond being broken must be PARALLEL to the p-orbitals of the ring system. The enzyme achieves this by precisely aligning the X, Y, Z substituents in the active site. Same coenzyme, different orbital alignment → different reaction (PLP can catalyze 5+ distinct reaction types).",
+      "concepts": ["orbital_alignment", "PLP_versatility", "enzyme_active_site", "pi_system_overlap", "reaction_control"],
+      "page_ref": 9,
+      "has_key_figure": true
+    },
+    {
+      "slide": 312,
+      "title": "PLP-catalyzed decarboxylation — mechanism",
+      "content": "1) Transimination forms external aldimine. 2) COO⁻ bond broken; electrons delocalized into pyridine ring (resonance-stabilized quinonoid intermediate). 3) Protonation at α-carbon from enzyme base. 4) Transimination releases product amine and regenerates enzyme-PLP. Product = decarboxylated amine (e.g. histidine → histamine; DOPA → dopamine).",
+      "concepts": ["PLP_decarboxylation_mechanism", "quinonoid_intermediate", "amine_product", "histamine", "dopamine", "DOPA_decarboxylase"],
+      "page_ref": 10,
+      "has_key_figure": true
+    },
+    {
+      "slide": 313,
+      "title": "PLP-dependent transamination — first half (amino acid → α-keto acid)",
+      "content": "1) Transimination: substrate amino acid → external aldimine. 2) α-H abstracted → quinonoid intermediate. 3) Reprotonation at C4' of PLP → ketimine. 4) Hydrolysis of ketimine → α-keto acid released + pyridoxamine phosphate (PMP). This is the first half of the ping-pong mechanism.",
+      "concepts": ["transamination_mechanism", "pyridoxamine_phosphate", "PMP", "ping_pong_mechanism", "ketimine", "quinonoid"],
+      "page_ref": 11,
+      "has_key_figure": true
+    },
+    {
+      "slide": 314,
+      "title": "PLP-dependent transamination — second half (α-ketoglutarate → glutamate)",
+      "content": "PMP (pyridoxamine phosphate) reacts with α-ketoglutarate (second half of ping-pong): 1) PMP forms ketimine with α-ketoglutarate. 2) Reprotonation at α-carbon → external aldimine. 3) Transimination releases glutamate and regenerates enzyme-bound PLP. Net: amino group transferred from donor amino acid → glutamate.",
+      "concepts": ["transamination_second_half", "alpha_ketoglutarate", "glutamate", "ping_pong_mechanism", "aminotransferase"],
+      "page_ref": 12,
+      "has_key_figure": true
+    },
+    {
+      "slide": 315,
+      "title": "PLP Cα–Cβ cleavage — serine and threonine",
+      "content": "Only substrates: serine and threonine. Bond broken: Cα–Cβ. Products: glycine (amino acid) + formaldehyde (serine) or acetaldehyde (threonine). Formaldehyde from serine is transferred to tetrahydrofolate (THF) → N5,N10-methylene-THF (one-carbon metabolism link). Enzyme: serine hydroxymethyltransferase.",
+      "concepts": ["Ca_Cb_cleavage", "serine_hydroxymethyltransferase", "glycine", "formaldehyde", "THF_link", "one_carbon_metabolism"],
+      "page_ref": 13,
+      "has_key_figure": true
+    },
+    {
+      "slide": 316,
+      "title": "Biotin (vitamin H) — structure and biocytin",
+      "content": "Biotin = bicycle: tetrahydrothiophene ring fused with ureido ring. Covalently attached to enzyme via amide bond to lysine → biocytin. The biotin ring is at the end of a 14-Å arm (flexible 'swinging arm') allowing it to reach between enzyme active sites. Not required in diet — intestinal bacteria synthesize sufficient amounts. Exception: high raw egg white intake → avidin (egg white protein) binds biotin tightly; cooking denatures avidin.",
+      "concepts": ["biotin", "vitamin_H", "biocytin", "avidin", "carboxylase_arm", "biotin_deficiency"],
+      "page_ref": 14,
+      "has_key_figure": true
+    },
+    {
+      "slide": 317,
+      "title": "Biotin-dependent carboxylation reactions",
+      "content": "Biotin required for carboxylation of carbon adjacent to a carbonyl group (ATP + HCO₃⁻ → carboxyl-biotin). Two key examples: 1) Pyruvate carboxylase: pyruvate → oxaloacetate (links glycolysis to citric acid cycle). 2) Acetyl-CoA carboxylase: acetyl-CoA → malonyl-CoA (first committed step of fatty acid biosynthesis). Both require Mg²⁺.",
+      "concepts": ["biotin_carboxylation", "pyruvate_carboxylase", "acetyl_CoA_carboxylase", "oxaloacetate", "malonyl_CoA", "fatty_acid_biosynthesis_entry"],
+      "page_ref": 15,
+      "has_key_figure": true
+    },
+    {
+      "slide": 318,
+      "title": "Tetrahydrofolate (THF) and folic acid",
+      "content": "Folate = 2-amino-4-oxo-6-methylpteridine + p-aminobenzoic acid + glutamate. Active form = tetrahydrofolate (THF), produced by two NADPH-dependent reductions catalyzed by dihydrofolate reductase (DHFR). Folate used as coenzyme only in this fully reduced THF form. C1-carrier attached at N5 and/or N10 of the pteridine ring.",
+      "concepts": ["tetrahydrofolate", "THF", "folic_acid", "dihydrofolate_reductase", "DHFR", "pteridine", "p_aminobenzoic_acid"],
+      "page_ref": 16,
+      "has_key_figure": true
+    },
+    {
+      "slide": 319,
+      "title": "Folate deficiency — neural tube defects",
+      "content": "Folate deficiency during early pregnancy causes neural tube defects (NTDs): spina bifida (failure of spinal cord to close) and anencephaly (no brain). Neural tube closes in first 30 days post-conception. NTD incidence: 0.1–0.5%. Prevention: peri-conceptional folate supplementation (spinach, oranges, liver) + food fortification (bread, salt) in USA, Canada, UK, Europe.",
+      "concepts": ["folate_deficiency", "neural_tube_defects", "spina_bifida", "anencephaly", "pregnancy_folate", "food_fortification"],
+      "page_ref": 17,
+      "has_key_figure": true
+    },
+    {
+      "slide": 320,
+      "title": "THF as a one-carbon (C1) carrier",
+      "content": "THF carries C1 units at different oxidation states at N5 and/or N10: N5-methyl-THF (most reduced, methyl –CH₃); N5,N10-methylene-THF (methylene –CH₂–); N5,N10-methenyl-THF (methenyl =CH–); N10-formyl-THF (formyl –CHO); N5-formyl-THF (folinic acid); N5-formimino-THF. Used for nucleotide biosynthesis (thymidylate, purines) and amino acid metabolism.",
+      "concepts": ["one_carbon_carrier", "THF_forms", "N5_methyl_THF", "N5_N10_methylene_THF", "N10_formyl_THF", "C1_metabolism"],
+      "page_ref": 18,
+      "has_key_figure": true
+    },
+    {
+      "slide": 321,
+      "title": "Sulfonamides — competitive inhibitors of folate biosynthesis",
+      "content": "Sulfonamides are structural analogs of p-aminobenzoic acid (pABA) — a precursor of folate in bacteria. In bacteria, sulfonamides competitively inhibit incorporation of pABA into folate. Mammals cannot synthesize folate (must obtain from diet) → lack the target enzyme → unaffected. This selectivity accounts for the medical utility of sulfonamides as antibacterial agents.",
+      "concepts": ["sulfonamides", "p_aminobenzoic_acid", "folate_biosynthesis_inhibition", "competitive_inhibitor", "antibacterial", "selective_toxicity"],
+      "page_ref": 19,
+      "has_key_figure": true
+    },
+    {
+      "slide": 322,
+      "title": "From azo dyes to antibiotics — prontosil and Domagk",
+      "content": "Azo dyes (>2000 compounds) share the azo bond (–N=N–). Gerhard Domagk (1895–1964, Nobel Prize 1939) discovered that prontosil (an azo dye) had antibacterial activity. Intestinal bacteria cleave the azo bond, releasing sulfanilamide (the active antibacterial agent). This led to the sulfonamide class of antibiotics.",
+      "concepts": ["prontosil", "sulfonamide_discovery", "Domagk", "azo_dye", "sulfanilamide", "Nobel_Prize", "prodrug"],
+      "page_ref": 20
+    },
+    {
+      "slide": 323,
+      "title": "Thymidylate synthase — converting dUMP to dTMP",
+      "content": "Thymidylate synthase converts dUMP (deoxyuridine monophosphate) to dTMP (thymidylate, required for DNA) using N5,N10-methylene-THF as both C1 donor and reductant. THF is oxidized to DHF (dihydrofolate) in the process. dTMP cannot be made without this reaction → enzyme is essential for cell division.",
+      "concepts": ["thymidylate_synthase", "dUMP", "dTMP", "N5_N10_methylene_THF", "DHF", "DNA_biosynthesis"],
+      "page_ref": 21,
+      "has_key_figure": true
+    },
+    {
+      "slide": 324,
+      "title": "5-Fluorouracil — mechanism-based inhibitor of thymidylate synthase",
+      "content": "5-Fluorouracil (5-FU) is an anticancer drug. Converted to 5-FdUMP in cells. 5-FdUMP forms a covalent ternary complex with thymidylate synthase + N5,N10-methylene-THF. The fluorine at C5 cannot be abstracted by the enzyme (unlike H in dUMP) → irreversible inhibition (suicide/mechanism-based inhibitor) → blocks DNA synthesis → kills rapidly dividing cancer cells.",
+      "concepts": ["5_fluorouracil", "5_FU", "mechanism_based_inhibitor", "suicide_inhibitor", "thymidylate_synthase", "anticancer_drug"],
+      "page_ref": 22,
+      "has_key_figure": true
+    },
+    {
+      "slide": 325,
+      "title": "Dihydrofolate reductase (DHFR) and methotrexate",
+      "content": "After thymidylate synthase reaction, THF is left as DHF (dihydrofolate, oxidized) → must be reduced back to THF by DHFR (using NADPH). Inhibiting DHFR also blocks DNA synthesis. Methotrexate (an antifolate) competitively inhibits DHFR with very high affinity (Kd ~1 pM) → effective anticancer drug. Also used in autoimmune diseases and ectopic pregnancy.",
+      "concepts": ["DHFR", "dihydrofolate_reductase", "methotrexate", "antifolate", "competitive_inhibitor", "anticancer_drug", "NADPH"],
+      "page_ref": 23,
+      "has_key_figure": true
+    },
+    {
+      "slide": 326,
+      "title": "Coenzyme B12 — structure and reaction type",
+      "content": "Coenzyme B12 = 5'-deoxyadenosylcobalamin. Structure: corrin ring with central cobalt + 5'-deoxyadenosyl group liganded to cobalt via C-Co bond. Vitamin B12 has CN⁻ (cyanocobalamin) or OH⁻ (hydroxocobalamin) instead. B12 is biosynthesized only by microorganisms (not plants or animals). Reaction type catalyzed: intramolecular exchange of H and a group X on adjacent carbons (1,2-shift).",
+      "concepts": ["coenzyme_B12", "adenosylcobalamin", "corrin_ring", "cobalt", "C_Co_bond", "1_2_shift", "cobalamin"],
+      "page_ref": 24,
+      "has_key_figure": true
+    },
+    {
+      "slide": 327,
+      "title": "Coenzyme B12-dependent reactions",
+      "content": "Examples: 1) Glutamate mutase: glutamate ⇌ β-methylaspartate (C3–C4 rearrangement). 2) Methylmalonyl-CoA mutase: methylmalonyl-CoA → succinyl-CoA (odd-chain FA degradation). 3) Dioldehydrase: 1,2-propanediol → propanal + H₂O. All involve a 1,2-shift of a carbon-bound substituent X to an adjacent carbon with simultaneous H shift in opposite direction.",
+      "concepts": ["glutamate_mutase", "methylmalonyl_CoA_mutase", "succinyl_CoA", "dioldehydrase", "1_2_shift", "odd_chain_fatty_acid"],
+      "page_ref": 25,
+      "has_key_figure": true
+    },
+    {
+      "slide": 328,
+      "title": "Coenzyme B12 — radical mechanism",
+      "content": "Only ~12 known B12-dependent reactions. In mammals, only 2: methylmalonyl-CoA mutase and homocysteine methyltransferase (methionine biosynthesis). Mechanism: homolytic cleavage of the weak C-Co bond (109 kJ/mol vs 414 kJ/mol for C-H) generates a 5'-deoxyadenosyl radical → abstracts H from substrate → substrate radical rearranges → radical returned to coenzyme. B12 = radical generator.",
+      "concepts": ["radical_mechanism", "homolytic_cleavage", "C_Co_bond", "5_deoxyadenosyl_radical", "homocysteine_methyltransferase", "methionine_biosynthesis", "free_radical"],
+      "page_ref": 26
+    },
+    {
+      "slide": 329,
+      "title": "Vitamin C (ascorbic acid) — structure and functions",
+      "content": "Ascorbic acid structure: 5-membered lactone ring with 2,3-enediol. The 3-OH is very acidic (pKa=4.2) → behaves as carboxylic acid (hence 'acid'). Functions: 1) Antioxidant/radical scavenger. 2) Essential cofactor for prolyl hydroxylase (collagen synthesis) — regeneration requires vitamin C. 3) Cofactor for dopamine β-monooxygenase (dopamine → norepinephrine). Synthesized by most organisms EXCEPT primates. Deficiency → scurvy.",
+      "concepts": ["ascorbic_acid", "vitamin_C", "antioxidant", "prolyl_hydroxylase", "collagen", "dopamine_beta_hydroxylase", "norepinephrine", "scurvy"],
+      "page_ref": 27,
+      "has_key_figure": true
+    },
+    {
+      "slide": 330,
+      "title": "Walter Norman Haworth — Nobel Prize 1937",
+      "content": "Walter Norman Haworth (1883–1950) received the Nobel Prize in Chemistry 1937 for his investigations on carbohydrates and vitamin C, including determination of its structure and first chemical synthesis of ascorbic acid.",
+      "concepts": ["Haworth", "Nobel_Prize", "vitamin_C_structure", "ascorbic_acid_synthesis"],
+      "page_ref": 28
+    },
+    {
+      "slide": 331,
+      "title": "Scurvy — history of vitamin C deficiency",
+      "content": "Scurvy = vitamin C deficiency disease. Symptoms: bleeding gums, hemorrhage, impaired wound healing, death. Known since ancient Greece (Hippocrates). Became a major problem during age of seafaring exploration: ~1 million sailors died in 17th–18th century. From 1795, British Royal Navy required lemon juice on all ships → gave rise to the term 'Limeys'.",
+      "concepts": ["scurvy", "vitamin_C_deficiency", "collagen_deficiency", "seafaring_history", "British_Navy"],
+      "page_ref": 29
+    },
+    {
+      "slide": 332,
+      "title": "Water-insoluble vitamins (A, D, E, K) — overview",
+      "content": "Fat-soluble vitamins: A, D, E, K (mnemonic: 'EDEKA' or 'ADEK'). Vitamins A and D are NOT coenzyme precursors: A = visual pigment precursor/retinal; D = hormone precursor. Vitamin E (α-tocopherol): role not fully clear; likely antioxidant. Vitamin K: essential cofactor for carboxylation reactions activating blood clotting factors.",
+      "concepts": ["fat_soluble_vitamins", "vitamin_A", "vitamin_D", "vitamin_E", "vitamin_K", "retinal", "blood_clotting"],
+      "page_ref": 30,
+      "has_key_figure": true
+    },
+    {
+      "slide": 333,
+      "title": "Fat-soluble vitamins — active forms and deficiency diseases",
+      "content": "β-Carotene (pro-vitamin A) → retinal → night blindness. Ergocalciferol/cholecalciferol (D2/D3) → 1,25-dihydroxycholecalciferol → rickets. α-Tocopherol (E) → same form → deficiency unknown in humans. Phylloquinone (K1)/menaquinone (K2) → dihydro forms → blood clotting deficiency.",
+      "concepts": ["beta_carotene", "retinal", "night_blindness", "cholecalciferol", "rickets", "tocopherol", "phylloquinone", "menaquinone", "blood_clotting"],
+      "page_ref": 31,
+      "has_key_figure": true
+    },
+    {
+      "slide": 334,
+      "title": "Functions of fat-soluble vitamins",
+      "content": "Retinal/retinoic acid: cis-trans isomerization → vision + development. 1,25-Dihydroxycholecalciferol: hormone → regulates calcium and phosphate metabolism. α-Tocopherol: function unknown, likely antioxidant. Dihydrophylloquinone/dihydromenaquinone: cofactor for carboxylation → blood clotting (activates Gla proteins).",
+      "concepts": ["retinal_function", "vitamin_D_hormone", "calcium_metabolism", "vitamin_K_carboxylation", "Gla_proteins", "vitamin_E_antioxidant"],
+      "page_ref": 32
+    },
+    {
+      "slide": 335,
+      "title": "β-Carotene to retinal — vitamin A metabolism",
+      "content": "β-Carotene (provitamin A) is symmetrically cleaved at the central double bond to give 2 molecules of retinal (vitamin A aldehyde). Reduction → retinol (vitamin A alcohol). For visual pigment: retinol oxidized to retinal; retinal isomerized from all-trans to 11-cis form (the key photoisomerizable bond in rhodopsin).",
+      "concepts": ["beta_carotene", "retinal", "retinol", "vitamin_A", "11_cis_retinal", "rhodopsin", "provitamin_A"],
+      "page_ref": 33,
+      "has_key_figure": true
+    },
+    {
+      "slide": 336,
+      "title": "Vitamin E — α-tocopherol",
+      "content": "α-Tocopherol = most active form of vitamin E. Structure: chromanol head group + phytyl tail. Fat-soluble, located in membranes and lipoproteins. Greek: tocos = birth, pherein = to carry (originally discovered as essential for reproduction in rats). Likely functions as a lipid-soluble radical-chain-breaking antioxidant, protecting polyunsaturated membrane fatty acids from oxidative damage.",
+      "concepts": ["alpha_tocopherol", "vitamin_E", "chromanol", "lipid_antioxidant", "membrane_protection", "radical_chain_breaking"],
+      "page_ref": 34,
+      "has_key_figure": true
+    },
+    {
+      "slide": 337,
+      "title": "Vitamin K — phylloquinone, menaquinone, menadione",
+      "content": "Three forms: K1 (phylloquinone, plants), K2 (menaquinone, bacteria), K3 (menadione, synthetic). Differ only in the isoprenoid side chain R. In plants/bacteria: used in electron transport and energy production (not blood clotting). In animals: K1/K2 dihydro forms act as cofactors in γ-carboxylation of glutamate residues in blood-clotting proteins (factors II, VII, IX, X). Menadione polyisoprenylated by liver.",
+      "concepts": ["phylloquinone", "menaquinone", "menadione", "vitamin_K", "gamma_carboxylation", "blood_clotting_factors", "Gla_residues"],
+      "page_ref": 35,
+      "has_key_figure": true
+    },
+    {
+      "slide": 338,
+      "title": "Henrik Dam and Edward Doisy — Nobel Prize for vitamin K (1943)",
+      "content": "Henrik Dam (1895–1976) received the Nobel Prize in Medicine or Physiology 1943 for the discovery of vitamin K. Edward Adelbert Doisy (1893–1986) shared the prize for determining the chemical nature of vitamin K.",
+      "concepts": ["Henrik_Dam", "Edward_Doisy", "Nobel_Prize", "vitamin_K_discovery"],
+      "page_ref": 36
+    },
+    {
+      "slide": 339,
+      "title": "Vitamin K antagonists — dicoumarol and warfarin",
+      "content": "Dicoumarol and warfarin are structural analogs of vitamin K that act as competitive inhibitors of vitamin K epoxide reductase → block recycling of vitamin K → prevent γ-carboxylation of clotting factors → anticoagulant effect. Dicoumarol: produced during spoilage of sweet clover → causes fatal hemorrhaging in cattle. Warfarin: rodenticide; also used clinically as anticoagulant (blood thinner).",
+      "concepts": ["dicoumarol", "warfarin", "vitamin_K_antagonist", "anticoagulant", "vitamin_K_epoxide_reductase", "blood_thinners"],
+      "page_ref": 37,
+      "has_key_figure": true
+    },
+    {
+      "slide": 340,
+      "title": "Hypervitaminosis — toxicity of fat-soluble vitamins",
+      "content": "Water-soluble vitamins: excess excreted by kidneys (e.g. vitamin C = threshold substance). Fat-soluble vitamins: cannot be excreted sufficiently → accumulate in liver and adipose tissue → hypervitaminosis. Excess fat-soluble vitamins above recommended daily amounts → significant health problems and death. Most common: hypervitaminosis A.",
+      "concepts": ["hypervitaminosis", "fat_soluble_vitamin_toxicity", "vitamin_accumulation", "liver_storage", "water_soluble_excretion"],
+      "page_ref": 38
+    },
+    {
+      "slide": 341,
+      "title": "Hypervitaminosis A — liver of polar animals",
+      "content": "Daily vitamin A allowance: ~1 mg. 300 mg vitamin A = very toxic; 900 mg = lethal. Carnivores (especially polar species) have extremely high liver vitamin A: polar bear liver 7,200–10,500 µg/g; Antarctic husky liver 3,171 µg/g; cod liver oil 180 µg/g. 100 g of polar bear liver = lethal dose for humans. Ox and seal livers also dangerously high.",
+      "concepts": ["hypervitaminosis_A", "vitamin_A_toxicity", "polar_bear_liver", "retinol_toxicity", "bioaccumulation"],
+      "page_ref": 39
+    },
+    {
+      "slide": 342,
+      "title": "Mawson's expedition — fatal hypervitaminosis A",
+      "content": "During the 1911–1914 Australasian Antarctic Expedition, Douglas Mawson's party lost supplies in a crevasse. Forced to eat their sled dogs (including the livers) to survive 316 miles from base. Mertz developed symptoms of vitamin A poisoning (hair loss, skin peeling, death) on January 1 and died days later — a historical example of lethal hypervitaminosis A from eating carnivore liver.",
+      "concepts": ["Mawson_expedition", "hypervitaminosis_A", "vitamin_A_toxicity", "husky_liver", "Antarctic"],
+      "page_ref": 40
+    }
+  ]
+}

@@ -1,0 +1,290 @@
+{
+  "source": "ch04",
+  "file": "chapter 4_2018.pdf",
+  "title": "Enzyme catalysis",
+  "notes": "page_ref = PDF page number (1-indexed) within this chapter's file. Slide numbers start at 105 (pdf_page = slide_number - 104). has_key_figure = true means Claude should consider calling get_page_image to show the student the original diagram.",
+  "slides": [
+    {
+      "slide": 106,
+      "title": "History: are enzymes proteins? — Willstätter and Sumner",
+      "content": "~1900: enzymes had been isolated but no convincing proof they were proteins. Willstätter (1920) isolated invertase with enzymatic activity but could detect no protein → concluded enzymes are small organic molecules embedded in a 'colloidal carrier substance.' Sumner (1926) crystallized urease (urea + H₂O → 2NH₃ + CO₂), redissolved crystals in buffer, showed enzymatic activity remained with the pure protein. Protein crystals have water channels; each protein molecule contacts only a limited surface area with neighbors.",
+      "concepts": ["enzyme_history", "urease", "protein_crystallization", "invertase", "enzyme_as_protein"],
+      "page_ref": [2, 3]
+    },
+    {
+      "slide": 109,
+      "title": "Northrop and Kunitz: final proof that enzymes are proteins",
+      "content": "Kunitz and Northrop purified digestive enzymes (chymotrypsin, trypsin, pepsin) by crystallization. They tested three separation methods on the crystals: (1) centrifugation — enzymatic activity always co-sediments with protein material; (2) acid treatment — enzyme activity decreases proportionally to protein denaturation; (3) electrophoresis — protein band and activity band co-migrate. Conclusion: catalytic power is an intrinsic property of the protein. Sumner, Northrop, and Stanley received the Nobel Prize in Chemistry 1946.",
+      "concepts": ["enzyme_history", "protein_purification", "chymotrypsin", "trypsin", "pepsin", "enzyme_as_protein", "Nobel_Prize"],
+      "page_ref": [5, 6, 7]
+    },
+    {
+      "slide": 113,
+      "title": "How do enzymes catalyze chemical reactions? — overview",
+      "content": "Theoretical concept: transition state theory. Six catalytic mechanisms: (1) Acid-base catalysis; (2) Covalent catalysis; (3) Metal ion catalysis; (4) Electrostatic catalysis; (5) Proximity and orientation effects; (6) Catalysis by preferential transition state binding. Example of all mechanisms combined: serine proteases (covered in the next section).",
+      "concepts": ["enzyme_catalysis", "catalytic_mechanisms", "transition_state_theory", "acid_base_catalysis", "covalent_catalysis", "metal_ion_catalysis", "electrostatic_catalysis"],
+      "page_ref": 9
+    },
+    {
+      "slide": 114,
+      "title": "Transition state theory",
+      "content": "The transition state (X‡) is the point of highest free energy along the reaction coordinate — the most unstable species. ΔG‡ = free energy of activation = energy difference between reactants and transition state. Catalyst lowers ΔG‡. For an exergonic (spontaneous) reaction ΔG < 0 but it still needs to overcome ΔG‡. For multi-step reactions, the rate-determining step is the one with the highest ΔG‡. An intermediate (e.g., I in A→I→P) sits in an energy valley between two transition states and can sometimes be isolated physically.",
+      "concepts": ["transition_state_theory", "activation_energy", "free_energy", "rate_determining_step", "reaction_intermediate", "exergonic_reaction"],
+      "page_ref": 10,
+      "has_key_figure": true
+    },
+    {
+      "slide": 115,
+      "title": "ΔG‡ determines reaction rate — Eyring equation",
+      "content": "Eyring equation: reaction rate ∝ e^(−ΔG‡/RT). Greater ΔG‡ → slower rate. Catalysts accelerate reactions by lowering ΔG‡. For a 10-fold rate increase: ΔΔG‡ = 2.3 RT = 2.3 × 8.3 × 298 J/mol = 5.69 kJ/mol. Thus a single hydrogen bond (~20 kJ/mol stabilization of the TS) can accelerate a reaction ~10⁴-fold. For two-step reactions, the rate-determining step has the highest activation energy (top of the highest energy barrier).",
+      "concepts": ["Eyring_equation", "activation_energy", "rate_constant", "hydrogen_bond", "rate_determining_step", "catalysis"],
+      "page_ref": 11,
+      "has_key_figure": true
+    },
+    {
+      "slide": 116,
+      "title": "Enzymes reduce ΔG‡ — rate acceleration up to 10¹⁷-fold",
+      "content": "Catalysts lower the activation energy (ΔG‡) and thereby accelerate the rate of reaction up to 10¹⁷-fold. The ΔΔG‡cat is the reduction in ΔG‡ by the catalyst. Critically: a catalyst does NOT change the equilibrium constant (ΔG of reaction is unaltered). Both the forward and reverse reactions are accelerated equally. Enzyme rate acceleration is enzyme-specific and depends on the nature of the chemical reaction.",
+      "concepts": ["enzyme_catalysis", "activation_energy", "rate_acceleration", "equilibrium_constant", "transition_state"],
+      "page_ref": 12,
+      "has_key_figure": true
+    },
+    {
+      "slide": 117,
+      "title": "Rate enhancement: quantifying ΔΔG‡",
+      "content": "A 10-fold rate increase requires ΔΔG‡ = 2.3 RT = 5.69 kJ/mol. A hydrogen bond provides ~20 kJ/mol → ~10⁴-fold acceleration. Enzyme rates up to 10¹⁷-fold faster than uncatalyzed (maximum is diffusion-controlled rate — the physical limit where chemical reactions cannot be faster than the rate two molecules encounter each other). Catalysis requires specific interactions within the protein matrix (not just proximity).",
+      "concepts": ["rate_enhancement", "activation_energy", "hydrogen_bond", "diffusion_controlled_rate", "enzyme_kinetics"],
+      "page_ref": 13
+    },
+    {
+      "slide": 118,
+      "title": "Rate enhancement of enzymes — table of k_cat/k_uncat",
+      "content": "Table of enzymatic rate enhancements (k_cat/k_uncat): Sweet potato β-amylase 7.2×10¹⁷; Orotidine 5'-phosphate decarboxylase 1.4×10¹⁷; Fumarase 3.5×10¹⁵; Mandelate racemase 1.7×10¹⁵; Staphylococcal nuclease 5.6×10¹⁴; Carboxypeptidase B 1.3×10¹³; Triose phosphate isomerase 1.0×10⁹; Carbonic anhydrase 7.7×10⁹; Cyclophilin 4.6×10⁵. A single H-bond (20 kJ/mol) stabilizing the transition state accelerates the reaction ~10⁴-fold. Diffusion-controlled limit = physical maximum.",
+      "concepts": ["enzyme_kinetics", "rate_enhancement", "kcat", "diffusion_controlled_rate", "hydrogen_bond", "carbonic_anhydrase", "triose_phosphate_isomerase"],
+      "page_ref": 14
+    },
+    {
+      "slide": 119,
+      "title": "Acid-base catalysis",
+      "content": "Acid-catalyzed: proton donation by a Brønsted acid lowers ΔG‡ → accelerates reaction. Base-catalyzed: proton abstraction by a Brønsted base lowers ΔG‡ → accelerates reaction. Reactions catalyzed by concerted proton donation AND abstraction are called acid-base catalyzed. In enzymes: non-covalent — no new bond forms between catalyst and substrate.",
+      "concepts": ["acid_base_catalysis", "Bronsted_acid", "Bronsted_base", "proton_transfer", "activation_energy"],
+      "page_ref": 15
+    },
+    {
+      "slide": 120,
+      "title": "Example of acid/base catalysis: keto-enol tautomerism",
+      "content": "Uncatalyzed keto→enol: requires charge separation (high-energy enolate transition state) — slow. Acid-catalyzed: proton (H-Acid) stabilizes the developing negative charge on the enolate → avoids charge separation → lower ΔG‡. Base-catalyzed: base abstracts a proton before charge develops → avoids the neutral H+ in the transition state. Both lower ΔG‡ by stabilizing the transition state. The transition state is the least stable state (highest energy).",
+      "concepts": ["acid_base_catalysis", "keto_enol_tautomerism", "enolate", "transition_state", "proton_transfer"],
+      "page_ref": 16,
+      "has_key_figure": true
+    },
+    {
+      "slide": 121,
+      "title": "RNAase A — example of acid-base catalysis",
+      "content": "RNAase A function: hydrolysis of RNA to component nucleotides (cleaves P-O bonds = phosphoester bonds). Active site residues: His12 (general base) and His119 (general acid). Mechanism: Step 1 — His12 abstracts proton from 2'-OH → nucleophilic attack on phosphorus → P-O cleavage → 2',3'-cyclic intermediate + first RNA fragment released. Water is excluded. Step 2 — His119 activates water → hydroxyl attacks cyclic intermediate → hydrolysis to 3'-nucleotide. This is non-covalent acid-base catalysis (no covalent enzyme-substrate bond).",
+      "concepts": ["RNAase_A", "acid_base_catalysis", "RNA_hydrolysis", "histidine", "phosphodiester_bond", "cyclic_intermediate"],
+      "page_ref": 17,
+      "has_key_figure": true
+    },
+    {
+      "slide": 122,
+      "title": "Covalent catalysis — Schiff base example",
+      "content": "Covalent catalysis: catalyst forms a transient covalent linkage with the substrate. Two phases: (1) Nucleophilic attack of catalyst on substrate → covalent bond formed (e.g., Schiff base/imine = attack of primary amine on carbonyl function: R-NH₂ attacks C=O). (2) Electrophilic withdrawal of electrons from reaction center → covalent bond broken. Example: decarboxylation of acetoacetate. Uncatalyzed: requires high-energy enolate (negative charge). Catalyzed with primary amine (R-NH₂): forms Schiff base → imine acts as electron sink (no negative charge needed) → 10⁵-fold acceleration. Rate with nucleophilic catalyst increases with basicity (pK) of catalyst.",
+      "concepts": ["covalent_catalysis", "Schiff_base", "imine", "decarboxylation", "acetoacetate", "nucleophilic_catalysis", "electron_sink"],
+      "page_ref": [18, 19],
+      "has_key_figure": true
+    },
+    {
+      "slide": 124,
+      "title": "Groups involved in covalent catalysis",
+      "content": "Amino acid side chains used for covalent catalysis: Serine — hydroxyl group (–OH); Cysteine — thiol group (–SH); Histidine — imidazole ring; Aspartate & glutamate — carboxyl group (–COOH); Lysine — amino group (–NH₂, for Schiff base formation). Coenzymes used for covalent catalysis: pyridoxal phosphate (PLP) and thiamine pyrophosphate (TPP) — both vitamins.",
+      "concepts": ["covalent_catalysis", "serine", "cysteine", "histidine", "lysine", "pyridoxal_phosphate", "thiamine_pyrophosphate", "coenzymes"],
+      "page_ref": 20
+    },
+    {
+      "slide": 125,
+      "title": "Metal ion catalysis",
+      "content": "One third of all enzymes require metal ions for activity. Two types: (1) Metalloenzymes — contain tightly bound metal ions, most commonly transition metals: iron, copper, manganese, cobalt. (2) Metal-activated enzymes — bind metal ions loosely (松散地) from solution, most commonly alkali and alkaline earth metals: sodium, potassium, magnesium, calcium.",
+      "concepts": ["metal_ion_catalysis", "metalloenzyme", "metal_activated_enzyme", "transition_metals", "cofactors"],
+      "page_ref": 21
+    },
+    {
+      "slide": 126,
+      "title": "Roles of metal ions in enzyme catalysis",
+      "content": "Three roles of metal ions in catalysis: (1) Bind to substrate to properly align it (substrate orientation for catalysis). (2) Mediate oxidation-reduction (redox) processes through reversible interchange of the metal's oxidation state (e.g., Fe²⁺↔Fe³⁺, Cu⁺↔Cu²⁺). (3) Stabilization/shielding of negative charges during the catalytic process — lowers the energy of the transition state by compensating negative charges that develop.",
+      "concepts": ["metal_ion_catalysis", "substrate_alignment", "redox_chemistry", "charge_stabilization", "transition_state"],
+      "page_ref": 22
+    },
+    {
+      "slide": 127,
+      "title": "Electrostatic stabilization by metal ions — decarboxylation of oxaloacetate",
+      "content": "Non-enzymatic example: decarboxylation of oxaloacetate catalyzed by metal ions (Ni²⁺, Cu²⁺). The metal ion chelates two oxygens of the substrate, stabilizing the negative charge that develops during CO₂ release from the enolate-like transition state. The metal acts as an electrostatic anchor. Note: decarboxylation of acetoacetate (lacking the second carboxylate) is not subject to metal ion catalysis (Schiff base used instead).",
+      "concepts": ["metal_ion_catalysis", "oxaloacetate", "decarboxylation", "charge_stabilization", "chelation", "transition_state"],
+      "page_ref": 23,
+      "has_key_figure": true
+    },
+    {
+      "slide": 128,
+      "title": "Metal ions promote nucleophilic catalysis — carbonic anhydrase",
+      "content": "Metal-bound water has a much lower pKa (more acidic than free water). The resulting metal-bound hydroxyl can act as a potent nucleophile. Example: carbonic anhydrase catalyzes CO₂ + H₂O ⇌ HCO₃⁻ + H⁺. Active site: essential Zn²⁺ coordinated by three His residues (His94, His96, His119) plus H₂O as fourth ligand. The Zn-bound water is polarized → deprotonates → resulting Zn-OH⁻ attacks CO₂ → converts to bicarbonate. Rate enhancement: 7.7×10⁹-fold.",
+      "concepts": ["carbonic_anhydrase", "metal_ion_catalysis", "zinc", "nucleophilic_catalysis", "bicarbonate", "pKa_shift"],
+      "page_ref": 24,
+      "has_key_figure": true
+    },
+    {
+      "slide": 129,
+      "title": "Electrostatic catalysis",
+      "content": "Exclusion of water molecules from the active site + distribution of charged or polar amino acids creates a specific electrostatic environment that stabilizes transition states. The low-dielectric active site environment amplifies electrostatic interactions compared to bulk water. Note: the importance of electrostatic effects for enzyme catalysis is not fully understood.",
+      "concepts": ["electrostatic_catalysis", "active_site", "water_exclusion", "transition_state_stabilization"],
+      "page_ref": 25
+    },
+    {
+      "slide": 130,
+      "title": "Proximity and orientation effects",
+      "content": "Substrate binding facilitates catalysis in three ways: (1) Proximity — reactants held in close proximity (接近) for rapid reaction; contributes ~5-fold rate acceleration. (2) Orientation — reactants held in proper relative orientation (e.g., SN2 nucleophile attacks along optimal trajectory opposite to leaving group); ~100-fold acceleration. (3) Freezing out of motion — binding restricts translational and vibrational freedom of substrate, 'prepares' it for a transition-state-like structure (entropy reduction); rate enhancement ~10⁷-fold.",
+      "concepts": ["proximity_effect", "orientation_effect", "entropy_reduction", "catalysis_mechanisms", "SN2_reaction"],
+      "page_ref": 26
+    },
+    {
+      "slide": 131,
+      "title": "Catalytic rate acceleration — quantitative summary",
+      "content": "Summary of individual contributions to rate acceleration (log scale): Proximity effects ~5-fold; Orientation (geometry) ~100-fold; Hydrogen bond (stabilizing TS) ~10,000-fold; Freezing out of motion (entropy reduction) ~10,000,000-fold. Combining all four factors gives ~10¹³-fold. Together with other effects (electrostatic, covalent) total enzymatic rates can reach 10¹⁷-fold over uncatalyzed reactions.",
+      "concepts": ["rate_acceleration", "proximity_effect", "orientation_effect", "hydrogen_bonding", "entropy_reduction", "catalysis_mechanisms"],
+      "page_ref": 27,
+      "has_key_figure": true
+    },
+    {
+      "slide": 132,
+      "title": "Lock-and-key concept and enzyme specificity",
+      "content": "Fischer (1894): enzyme and substrate must fit together like a lock and a key — complementarity in shape AND electrostatics. Evidence: invertase cleaves sucrose (α-glycosidic bond) and acts on methyl-α-glucose but NOT methyl-β-glucose — strict stereospecificity. Fischer's conclusion: 'In order to act chemically on one another, an enzyme and its substrate must fit together like a lock and key.' In a metabolic pathway, each step is catalyzed by a distinct specific enzyme (E1–E6 at branch points).",
+      "concepts": ["lock_and_key_model", "enzyme_specificity", "substrate_binding", "stereoselectivity", "Fischer", "invertase"],
+      "page_ref": [28, 29],
+      "has_key_figure": true
+    },
+    {
+      "slide": 134,
+      "title": "The enzyme-substrate complex — Brown and Henri",
+      "content": "Brown and Henri investigated substrate-dependence of an enzyme-catalyzed reaction (sucrose cleavage by invertase). They found that the reaction rate reaches a maximum velocity (Vmax) at high substrate concentrations — saturation kinetics (not linear). The system reaches saturation because all enzyme molecules are occupied with substrate. This demonstrates the enzyme forms a specific complex with its substrate.",
+      "concepts": ["enzyme_substrate_complex", "saturation_kinetics", "Vmax", "invertase", "Brown_Henri"],
+      "page_ref": 30,
+      "has_key_figure": true
+    },
+    {
+      "slide": 135,
+      "title": "Michaelis-Menten kinetics",
+      "content": "Brown and Henri conclusion: enzyme works by forming a complex (E-S) with the substrate and acting on it for a finite period. Reaction scheme: E + S → E-S (binding) → E-P (reaction) → E + P (dissociation). Michaelis-Menten equation: V = Vmax·[S] / ([S] + Km), where [S] = substrate concentration and Km = Michaelis constant. Km = substrate concentration at which V = Vmax/2; reflects binding affinity (lower Km = higher affinity). Km has units of molarity.",
+      "concepts": ["Michaelis_Menten", "enzyme_kinetics", "Km", "Vmax", "enzyme_substrate_complex", "saturation_kinetics"],
+      "page_ref": 31,
+      "has_key_figure": true
+    },
+    {
+      "slide": 136,
+      "title": "Preferential binding of the transition state",
+      "content": "The crucial effect in enzyme catalysis is NOT substrate binding per se but the ability to bind the transition state with higher affinity than the 'ground state' geometry of the substrate. If H-bonds form in the TS that were absent in the initial E-S complex, a ~10⁶-fold acceleration can result (~40 kJ/mol). Important: if substrates bind TOO tightly (red profile in diagram), the E-S becomes as stable as the TS → rate acceleration disappears. Substrates that bind too tightly are counterproductive (almost same energy difference). Enzymes bind the transition state much more tightly than the ground state.",
+      "concepts": ["transition_state_binding", "enzyme_catalysis", "transition_state_stabilization", "ground_state", "substrate_binding"],
+      "page_ref": 32,
+      "has_key_figure": true
+    },
+    {
+      "slide": 137,
+      "title": "Induced fit in enzyme catalysis",
+      "content": "Induced fit model (Koshland): without substrate, the enzyme does NOT have a structure complementary to the transition state. When the E-S complex forms, amino acid side chains reorient so catalysis can occur — the active site becomes complementary to the TS only AFTER substrate binding. Enzyme adjusts its shape after binding. Why needed: some reactions require the substrate to be completely surrounded by enzyme groups (water exclusion). Induced fit provides a mechanism to achieve this since a rigid 'perfect fit' active site would be inaccessible to the substrate.",
+      "concepts": ["induced_fit", "Koshland", "enzyme_substrate_complex", "active_site", "conformational_change", "water_exclusion"],
+      "page_ref": 33
+    },
+    {
+      "slide": 138,
+      "title": "Induced fit example: MurA enzyme",
+      "content": "MurA (UDP-N-acetylglucosamine enolpyruvyl transferase) catalyzes: UDP-N-acetylglucosamine + PEP ⇌ UDP-N-acetylenolpyruvylglucosamine + Pi. PEP (phosphoenolpyruvate) is sensitive to hydrolysis by water — water must be excluded. Induced fit mechanism: substrate UDPNAG binding causes a mobile loop to close the active site (lid closes), excluding water. Crystal structures show the open (unbound) and closed (substrate-bound) forms. The product is a building block for biosynthesis of the murein sacculus (bacterial cell wall).",
+      "concepts": ["induced_fit", "MurA", "phosphoenolpyruvate", "PEP", "water_exclusion", "bacterial_cell_wall", "murein_sacculus"],
+      "page_ref": [34, 35],
+      "has_key_figure": true
+    },
+    {
+      "slide": 141,
+      "title": "Characteristics of enzyme catalysis",
+      "content": "Five key characteristics: (1) Catalyst enhances rate of reaction but does NOT affect the equilibrium constant (ΔG unchanged). (2) Catalyst is not altered during catalysis (regenerated). (3) Enzymes achieve catalysis under very mild (physiological) conditions — unlike industrial heterogeneous catalysis which requires harsh conditions (high T, P; e.g., Haber-Bosch process). (4) Enzymes have superb specificity for their substrate. (5) Enzymes are subject to metabolic control (regulation).",
+      "concepts": ["enzyme_properties", "equilibrium_constant", "substrate_specificity", "metabolic_regulation", "physiological_conditions"],
+      "page_ref": 37
+    },
+    {
+      "slide": 142,
+      "title": "Enzyme classification — six classes by reaction type",
+      "content": "International enzyme classification system — 6 classes: (1) Oxidoreductases — catalyze oxidation-reduction reactions (sign of electron transfer); (2) Transferases — transfer functional groups from one substrate to another (e.g., phosphate groups); (3) Hydrolases — catalyze hydrolysis reactions (use water, e.g., D-peptide bonds); (4) Lyases — group elimination to form double bonds (reorganization of hybridization at C-atom); (5) Isomerases — catalyze isomerization reactions (keto-enol tautomerism, rearrange C-skeleton); (6) Ligases — catalyze bond formation coupled to ATP (or GTP) hydrolysis.",
+      "concepts": ["enzyme_classification", "oxidoreductase", "transferase", "hydrolase", "lyase", "isomerase", "ligase", "EC_number"],
+      "page_ref": 38
+    },
+    {
+      "slide": 144,
+      "title": "Serine proteases — introduction and structure of chymotrypsin",
+      "content": "Serine proteases are digestive enzymes catalyzing cleavage of amide (peptide) bonds in polypeptides. Named after an essential serine in the active site. Found in prokaryotes and eukaryotes. Specialized serine proteases participate in blood coagulation and inflammation. Best studied: chymotrypsin, trypsin, elastase (distinct substrate specificities). Chymotrypsin structure: folded into two antiparallel β-sheet domains (all-β protein). Active site residues visible: S195, H57, D102.",
+      "concepts": ["serine_protease", "chymotrypsin", "trypsin", "elastase", "peptide_bond_cleavage", "active_site", "antiparallel_beta_sheet"],
+      "page_ref": [40, 41],
+      "has_key_figure": true
+    },
+    {
+      "slide": 146,
+      "title": "Structure of serine proteases — the catalytic triad",
+      "content": "3D structures of chymotrypsin, trypsin, and elastase reveal three invariant (conserved) amino acid residues forming the active site: His57, Ser195, and Asp102. These three residues form a hydrogen bond network called the catalytic triad. They are located at loops between β-strands. The specificity pocket (substrate binding groove) is adjacent to the catalytic triad.",
+      "concepts": ["catalytic_triad", "serine_protease", "His57", "Ser195", "Asp102", "active_site", "chymotrypsin"],
+      "page_ref": [42, 43],
+      "has_key_figure": true
+    },
+    {
+      "slide": 148,
+      "title": "Serine proteases: two-domain β-barrel structure and active site location",
+      "content": "Overall chymotrypsin structure: two six-stranded antiparallel β-barrel domains (all-β, no α-helices). Each domain is made up of a Greek key motif followed by a hairpin motif. The active site is located in a crevice between the two domains: Domain 1 contributes His57 and Asp102; Ser195 is part of Domain 2. All three catalytic triad residues are located on loops (flexible regions connecting β-strands).",
+      "concepts": ["chymotrypsin", "beta_barrel", "antiparallel_beta_sheet", "catalytic_triad", "active_site", "protein_domains"],
+      "page_ref": [44, 45],
+      "has_key_figure": true
+    },
+    {
+      "slide": 150,
+      "title": "Serine protease mechanism step 1: enzyme-substrate complex formation",
+      "content": "The catalytic triad acts in concert: Asp102 (pKa 2) deprotonates His57 (pKa 6) via H-bond → His57 becomes negatively charged → His57 deprotonates Ser195 (pKa 15). Ser195 is now a powerful nucleophile. Nucleophilic attack: the activated Ser195 -O⁻ attacks the carbonyl carbon of the scissile peptide bond (C=O → nucleophilic attack on electrophilic C). The substrate polypeptide is positioned by the specificity pocket.",
+      "concepts": ["serine_protease_mechanism", "catalytic_triad", "nucleophilic_attack", "Asp102", "His57", "Ser195", "covalent_catalysis"],
+      "page_ref": 46,
+      "has_key_figure": true
+    },
+    {
+      "slide": 151,
+      "title": "Serine protease mechanism step 2: first tetrahedral intermediate (transition state I)",
+      "content": "The nucleophilic attack by Ser195 on the peptide carbonyl carbon creates the first tetrahedral intermediate (transition state). The carbonyl carbon is rehybridized from sp² to sp³ (tetrahedral). The oxyanion (O⁻) on the former carbonyl develops a negative charge. His57 simultaneously donates a proton (from previous abstraction from Ser195) to the nitrogen of the peptide bond, facilitating bond cleavage. The covalent Ser195-substrate bond is formed.",
+      "concepts": ["serine_protease_mechanism", "tetrahedral_intermediate", "transition_state", "oxyanion", "rehybridization", "sp3_carbon"],
+      "page_ref": 47,
+      "has_key_figure": true
+    },
+    {
+      "slide": 152,
+      "title": "Serine protease mechanism step 3: acyl-enzyme intermediate",
+      "content": "After the first tetrahedral intermediate collapses: the C-N peptide bond breaks; the N-terminal peptide fragment (RNH₂) is released; the acyl group remains covalently linked to Ser195 as the acyl-enzyme intermediate (ester bond: Ser-O-C(=O)-R). His57 donates a proton to the leaving nitrogen (acting as acid catalyst). Water or another amine can now attack (as nucleophile) to hydrolyze the acyl-enzyme intermediate.",
+      "concepts": ["serine_protease_mechanism", "acyl_enzyme_intermediate", "covalent_intermediate", "peptide_bond_cleavage", "ester_bond"],
+      "page_ref": 48,
+      "has_key_figure": true
+    },
+    {
+      "slide": 153,
+      "title": "Serine protease mechanism steps 4-5: hydrolysis of acyl-enzyme intermediate",
+      "content": "Step 4 (Tetrahedral intermediate II / T.S. II): His57 acts as a general base and activates a water molecule → OH⁻ attacks the acyl-enzyme ester → second tetrahedral intermediate forms (rehybridization of ester carbonyl to sp³). Step 5: ester bond between Ser195 and acyl group breaks → carboxylic acid product (C-terminal peptide fragment) is released; Ser195 is regenerated; enzyme returns to its original state. Net reaction: peptide bond hydrolysis = R-CO-NH-R' + H₂O → R-COOH + H₂N-R'.",
+      "concepts": ["serine_protease_mechanism", "acyl_enzyme_hydrolysis", "tetrahedral_intermediate", "deacylation", "enzyme_regeneration"],
+      "page_ref": [49, 50, 51],
+      "has_key_figure": true
+    },
+    {
+      "slide": 156,
+      "title": "Transition state stabilization in serine proteases — oxyanion hole",
+      "content": "The main source of rate acceleration in serine proteases is preferential binding of the transition state (tetrahedral intermediate) over the enzyme-substrate complex. In the tetrahedral intermediate, two additional H-bonds form in the oxyanion hole: N-H groups of Ser195 and Gly193 donate H-bonds to the developing oxyanion (O⁻) of the tetrahedral intermediate. One additional H-bond between Gly193 and a substrate NH group. These ~3 additional H-bonds in the TS (vs. ES) provide ~3 × 20 kJ/mol = 60 kJ/mol → ~10¹⁰-fold rate enhancement.",
+      "concepts": ["oxyanion_hole", "transition_state_stabilization", "serine_protease", "hydrogen_bonding", "Gly193", "Ser195", "tetrahedral_intermediate"],
+      "page_ref": 52,
+      "has_key_figure": true
+    },
+    {
+      "slide": 157,
+      "title": "Convergent evolution of the catalytic triad in serine proteases",
+      "content": "Chymotrypsin, trypsin, and elastase share high sequence similarity. However, subtilisin (from bacterium Bacillus subtilis) and serine carboxypeptidase II have no sequence similarity to chymotrypsin, yet also feature a catalytic triad (Asp-His-Ser) formed by different parts of the protein backbone (different positions in sequence, same 3D arrangement). Conclusion: the Asp-His-Ser catalytic triad was independently discovered at least three times during evolution — a prime example of convergent evolution.",
+      "concepts": ["serine_protease", "catalytic_triad", "convergent_evolution", "subtilisin", "sequence_homology", "active_site_geometry"],
+      "page_ref": 53,
+      "has_key_figure": true
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+mcp[cli]
+pymupdf
+fastembed>=0.8.0
+numpy>=1.26
+pytest>=9.0

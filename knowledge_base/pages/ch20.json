@@ -1,0 +1,356 @@
+{
+  "source": "ch20",
+  "file": "chapter 20_2018.pdf",
+  "title": "Integration and Regulation of Human Energy Metabolism",
+  "notes": "page_ref = PDF page number (1-indexed) within this chapter's file. Slide numbers: slide = page_ref + 606. Page 1 (title) and page 39 (blank image) skipped.",
+  "slides": [
+    {
+      "slide": 608,
+      "title": "Integration and regulation of metabolism — overview",
+      "content": "All major metabolic pathways interconnect: glycolysis, citric acid cycle, electron transport/oxidative phosphorylation, gluconeogenesis, glycogen metabolism, pentose phosphate pathway, fatty acid catabolism, and amino acid metabolism. Integration and regulation means these pathways must be coordinated across different tissues and organs to maintain metabolic homeostasis.",
+      "concepts": ["metabolic_integration", "metabolic_pathways_overview", "homeostasis", "coordination"],
+      "page_ref": 2,
+      "has_key_figure": true
+    },
+    {
+      "slide": 609,
+      "title": "Organ specialization — brain, muscle, liver",
+      "content": "All organs work in concert to maintain normal functioning, involving metabolic specialization and cooperation. Three organs of particular importance due to widely differing energy requirements and metabolism: (1) the brain — high glucose dependency, no glycogen storage, switches to ketone bodies during prolonged fasting; (2) skeletal muscle — uses glucose, fatty acids, ketone bodies; stores glycogen; exports lactate; (3) the liver — central metabolic organ controlling blood glucose, fatty acid, and ketone body levels.",
+      "concepts": ["organ_specialization", "brain_metabolism", "muscle_metabolism", "liver_metabolism", "metabolic_cooperation"],
+      "page_ref": 3
+    },
+    {
+      "slide": 610,
+      "title": "Energy metabolism of the brain",
+      "content": "Brain constitutes 2% of body mass but consumes 20% of metabolic energy at rest. High energy demand driven by Na⁺-K⁺-ATPase maintaining membrane potential for nerve impulse transmission. Major fuel: glucose. Brain does not store glycogen → requires high blood glucose (~5 mM; critical below 2.5 mM). During extended fasting (several days after glycogen depletion at 1–2 days), brain switches to ketone bodies: after 3 days, 30% of energy from ketone bodies; after 40 days, 70%. This adaptation slows muscle protein breakdown.",
+      "concepts": ["brain_glucose_dependency", "Na_K_ATPase_energy", "blood_glucose_5mM", "ketone_body_adaptation", "fasting_brain", "2.5mM_critical"],
+      "page_ref": 4
+    },
+    {
+      "slide": 611,
+      "title": "Energy metabolism of skeletal muscle",
+      "content": "Muscles use glucose, fatty acids, and ketone bodies as fuel. Muscles lack gluconeogenic enzymes and glucose-6-phosphatase → cannot export glucose or synthesize glucose (entirely dependent on blood glucose supply). Skeletal muscle at rest: ~30% of oxygen consumed. Under heavy workload, metabolic rate increases 25-fold. Initial burst (4 sec): phosphocreatine stores provide ATP. Then: glycolysis of G6P from glycogen. Eventually: oxidative phosphorylation takes over with O₂ supply.",
+      "concepts": ["muscle_fuel_sources", "no_gluconeogenesis_muscle", "phosphocreatine", "4_second_burst", "25_fold_increase", "muscle_oxygen_consumption"],
+      "page_ref": 5
+    },
+    {
+      "slide": 612,
+      "title": "Glycogen utilization and depletion in muscle",
+      "content": "Well-fed muscle contains 1–2% glycogen. Advantage of using glycogen: glucose can be metabolized anaerobically (fatty acids cannot). During intense exercise, glycolysis flux greatly exceeds TCA and oxidative phosphorylation capacity → glucose from glycogenolysis is primarily degraded to lactate. Lactate is exported to the liver for gluconeogenesis (Cori cycle). Glycogen stores deplete progressively during prolonged exercise.",
+      "concepts": ["muscle_glycogen", "anaerobic_advantage", "lactate_export", "Cori_cycle", "glycolysis_excess_TCA", "glycogen_depletion"],
+      "page_ref": 6,
+      "has_key_figure": true
+    },
+    {
+      "slide": 613,
+      "title": "Energy metabolism of the liver",
+      "content": "Liver is the central metabolic organ controlling blood levels of glucose, fatty acids, and ketone bodies. Controls blood glucose: in response to hormones, releases glucose into blood. After a carbohydrate-rich meal: converts glucose to G6P using glucokinase (liver-specific hexokinase IV, high KM ~10 mM, does not compete with glucose-dependent tissues). Prime energy source for liver: fatty acid oxidation. Liver cannot use ketone bodies as fuel. When demand for metabolic energy is met, acetyl-CoA is channeled to ketone body synthesis → exported to brain/muscle.",
+      "concepts": ["liver_central_organ", "glucokinase", "high_KM_glucokinase", "fatty_acid_oxidation_liver", "ketone_body_synthesis", "blood_glucose_control"],
+      "page_ref": 7
+    },
+    {
+      "slide": 614,
+      "title": "Interorgan metabolic pathways — overview",
+      "content": "Some important metabolic pathways involve exchange of metabolites between tissues. Two major interorgan cycles both involve liver and skeletal muscle: (1) The Cori cycle: lactate produced in muscle during intense exercise is transported via blood to the liver for gluconeogenesis → glucose returned to muscle. (2) The glucose-alanine cycle: alanine (transamination product of pyruvate in muscle) travels via blood to the liver for gluconeogenesis, with nitrogen handled by the urea cycle.",
+      "concepts": ["interorgan_pathways", "Cori_cycle", "glucose_alanine_cycle", "metabolite_exchange", "liver_muscle_coupling"],
+      "page_ref": 8
+    },
+    {
+      "slide": 615,
+      "title": "The Cori cycle",
+      "content": "When ATP demand in skeletal muscle exceeds oxidative flux, glucose is catabolized to lactate. Lactate is transferred via blood to the liver, where it is converted to pyruvate and then to glucose via gluconeogenesis. This metabolic cycle (named after Carl and Gerty Cori, Nobel Prize 1947) allows the liver to use its ATP to regenerate glucose from muscle-derived lactate. Net: muscle ATP production at the cost of liver ATP. As liver ATP stores deplete, liver increases oxygen consumption to regenerate ATP.",
+      "concepts": ["Cori_cycle", "Carl_Gerty_Cori", "lactate_liver", "gluconeogenesis_muscle_lactate", "interorgan_ATP_transfer", "Nobel_prize_1947"],
+      "page_ref": 9,
+      "has_key_figure": true
+    },
+    {
+      "slide": 616,
+      "title": "Blood lactate concentrations during exercise",
+      "content": "Under resting conditions, blood lactate is ~1 mM. Physical activity causes a modest increase until a threshold is reached. Strenuous exercise leads to a sharp rise in blood lactate ('blood lactate threshold'). This threshold depends on fitness/training status: trained athletes have a higher threshold (can sustain higher intensity before lactate spikes). Lactate threshold is used as an indicator of aerobic fitness.",
+      "concepts": ["blood_lactate_threshold", "exercise_lactate", "lactate_1mM_rest", "fitness_training", "aerobic_threshold"],
+      "page_ref": 10,
+      "has_key_figure": true
+    },
+    {
+      "slide": 617,
+      "title": "The glucose-alanine cycle — part 1",
+      "content": "In a parallel interorgan cycle, alanine rather than lactate travels from muscle to liver. Some aminotransferases use pyruvate as the α-keto acid substrate → transamination yields alanine. Alanine is transported to the liver via blood. In the liver, alanine is transaminated back to pyruvate → gluconeogenesis → glucose. Glucose is returned to the muscle. The amino group nitrogen is used to form urea via glutamate → NH₃ or aspartate → urea cycle.",
+      "concepts": ["glucose_alanine_cycle", "muscle_to_liver_alanine", "aminotransferase_pyruvate", "gluconeogenesis_from_alanine", "nitrogen_transfer"],
+      "page_ref": 11,
+      "has_key_figure": true
+    },
+    {
+      "slide": 618,
+      "title": "The glucose-alanine cycle — part 2 (nitrogen transfer)",
+      "content": "The glucose-alanine cycle is a net transfer of nitrogen from muscle to the liver. In the liver, the amino group forms urea via NH₃ or aspartate → urea cycle → excreted via kidneys. Physical activity leads to excessive urea formation, excreted via kidneys and sweat glands. Urea excretion via sweat depends on glycogen status: when glycogen is depleted, amino acids are used for gluconeogenesis, increasing urea production.",
+      "concepts": ["alanine_cycle_nitrogen", "urea_excretion", "sweat_urea", "glycogen_status", "amino_acid_gluconeogenesis", "muscle_nitrogen"],
+      "page_ref": 12
+    },
+    {
+      "slide": 619,
+      "title": "Fuel reserves in the human body",
+      "content": "Fuel reserves in a normal 70-kg man: Fat (adipose triacylglycerides): 15 kg, 141,000 Cal (84.9%). Protein (mainly muscle): 6 kg, 24,000 Cal (14.5%). Muscle glycogen: 0.15 kg, 600 Cal (0.4%). Liver glycogen: 0.075 kg, 300 Cal (0.2%). Circulating glucose: 0.020 kg, 80 Cal (0.05%). Free fatty acids (plasma): ~0.0003 kg, 3 Cal. The huge proportion of fat (85%) reflects its role as the major long-term energy store; glycogen is only ~0.6% of total energy but is immediately mobilizable.",
+      "concepts": ["fuel_reserves", "adipose_141000_Cal", "glycogen_limited", "fat_85_percent", "protein_fuel", "energy_stores"],
+      "page_ref": 13
+    },
+    {
+      "slide": 620,
+      "title": "Basic metabolic rate — age and sex effects",
+      "content": "Basic metabolic rate (BMR, kcal × body surface/hour) decreases with age. BMR is 5–10% lower in women than in men due to lower muscle mass. Rate of decrease: ~2–3% per decade, mainly due to loss of muscle mass and increase in adipose tissue. Exercise counteracts this effect: 1 kg gain in muscle increases resting metabolic rate by 14–20 kcal/day.",
+      "concepts": ["BMR", "basic_metabolic_rate", "age_BMR_decrease", "sex_difference_BMR", "muscle_mass_BMR", "exercise_BMR"],
+      "page_ref": 14,
+      "has_key_figure": true
+    },
+    {
+      "slide": 621,
+      "title": "The respiratory quotient (RQ)",
+      "content": "RQ = CO₂ released / O₂ consumed. The RQ depends on which fuel is combusted: Carbohydrate: RQ = 1.0 (C₆H₁₂O₆ + 6 O₂ → 6 CO₂ + 6 H₂O). Fat: RQ ≈ 0.7 (less O₂ needed to add one CO₂ for each H₂O). Amino acids: RQ ≈ 0.8 (average). Respiratory gases can be easily measured; RQ values allow calculation of metabolic fuel usage under different conditions. If RQ > 1, net fatty acid biosynthesis is occurring (releasing more CO₂ than O₂ consumed).",
+      "concepts": ["respiratory_quotient", "RQ_definition", "RQ_carbohydrate_1", "RQ_fat_0.7", "RQ_amino_acids_0.8", "fuel_utilization_measurement"],
+      "page_ref": 15
+    },
+    {
+      "slide": 622,
+      "title": "Calculating the respiratory quotient",
+      "content": "Example calculations. Hexane (C₆H₁₄): 9.5 O₂ → 6 CO₂ + 7 H₂O; RQ = 6/9.5 = 0.63. Palmitic acid (C₁₆H₃₂O₂): 23 O₂ → 16 CO₂ + 16 H₂O; RQ = 16/23 = 0.7. Glucose (C₆H₁₂O₆): 6 O₂ → 6 CO₂ + 6 H₂O; RQ = 6/6 = 1.0. Leucine (2 mol): 15 O₂ → 11 CO₂ + 11 H₂O + 2 urea; RQ = 11/15 = 0.73. The more reduced a molecule (higher H:O ratio), the lower its RQ.",
+      "concepts": ["RQ_calculation", "palmitate_RQ_0.7", "glucose_RQ_1", "leucine_RQ_0.73", "H_O_ratio", "fuel_oxidation_stoichiometry"],
+      "page_ref": 16
+    },
+    {
+      "slide": 623,
+      "title": "RQ for carbohydrates and amino acids",
+      "content": "Carbohydrates: monosaccharides are C₆H₁₂O₆ → C:H:O ratio gives RQ = 1 exactly. Amino acid RQ calculation requires accounting for nitrogen excretion (as urea). The side chain composition varies: example: 2 leucine → 11 CO₂/15 O₂ = RQ 0.73. Average for a mixture of amino acids ≈ 0.8. The RQ for protein metabolism is harder to measure directly due to nitrogen excretion complicating the gas exchange calculation.",
+      "concepts": ["RQ_carbohydrates", "RQ_protein_0.8", "nitrogen_excretion_RQ", "leucine_calculation", "mixed_amino_acids"],
+      "page_ref": 17
+    },
+    {
+      "slide": 624,
+      "title": "RQ measurements — resting human subjects",
+      "content": "Periodic RQ measurements during rest after a one-night fast show RQ below 1.0 (typical RQ ≈ 0.80–0.85 at rest), indicating a shift away from pure carbohydrate oxidation toward fat oxidation. However, even after prolonged resting, fat is never the sole energy source (brain always requires some glucose). The RQ during rest reflects a mixture of fat and carbohydrate oxidation.",
+      "concepts": ["resting_RQ", "fasting_RQ", "fat_carbohydrate_mix", "RQ_0.8_rest", "brain_glucose_requirement"],
+      "page_ref": 18,
+      "has_key_figure": true
+    },
+    {
+      "slide": 625,
+      "title": "RQ measurements during exercise — shifts in fuel use",
+      "content": "RQ at rest: ~0.8 (fat dominates). During 45-min cycling: RQ rises sharply toward 1.0 (glycogen/glucose becomes dominant fuel). During recovery: RQ decreases back toward fat oxidation. Generalized pattern: as exercise intensity increases, carbohydrate contribution increases; at low intensity, fat is major fuel; at high intensity, glycogen predominates. This explains why low-intensity exercise ('fat-burning zone') preferentially oxidizes fat.",
+      "concepts": ["exercise_RQ", "RQ_increases_exercise", "glycogen_high_intensity", "fat_low_intensity", "fat_burning_zone", "recovery_RQ"],
+      "page_ref": 19,
+      "has_key_figure": true
+    },
+    {
+      "slide": 626,
+      "title": "Fatty acid biosynthesis and RQ > 1",
+      "content": "RQ is influenced by the net rate of fatty acid biosynthesis. Under a positive energy balance (high-calorie diet), net fatty acid biosynthesis occurs from acetyl-CoA. This consumes NADPH and releases CO₂ (from the malic enzyme and G6PDH reactions) without proportional O₂ consumption → RQ > 1. Human study: subjects on low/medium/high-energy diets for 4-day periods showed RQ increasing with caloric intake, indicating net fatty acid synthesis under overfeeding.",
+      "concepts": ["RQ_greater_than_1", "net_fatty_acid_biosynthesis", "positive_energy_balance", "CO2_release_NADPH", "high_calorie_diet_RQ"],
+      "page_ref": 20,
+      "has_key_figure": true
+    },
+    {
+      "slide": 627,
+      "title": "NADPH for fatty acid synthesis — sources",
+      "content": "NADPH for fatty acid biosynthesis is mainly provided by two reactions: (1) G6PDH (PPP): G6P + NADP⁺ → 6-phosphoglucono-δ-lactone + NADPH; further: 6-phosphogluconate + NADP⁺ → Ru5P + CO₂ + NADPH (2 NADPH per G6P, 1 CO₂). (2) Malic enzyme: malate + NADP⁺ → pyruvate + CO₂ + NADPH (1 CO₂). Both reactions release CO₂ without consuming O₂, explaining why fatty acid synthesis leads to RQ > 1. Citrate is also exported from mitochondria → OAA + acetyl-CoA by ATP-citrate lyase; OAA → malate → pyruvate (with NADPH generation).",
+      "concepts": ["NADPH_fatty_acid_synthesis", "G6PDH_NADPH", "malic_enzyme", "CO2_NADPH_link", "RQ_over_1_explanation", "citrate_export"],
+      "page_ref": 21,
+      "has_key_figure": true
+    },
+    {
+      "slide": 628,
+      "title": "Conclusions from RQ studies",
+      "content": "Summary of RQ-based findings: At rest, β-oxidation of fatty acids is the major energy source. During exercise, the body switches to glycogen and glucose (glycogenolysis and glycolysis). With prolonged exercise, glycogen stores are depleted and the body resumes fatty acid β-oxidation as the primary energy source. This cycling between fat and carbohydrate oxidation is governed by hormonal signals and substrate availability.",
+      "concepts": ["RQ_conclusions", "rest_fat_oxidation", "exercise_glycogen", "prolonged_exercise_fat", "metabolic_switching", "fuel_selection"],
+      "page_ref": 22
+    },
+    {
+      "slide": 629,
+      "title": "Aspects of nutritional biochemistry — overview",
+      "content": "Three major topics in nutritional biochemistry with clinical significance: (1) Diabetes mellitus — impaired insulin signaling causing dysregulated glucose metabolism; (2) Starvation/Fasting — metabolic adaptation to absence of dietary fuel; (3) Obesity — chronic energy imbalance leading to excessive fat storage and metabolic syndrome.",
+      "concepts": ["nutritional_biochemistry", "diabetes_mellitus", "starvation", "obesity", "clinical_metabolism"],
+      "page_ref": 23
+    },
+    {
+      "slide": 630,
+      "title": "Diabetes mellitus — overview",
+      "content": "Diabetes mellitus: insulin is either not produced in sufficient amounts (type I) or target tissues do not respond properly (type II). Consequences: blood glucose rises to abnormal levels → spillover into urine (glucosuria, historic name: 'Honigsüsser Durchfluss'). Despite high blood glucose, glucose-needy cells 'starve' because insulin-stimulated glucose entry is absent. Response: increased triacylglycerol hydrolysis, fatty acid oxidation, gluconeogenesis, and ketone body formation (ketosis). Ketone bodies accumulate → ketoacidosis → coma if untreated.",
+      "concepts": ["diabetes_mellitus", "insulin_deficiency", "glucosuria", "cellular_starvation", "ketosis", "ketoacidosis", "hyperglycemia"],
+      "page_ref": 24
+    },
+    {
+      "slide": 631,
+      "title": "Type I diabetes mellitus — insulin-dependent",
+      "content": "Type I diabetes results from lack of insulin due to autoimmune destruction of pancreatic β-cells (emerges when >80% of β-cells destroyed). Develops during childhood. Treatment: strict diet + regular insulin injections. Despite treatment, patients have 30% reduced lifespan due to degenerative complications: kidney malfunction, nerve impairment (neuropathy), cardiovascular disease, retinopathy.",
+      "concepts": ["type_I_diabetes", "autoimmune_beta_cell_destruction", "childhood_onset", "insulin_replacement", "complications_diabetes", "30_reduced_lifespan"],
+      "page_ref": 25
+    },
+    {
+      "slide": 632,
+      "title": "Type II diabetes mellitus — non-insulin-dependent",
+      "content": "Type II accounts for >90% of all diabetes cases. 18% of people over 65 are affected. Strongly associated with obesity. Type II patients have normal or elevated insulin levels, but reduced insulin receptor numbers/function on target cells ('insulin resistance'). Blood glucose elevated, especially post-meal. Causes: ~5% have mutations in insulin receptor gene; majority caused by receptor downregulation due to chronic hyperinsulinemia from overeating (especially fat/sugar).",
+      "concepts": ["type_II_diabetes", "insulin_resistance", "90_percent_cases", "obesity_association", "insulin_receptor", "receptor_downregulation"],
+      "page_ref": 26
+    },
+    {
+      "slide": 633,
+      "title": "How insulin works — receptor signaling",
+      "content": "Insulin receptor is a dimeric transmembrane receptor (2 α-subunits extracellular + 2 β-subunits transmembrane/intracellular). Mechanism: insulin binds to α-subunits (extracellular) → conformational change → intracellular tyrosine kinase domain undergoes autophosphorylation → increased tyrosine kinase activity → phosphorylation of IRS-1 (insulin receptor substrate-1) → activates multiple downstream signaling cascades: gene activation, MAP kinases, RAS pathways → GLUT4 translocation to plasma membrane → increased glucose uptake.",
+      "concepts": ["insulin_receptor", "tyrosine_kinase", "autophosphorylation", "IRS_1", "GLUT4_translocation", "insulin_signaling", "alpha_beta_subunits"],
+      "page_ref": 27,
+      "has_key_figure": true
+    },
+    {
+      "slide": 634,
+      "title": "Fasting and starvation — metabolic phases",
+      "content": "Liver and muscle glycogen stores deplete within 40–50 hours of fasting. The liver increases gluconeogenesis: after ~40 hours of fasting, 96% of blood glucose comes from gluconeogenesis. In animals, fatty acids cannot be converted to glucose (acetyl-CoA has no gluconeogenic route; no glyoxylate cycle). Main gluconeogenic substrates during fasting: amino acids (from muscle proteolysis) and glycerol (from triacylglycerol lipolysis). This leads to muscle protein breakdown.",
+      "concepts": ["fasting_phases", "glycogen_depletes_40h", "gluconeogenesis_96percent", "muscle_protein_breakdown", "fatty_acids_not_glucogenic", "glycerol_gluconeogenesis"],
+      "page_ref": 28,
+      "has_key_figure": true
+    },
+    {
+      "slide": 635,
+      "title": "Second phase of starvation — ketone body adaptation",
+      "content": "Muscle protein breakdown cannot continue indefinitely. After 4–5 days, the liver redirects acetyl-CoA toward ketone body production. The brain adapts to use ketone bodies: after 3 days, 30% of brain energy from ketone bodies; after 40 days, ~70%. Consequently, muscle breakdown rate slows to ~25% of the initial rate. This extends survival time by reducing dependence on gluconeogenic amino acids. Plasma concentrations of β-hydroxybutyrate, acetoacetate increase significantly during extended fasting.",
+      "concepts": ["starvation_second_phase", "ketone_body_brain", "muscle_sparing", "liver_ketogenesis", "30_percent_3days", "70_percent_40days", "survival_adaptation"],
+      "page_ref": 29,
+      "has_key_figure": true
+    },
+    {
+      "slide": 636,
+      "title": "Starvation — global context",
+      "content": "Starvation is a major problem globally, especially in parts of Africa, South/Central America, and Asia. Protein malnutrition is particularly harmful for young children, especially where protein-rich foods are scarce. Two types of protein malnutrition are distinguished: marasmus (energy + protein deficiency) and kwashiorkor (protein deficiency with adequate calories).",
+      "concepts": ["starvation_global", "protein_malnutrition", "children_malnutrition", "marasmus", "kwashiorkor", "developing_world"],
+      "page_ref": 30
+    },
+    {
+      "slide": 637,
+      "title": "Protein malnutrition — marasmus and kwashiorkor",
+      "content": "Marasmus (Greek: 'to waste away'): deficiency of both protein and energy → overall wasting. Paradoxically, fat stores are preserved but skeletal muscle proteins are sacrificed while vital proteins (serum albumin, immunoglobulins) are gradually depleted. Kwashiorkor (Ghanaian: 'disease the first child gets when the second is on the way'): occurs after weaning when child switches from protein-rich breast milk to carbohydrate-based weaning food. Results in selective protein deficiency despite adequate calories → edema, liver failure (fatty liver), immune dysfunction.",
+      "concepts": ["marasmus", "kwashiorkor", "protein_wasting", "serum_albumin_depletion", "immunoglobulin_depletion", "edema", "fatty_liver"],
+      "page_ref": 31
+    },
+    {
+      "slide": 638,
+      "title": "Obesity — Body Mass Index (BMI)",
+      "content": "BMI = body weight (kg) / height² (m²). Classification: underweight (<19 female / <20 male), normal (19–24 female / 20–25 male), overweight (25–30), obese (>30; three grades: Adipositas I, II, III). BMI provides a standardized, easily calculated measure of body weight relative to height. Limitations: BMI does not distinguish muscle mass from fat mass (athletes may be classified as overweight).",
+      "concepts": ["BMI", "body_mass_index", "obesity_classification", "overweight_25", "obese_30", "adipositas", "BMI_limitations"],
+      "page_ref": 32
+    },
+    {
+      "slide": 639,
+      "title": "BMI classification chart",
+      "content": "A graphical chart maps height (x-axis, in m) against weight (y-axis, in kg) with color-coded zones: underweight, normal, overweight (pre-adipositas), Adipositas I (BMI 30–35), Adipositas II (BMI 35–40), Adipositas III (BMI >40). The chart allows rapid visual BMI classification without calculation.",
+      "concepts": ["BMI_chart", "adipositas_grades", "height_weight_chart", "obesity_visual_classification"],
+      "page_ref": 33,
+      "has_key_figure": true
+    },
+    {
+      "slide": 640,
+      "title": "Obesity as a health risk — cardiovascular disease and cancer",
+      "content": "Study in 115,195 nurses over 16 years (non-smokers): relative risk of cardiovascular disease and cancer vs. BMI. Results: cardiovascular disease mortality was 4× higher in obese women (BMI >29) vs. leanest women (BMI <19). Cancer risk showed ~2-fold increase with obesity. Obesity is the strongest modifiable risk factor for type II diabetes. The association of obesity with cancer is well-established but less dramatic than the cardiovascular risk.",
+      "concepts": ["obesity_cardiovascular_risk", "obesity_cancer_risk", "4x_cardiovascular", "nurse_study", "type_II_diabetes_risk", "BMI_mortality"],
+      "page_ref": 34,
+      "has_key_figure": true
+    },
+    {
+      "slide": 641,
+      "title": "Obesity and cancer risk",
+      "content": "Growing evidence links obesity to increased cancer risk. Mechanisms include: elevated insulin and IGF-1 signaling (promotes cell proliferation), chronic low-grade inflammation (adipose tissue secretes pro-inflammatory cytokines TNF-α, IL-6), increased sex hormone production (adipose tissue converts androgens to estrogens via aromatase), oxidative stress, and altered immune function. The Warburg effect in cancer cells exploits the metabolic dysregulation associated with obesity.",
+      "concepts": ["obesity_cancer_mechanism", "insulin_IGF1_proliferation", "chronic_inflammation", "adipokines", "aromatase", "oxidative_stress", "cancer_risk"],
+      "page_ref": 35
+    },
+    {
+      "slide": 642,
+      "title": "Metabolic syndrome",
+      "content": "Metabolic syndrome is a cluster of conditions occurring together, increasing risk of cardiovascular disease and type II diabetes: (1) central obesity (waist circumference); (2) hypertension; (3) high blood TG concentrations; (4) low HDL-cholesterol; (5) insulin resistance (type II diabetes). Having at least 3 of these 5 criteria defines metabolic syndrome. It is driven by visceral adiposity → elevated free fatty acids → ectopic fat deposition → insulin resistance → compensatory hyperinsulinemia.",
+      "concepts": ["metabolic_syndrome", "central_obesity", "hypertension", "high_TG", "low_HDL", "insulin_resistance", "five_criteria"],
+      "page_ref": 36
+    },
+    {
+      "slide": 643,
+      "title": "US obesity trends 1990–2008",
+      "content": "CDC BRFSS data (Behavioral Risk Factor Surveillance System, BMI ≥30) showing US state-by-state obesity prevalence: 1990: 10 states with <10% obesity prevalence; no state ≥15%. 1999: No state <10%; 18 states at 20–24% obesity; no state ≥25%. 2008: Only Colorado <20%; 32 states ≥25%; 6 states ≥30%. The maps show a dramatic increase in obesity across all US states in less than 20 years, with the deepest South showing the highest prevalence.",
+      "concepts": ["US_obesity_trends", "BRFSS", "CDC_obesity_data", "1990_2008_increase", "state_obesity_prevalence", "obesity_epidemic"],
+      "page_ref": 37,
+      "has_key_figure": true
+    },
+    {
+      "slide": 644,
+      "title": "US obesity survey summary 1985–2011",
+      "content": "1990: 10 states <10% obesity; no state ≥15%. 1999: No state <10%; 18 states 20–24%; no state ≥25%. 2008: Only Colorado <20%; 32 states ≥25%; 6 states ≥30%. The rapid increase from 1990 to 2008 represents one of the fastest epidemiological changes in public health history. The obesity epidemic tracks with increased availability of calorie-dense, low-fiber processed foods and decreased physical activity.",
+      "concepts": ["obesity_epidemic_progression", "1990_baseline", "2008_32_states", "public_health_epidemic", "calorie_dense_food", "physical_inactivity"],
+      "page_ref": 38
+    },
+    {
+      "slide": 646,
+      "title": "Causes of obesity — behavioral factors",
+      "content": "Chronic imbalance between calorie uptake and consumption. Protein and glycogen stores are regulated within narrow limits; fat reserves can grow enormously. Fat reserves roughly correspond to dietary fat content (formation of adipocytes largely results from dietary fat). Behavioral causes: eating habits (fast food, high-calorie convenience products), low physical activity (<30 min daily exercise). Fat and sugar are cheap → lower-income families tend to consume high-calorie diets.",
+      "concepts": ["obesity_causes", "calorie_imbalance", "dietary_fat_adipose", "fast_food", "physical_inactivity", "socioeconomic_factors"],
+      "page_ref": 40
+    },
+    {
+      "slide": 647,
+      "title": "Causes of obesity — educational, social, and genetic factors",
+      "content": "Educational/social causes: loss of traditional diet (globalization of Western diet), lack of nutritional knowledge, low cost of fat and sugar. Inborn/genetic causes: mutations in genes linked to fat/energy metabolism, e.g., leptin or leptin receptor mutations. Example: children homozygous for a frameshift OB gene mutation weighed 86 kg (age 8) and 29 kg (age 2) respectively. Leptin is the adipose hormone that signals satiety to the hypothalamus; its deficiency/resistance causes hyperphagia.",
+      "concepts": ["leptin_deficiency", "OB_gene_mutation", "leptin_receptor", "genetic_obesity", "Western_diet", "hypothalamus_satiety"],
+      "page_ref": 41
+    },
+    {
+      "slide": 648,
+      "title": "Energy cost of forming different energy stores",
+      "content": "Efficiency of converting dietary nutrients to stored energy: dietary fat → adipose tissue (97% efficiency). Dietary protein → species-typical protein (93%). Dietary carbohydrate → glycogen (77%). Dietary carbohydrate → adipose tissue (75%, via fatty acid synthesis). Dietary fat is stored with nearly 100% efficiency because it requires minimal chemical transformation. Excess carbohydrate and protein are also converted to fat, but at lower efficiency (energy is lost as heat). Therefore, calorie quality (not just quantity) matters for fat deposition.",
+      "concepts": ["energy_storage_efficiency", "fat_97percent", "carbohydrate_glycogen_77percent", "dietary_fat_adipose", "de_novo_lipogenesis", "calorie_efficiency"],
+      "page_ref": 42
+    },
+    {
+      "slide": 649,
+      "title": "Regional eating habits comparison",
+      "content": "Comparative studies of regional diets from different countries illustrate the diversity of food patterns and their correlation with life expectancy. Examples: Bosnia-Herzegovina (73 y), Japan (80 y), Mali (54 y), Cuba (76 y), Mongolia (66 y), USA (77 y), Bhutan (61 y), Turkey (69 y). The Japanese diet (fish, vegetables, low saturated fat, high unsaturated fats) correlates with the longest life expectancy among developed nations.",
+      "concepts": ["regional_diets", "life_expectancy", "Japanese_diet", "dietary_comparison", "cultural_eating_habits"],
+      "page_ref": 43,
+      "has_key_figure": true
+    },
+    {
+      "slide": 650,
+      "title": "Darwinian approach to diet — paleolithic adaptation",
+      "content": "Assumption: H. sapiens has not changed genetically in the last 20,000–40,000 years. According to Darwinian adaptation, H. sapiens was optimally adapted to food sources before the Neolithic revolution (~10,000 BC). Example of Darwinian argument: most vertebrates synthesize vitamin C de novo, but humans lost this pathway during evolution (abundant dietary vitamin C sources made the pathway dispensable). Implication: the 'paleolithic diet' represents the diet humans are genetically adapted to.",
+      "concepts": ["Darwinian_diet", "paleolithic_diet", "Neolithic_revolution", "genetic_adaptation", "vitamin_C_loss", "evolutionary_medicine"],
+      "page_ref": 44
+    },
+    {
+      "slide": 651,
+      "title": "H. sapiens in the paleolithicum",
+      "content": "Paleolithic humans were hunter-gatherers: hunting game animals (reindeer, buffalo, fish, birds, small mammals — initially opportunistic hunters) and gathering plants (roots, fruits, vegetables, nuts, honey). Extremely calorie-intensive lifestyle. Lived in small nomadic groups. No farming of animals or agriculture (began with the Neolithic age). No milk or milk products. Very limited ability to store food.",
+      "concepts": ["paleolithic_humans", "hunter_gatherer", "no_agriculture", "no_dairy", "nomadic", "calorie_intensive"],
+      "page_ref": 45
+    },
+    {
+      "slide": 652,
+      "title": "The paleolithic diet — what we know",
+      "content": "We lack precise knowledge but several scientific approaches provide insights: analysis of food remains (bones, tools), strontium/calcium ratio in human bones (indicates plant vs. animal food proportion), microstructure of human teeth (wear and tear patterns), and studies of contemporary hunter-gatherer societies (Australian Aborigines, American Eskimos, South African tribes). These studies reveal geographic and climatic variation in paleolithic diets.",
+      "concepts": ["paleolithic_diet_evidence", "bone_strontium_calcium", "dental_wear", "hunter_gatherer_societies", "archaeological_evidence"],
+      "page_ref": 46
+    },
+    {
+      "slide": 653,
+      "title": "Characteristics of the paleolithic diet",
+      "content": "Key features: (1) Less fat overall, but richer in unsaturated essential fatty acids (fish, seafood, game animals, even insects). (2) High percentage of plant sources: rich in vitamins, fiber (roughage), and complex carbohydrates; little monosaccharides (only ripe fruits and honey). (3) Almost no salt (sodium chloride). Compared to modern Western diets: 2-fold less protein in Western diet, more saturated fat, less fiber, 5-fold more salt, more simple sugars.",
+      "concepts": ["paleolithic_diet_characteristics", "unsaturated_fatty_acids", "complex_carbohydrates", "low_salt", "high_fiber", "essential_fatty_acids"],
+      "page_ref": 47
+    },
+    {
+      "slide": 654,
+      "title": "Comparison of dietary patterns — paleolithic, neolithic, western",
+      "content": "Macronutrient comparison (% of calories): Paleolithic diet: high protein (~30%), moderate fat (mostly unsaturated), moderate complex carbohydrate. Neolithic diet: reduced protein, more refined carbohydrate. Western diet: lowest protein %, high simple carbohydrates, high saturated fat. Key differences: Western diet has ~2-fold less protein, more saturated fat, less unsaturated essential fatty acids, less vitamins and fiber, and ~5-fold more salt than the paleolithic diet.",
+      "concepts": ["diet_comparison", "paleolithic_western_comparison", "macronutrient_distribution", "saturated_vs_unsaturated", "refined_carbohydrate", "dietary_transition"],
+      "page_ref": 48,
+      "has_key_figure": true
+    },
+    {
+      "slide": 655,
+      "title": "Diet pyramids — neolithic vs. paleolithic",
+      "content": "Two food pyramids summarize the dietary recommendations. The Neolithic (modern agricultural) diet pyramid emphasizes grains at the base, with dairy, meat, and sweets. The paleolithic diet pyramid places lean proteins and non-starchy vegetables as the base, with fruits and nuts, and no grain, dairy, or processed food. The paleolithic pyramid reflects the diet humans evolved on and represents a template for reducing metabolic disease risk.",
+      "concepts": ["diet_pyramids", "food_pyramid", "neolithic_pyramid", "paleolithic_pyramid", "dietary_recommendations", "metabolic_disease_prevention"],
+      "page_ref": 49,
+      "has_key_figure": true
+    }
+  ]
+}

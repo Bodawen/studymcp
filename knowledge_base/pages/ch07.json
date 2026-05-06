@@ -1,0 +1,206 @@
+{
+  "source": "ch07",
+  "file": "chapter 7_2018.pdf",
+  "title": "Lipids",
+  "notes": "page_ref = PDF page number (1-indexed) within this chapter's file. has_key_figure = true means Claude should consider calling get_page_image to show the student the original diagram.",
+  "slides": [
+    {
+      "slide": 225,
+      "title": "Lipid classification",
+      "content": "Lipids (Greek: lipos, fat) = not a homogeneous group; common feature = water-insoluble (hydrophobic); do NOT form polymers. Three biological roles: 1) form bilayers + proteins → biological membranes, 2) energy source, 3) intra- and intercellular signaling.",
+      "concepts": ["lipids", "hydrophobic", "biological_membranes", "energy_storage", "lipid_signaling"],
+      "page_ref": 3
+    },
+    {
+      "slide": 226,
+      "title": "Fatty acids - structure and unsaturation",
+      "content": "Fatty acids = carboxylic acids with long-chain hydrocarbon side groups. >50% of plant/animal fatty acids are unsaturated, often polyunsaturated. First double bond at C-9 (Δ9-double bond); further double bonds every 3rd carbon (not conjugated); all cis configuration. Examples: stearic acid (18:0), oleic acid (18:1 Δ9), linoleic acid (18:2 Δ9,12), α-linolenic acid (18:3 Δ9,12,15).",
+      "concepts": ["fatty_acids", "saturated_fatty_acids", "unsaturated_fatty_acids", "polyunsaturated", "delta_notation", "cis_configuration"],
+      "page_ref": 4,
+      "has_key_figure": true
+    },
+    {
+      "slide": 227,
+      "title": "Common biological fatty acids - nomenclature table",
+      "content": "Fatty acid notation X:Y = X carbons, Y double bonds. Predominant in higher plants and animals = C-16 and C-18; smaller and larger are rare. Key saturated: 16:0 palmitic acid (mp 63.1°C), 18:0 stearic acid (mp 69.1°C). Key unsaturated: 18:1 oleic acid, 18:2 linoleic acid, 18:3 α-linolenic acid, 20:4 arachidonic acid (mp −49.5°C), 20:5 EPA. Increasing unsaturation drastically lowers melting point.",
+      "concepts": ["fatty_acid_nomenclature", "palmitic_acid", "stearic_acid", "oleic_acid", "linoleic_acid", "arachidonic_acid", "EPA", "melting_point"],
+      "page_ref": 5,
+      "has_key_figure": true
+    },
+    {
+      "slide": 228,
+      "title": "Nutritional value of fatty acids",
+      "content": "Dietary guideline: fats ≤30% of daily calories; saturated fats ≤10% of fat intake. Fat essential for intestinal resorption of fat-soluble vitamins A, D, E, K. Essential fatty acids = linoleic (ω-6, 18:2) and α-linolenic (ω-3, 18:3); called 'vitamin F'. Unsaturated FAs lower cholesterol and LDL ('bad cholesterol'). Abundant in plant oils (except tropical oils) and marine organisms (fish).",
+      "concepts": ["essential_fatty_acids", "omega_6", "omega_3", "fat_soluble_vitamins", "LDL", "cholesterol", "dietary_fat"],
+      "page_ref": 6
+    },
+    {
+      "slide": 229,
+      "title": "Distribution of fatty acids in plants and animals",
+      "content": "Plant oils (safflower, sunflower, corn, soybean, canola, olive) are rich in polyunsaturated and monounsaturated fatty acids. Animal fats (tuna, chicken, lard, mutton, beef, butter) are richer in saturated fatty acids. Exception: tropical plant oils (palm, coconut, palm kernel) are high in saturated fats despite being plant-derived.",
+      "concepts": ["plant_oils", "animal_fats", "saturated_fatty_acids", "polyunsaturated_fatty_acids", "tropical_oils"],
+      "page_ref": 7,
+      "has_key_figure": true
+    },
+    {
+      "slide": 231,
+      "title": "Triacylglycerols",
+      "content": "Triacylglycerols (TGs, triglycerides) = nonpolar, water-insoluble fatty acid triesters of glycerol. NOT present in membranes; solely an energy source. Fats (solid) and oils (liquid at RT) = complex mixtures of TGs; plant oils have more unsaturated FAs than animal fats. Fats less oxidized than carbohydrates/proteins → oxidation yields more energy. Stored anhydrous, while glycogen binds 2× its weight in water → fats provide 6× more energy than hydrated carbohydrates. Fat reserve: 2–3 months; glycogen: only ~1 day.",
+      "concepts": ["triacylglycerols", "triglycerides", "energy_storage", "glycerol", "ester_bond", "fat_vs_carbohydrate_energy"],
+      "page_ref": 9,
+      "has_key_figure": true
+    },
+    {
+      "slide": 232,
+      "title": "Waxes",
+      "content": "Waxes = esters of long-chain carboxylic acids and long-chain alcohols. Functions: bird feathers and furs (water-repellent), insects (waterproof exoskeleton), plants (protect leaves/fruits, minimize water evaporation). Beewax = mainly C26 acid + C30 alcohol. Jojoba (Simmondsia chinensis) seeds store waxes (not TGs): 18:1/20:1/22:1 acids esterified with 20:1/22:1/24:1 alcohols.",
+      "concepts": ["waxes", "ester_bond", "hydrophobic_coating", "beewax", "jojoba"],
+      "page_ref": 10,
+      "has_key_figure": true
+    },
+    {
+      "slide": 233,
+      "title": "Glycerophospholipids - structure",
+      "content": "Glycerophospholipids = glycerol-3-phosphate backbone; C-1 and C-2 esterified by fatty acids (R1, R2); phosphate at C-3 esterified to variable alcohol X (X-group varies). Amphiphilic: nonpolar aliphatic tails + polar phosphoryl-X head. Major lipid component of biological membranes.",
+      "concepts": ["glycerophospholipids", "glycerol_3_phosphate", "amphiphilic", "phospholipid", "membrane_lipids"],
+      "page_ref": 11,
+      "has_key_figure": true
+    },
+    {
+      "slide": 234,
+      "title": "Classes of glycerophospholipids",
+      "content": "X-group determines the class: H → phosphatidic acid; ethanolamine (−CH₂CH₂NH₃⁺) → phosphatidylethanolamine; choline (−CH₂CH₂N(CH₃)₃⁺) → phosphatidylcholine (lecithin); serine → phosphatidylserine; glycerol → phosphatidylglycerol; myo-inositol → phosphatidylinositol; phosphatidylglycerol → diphosphatidylglycerol (cardiolipin, found in inner mitochondrial membrane).",
+      "concepts": ["phosphatidylcholine", "lecithin", "phosphatidylethanolamine", "phosphatidylserine", "phosphatidylinositol", "cardiolipin", "phospholipid_classes"],
+      "page_ref": 12,
+      "has_key_figure": true
+    },
+    {
+      "slide": 235,
+      "title": "Sphingolipids - ceramide backbone",
+      "content": "Sphingolipids = derivatives of C-18 amino alcohol sphingosine. Ceramide = sphingosine + fatty acid via amide bond (C-2 NH₂ of sphingosine + COOH of fatty acid); contains trans double bond at C4–C5. Ceramide = parent compound for: 1) Sphingomyelins, 2) Cerebrosides, 3) Gangliosides. All are major membrane components.",
+      "concepts": ["sphingolipids", "sphingosine", "ceramide", "amide_bond", "membrane_lipids"],
+      "page_ref": 13,
+      "has_key_figure": true
+    },
+    {
+      "slide": 236,
+      "title": "Sphingomyelins",
+      "content": "Most common sphingolipids; carry phosphocholine or phosphoethanolamine head group → classified as sphingophospholipids. Chemically different from glycerophospholipids (no glycerol backbone; amide rather than ester linkage to fatty acid) but similar overall structure and charge distribution. Backbone: ceramide + phosphocholine/ethanolamine.",
+      "concepts": ["sphingomyelins", "sphingophospholipids", "phosphocholine", "phosphoethanolamine", "ceramide"],
+      "page_ref": 14,
+      "has_key_figure": true
+    },
+    {
+      "slide": 237,
+      "title": "Cerebrosides",
+      "content": "Cerebrosides = glycosphingolipids with a single sugar residue as head group. Most common: galactocerebrosides and glucocerebrosides. Lack phosphate group → non-ionic. Structure: glucose β-glycosidically linked to ceramide C-1 OH (glucocerebroside shown).",
+      "concepts": ["cerebrosides", "glycosphingolipids", "galactocerebroside", "glucocerebroside", "non_ionic"],
+      "page_ref": 15,
+      "has_key_figure": true
+    },
+    {
+      "slide": 238,
+      "title": "Myelin and demyelinating diseases",
+      "content": "Myelin = specialized plasma membrane surrounding nerve axons; 10–15 layers thick; produced by CNS cells and peripheral Schwann cells. Sphingomyelin and cerebrosides are major myelin components; galactocerebroside = 16% of total human brain lipid. Multiple sclerosis (MS) = prototype demyelinating disease — loss of myelin sheath → severe slowing of nerve impulses → eventual paralysis.",
+      "concepts": ["myelin", "Schwann_cells", "multiple_sclerosis", "demyelinating_disease", "axon", "nerve_conduction"],
+      "page_ref": 16,
+      "has_key_figure": true
+    },
+    {
+      "slide": 239,
+      "title": "Gangliosides - structure",
+      "content": "Gangliosides = glycosphingolipids with oligosaccharide head group containing at least one N-acetylneuraminic acid (sialic acid). GM3 = ceramide + glucose + galactose + N-acetylneuraminic acid. GM2 adds N-acetyl-D-galactosamine. GM1 adds another galactose. GM1 is the most complex and most abundant ganglioside in nerve tissue.",
+      "concepts": ["gangliosides", "glycosphingolipids", "N_acetylneuraminic_acid", "sialic_acid", "GM1", "GM2", "GM3"],
+      "page_ref": 17,
+      "has_key_figure": true
+    },
+    {
+      "slide": 240,
+      "title": "Gangliosides and cholera",
+      "content": "GM1 ganglioside is the membrane receptor for cholera toxin (an exotoxin). Vibrio cholerae ('comma bacillus') isolated by Robert Koch 1883; transmitted via contaminated water/food. Bacteria colonize mucosal epithelium; cholera toxin causes massive loss of water and electrolytes (diarrhea) → death within 2–3 hours of onset. First pandemic 1817; 1892 Hamburg outbreak: 142,000 deaths (13% of population).",
+      "concepts": ["cholera", "GM1_receptor", "cholera_toxin", "Vibrio_cholerae", "exotoxin", "pandemic", "Robert_Koch"],
+      "page_ref": 18,
+      "has_key_figure": true
+    },
+    {
+      "slide": 241,
+      "title": "Steroids - structure and cholesterol",
+      "content": "Steroids = derivatives of cyclopentanoperhydrophenanthrene (4 fused rings: A, B, C, D). Cholesterol = most abundant sterol; 27 carbons; OH at C-3 → weakly amphiphilic. Rigid fused-ring structure → much less membrane flexibility than glycerophospholipids. Prominent structural component of biological membranes.",
+      "concepts": ["steroids", "cholesterol", "cyclopentanoperhydrophenanthrene", "sterol", "membrane_lipids", "amphiphilic"],
+      "page_ref": 19,
+      "has_key_figure": true
+    },
+    {
+      "slide": 242,
+      "title": "Steroid hormones",
+      "content": "Cholesterol = metabolic precursor of all steroid hormones. Three classes: 1) Glucocorticoids (cortisol) — regulate carbohydrate/protein/lipid metabolism and stress response. 2) Mineralocorticoids (aldosterone) — regulate salt and water homeostasis via kidneys. 3) Sex hormones: androgens (testosterone) and estrogens (β-estradiol) — sexual development.",
+      "concepts": ["steroid_hormones", "glucocorticoids", "cortisol", "mineralocorticoids", "aldosterone", "androgens", "estrogens", "testosterone", "cholesterol_precursor"],
+      "page_ref": 20,
+      "has_key_figure": true
+    },
+    {
+      "slide": 243,
+      "title": "Vitamin D - a steroid derivative",
+      "content": "Vitamin D synthesis involves two pericyclic reactions: 7-dehydrocholesterol → UV light → pre-vitamin D → spontaneous rearrangement → Vitamin D2 or D3. Two subsequent enzymatic hydroxylations: liver (C-25) + kidney (C-1) → active 1α,25-dihydroxycholecalciferol. Regulates Ca²⁺ metabolism; deficiency causes rickets.",
+      "concepts": ["vitamin_D", "7_dehydrocholesterol", "UV_light", "pericyclic_reaction", "calcium_metabolism", "rickets", "liver", "kidney"],
+      "page_ref": 21,
+      "has_key_figure": true
+    },
+    {
+      "slide": 244,
+      "title": "Eicosanoids - overview and biosynthesis",
+      "content": "Eicosanoids (Greek: eikosi = 20) synthesized from arachidonic acid (20:4) stored as C-2 ester of membrane phospholipids; released by phospholipase A2. Types: prostaglandins, prostacyclins, thromboxanes. Properties: act locally (not transported), short half-life (seconds–minutes), low concentrations; involved in pain, fever, blood pressure regulation, blood coagulation. Biosynthesis pathway: arachidonic acid → PGH2 synthase (cyclooxygenase) → PGH2 → prostacyclin (6-oxo-PGF1α), prostaglandin (PGF2α), or thromboxane (TXB2). Aspirin and ibuprofen irreversibly/reversibly inhibit PGH2 synthase.",
+      "concepts": ["eicosanoids", "arachidonic_acid", "prostaglandins", "prostacyclins", "thromboxanes", "PGH2_synthase", "cyclooxygenase", "aspirin", "ibuprofen", "phospholipase_A2", "inflammation"],
+      "page_ref": [22, 23],
+      "has_key_figure": true
+    },
+    {
+      "slide": 246,
+      "title": "Defense signaling - plant vs animal analogies",
+      "content": "Parallel defense systems using lipid-derived signals: Plants: systemin (mobile signal peptide) → lipase releases linolenic acid from membrane → jasmonic acid → protease inhibitors (defense against herbivores). Animals: TNF-α → phospholipase A2 releases arachidonic acid → PGF2α → immune reaction. Jasmonic acid and prostaglandins are structural analogs functioning in analogous signaling pathways.",
+      "concepts": ["defense_signaling", "jasmonic_acid", "systemin", "TNF_alpha", "phospholipase_A2", "PGF2", "plant_immunity", "arachidonic_acid_cascade"],
+      "page_ref": 24,
+      "has_key_figure": true
+    },
+    {
+      "slide": 247,
+      "title": "Tritrophic chemical signaling (corn, herbivore, wasp)",
+      "content": "Example of indirect plant defense via lipid-derived signals: Herbivore (Spodoptera exigua caterpillar) attacks corn plant (Zea mays) → volicitin (fatty acid–glutamine conjugate from caterpillar saliva) triggers jasmonic acid synthesis in plant → plant releases volatile indole terpenoids → attracts parasitic wasp (Cotesia marginiventris) → wasp parasitizes caterpillar. Demonstrates ecological role of lipid-based signaling.",
+      "concepts": ["tritrophic_interaction", "volicitin", "jasmonic_acid", "indole_terpenoids", "indirect_defense", "chemical_ecology", "Zea_mays"],
+      "page_ref": 25,
+      "has_key_figure": true
+    },
+    {
+      "slide": 248,
+      "title": "Lipid micelles and bilayer formation",
+      "content": "Amphiphilic molecules aggregate to form micelles; driving force = elimination of unfavorable hydrophobic–water contacts while maintaining favorable head group–water contacts. Single-tailed amphiphiles (cone-shaped van der Waals envelope) → spherical micelles; too many molecules creates destabilizing cavities. Two-tailed glycerophospholipids and sphingolipids → rectangular/cylindrical shape → cannot close into spherical micelles → form extended bimolecular leaflets (bilayers) ~60 Å thick.",
+      "concepts": ["micelles", "lipid_bilayer", "amphiphilic_aggregation", "hydrophobic_effect", "van_der_Waals_envelope"],
+      "page_ref": [26, 27],
+      "has_key_figure": true
+    },
+    {
+      "slide": 250,
+      "title": "Molecular shape determines micelle vs bilayer",
+      "content": "One hydrophobic chain (cone/wedge shape) → packs into micelles. Two hydrophobic chains (cylindrical shape) → packs into bilayers. Diagram clearly shows how molecular geometry dictates aggregate structure. Phospholipid rectangular envelope forces bilayer formation.",
+      "concepts": ["molecular_geometry", "micelle_vs_bilayer", "lipid_packing", "hydrophobic_effect", "membrane_self_assembly"],
+      "page_ref": 28,
+      "has_key_figure": true
+    },
+    {
+      "slide": 251,
+      "title": "Bilayers form biological membranes",
+      "content": "Planar bilayer with exposed hydrophobic edges = energetically unfavorable → bilayer curves and seals into closed vesicle (energetically favorable). Sealed compartment formed by phospholipid bilayer ~25 nm diameter (liposome). This self-sealing property is the physical basis of all biological membranes.",
+      "concepts": ["lipid_bilayer", "vesicle", "liposome", "membrane_formation", "self_assembly"],
+      "page_ref": 29,
+      "has_key_figure": true
+    },
+    {
+      "slide": 252,
+      "title": "Mobility of phospholipids in a bilayer",
+      "content": "Two types of phospholipid movement: 1) Transverse diffusion (flip-flop) = transfer between leaflets; very slow (t½ = several days) — hydrophilic head must traverse the hydrophobic core. 2) Lateral diffusion = movement within the same leaflet; very rapid (t½ = seconds; a phospholipid can traverse the entire bacterial membrane in 1 sec). High lateral mobility → bilayers are two-dimensional fluids.",
+      "concepts": ["flip_flop", "transverse_diffusion", "lateral_diffusion", "membrane_fluidity", "phospholipid_mobility", "two_dimensional_fluid"],
+      "page_ref": 30,
+      "has_key_figure": true
+    }
+  ]
+}

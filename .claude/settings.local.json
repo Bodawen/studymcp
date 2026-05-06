@@ -1,0 +1,32 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell($items = Get-ChildItem -Path \"W:\\\\工作\\\\study\" -Force; $items | ForEach-Object { [PSCustomObject]@{ Name = $_.Name; Type = if \\($_.PSIsContainer\\) { \"Directory\" } else { \"File\" }; Size = if \\($_.PSIsContainer\\) { \"-\" } else { $_.Length }; Hidden = $_.Attributes -match \"Hidden\" } } | Format-Table -AutoSize)",
+      "PowerShell(Get-ChildItem -Path \"W:\\\\工作\\\\study\\\\.claude\" -Force -Recurse | Select-Object FullName, @{Name='Type'; Expression={if \\($_.PSIsContainer\\) { \"Dir\" } else { \"File\" }}} | Format-Table -AutoSize)",
+      "Bash(python -c ' *)",
+      "Bash(conda create *)",
+      "PowerShell(conda create *)",
+      "PowerShell(conda run *)",
+      "Bash(powershell *)",
+      "PowerShell(conda activate *)",
+      "PowerShell(& \"W:\\\\anaconda\\\\envs\\\\study-mcp\\\\python.exe\" \"W:\\\\工作\\\\study\\\\mcp_server\\\\test_smoke.py\" 2>&1)",
+      "PowerShell(Get-ChildItem *)",
+      "PowerShell(Get-Content *)",
+      "PowerShell(cmd /c \"mklink /J W:\\\\work W:\\\\工作\" 2>&1)",
+      "PowerShell(cmd /c \"dir /s /b C:\\\\Users\\\\Administrator\\\\AppData\\\\Local\\\\Claude-3p 2>nul\")",
+      "PowerShell(cmd /c \"dir C:\\\\Users\\\\Administrator\\\\AppData\\\\Local\\\\Claude-3p\")",
+      "PowerShell(Get-Command *)",
+      "Bash(python *)",
+      "Bash(W:\\\\anaconda\\\\envs\\\\study-mcp\\\\python.exe *)",
+      "PowerShell(& \"W:\\\\anaconda\\\\envs\\\\study-mcp\\\\python.exe\" -c \"import pkg_resources; pkgs = [p.project_name for p in pkg_resources.working_set]; print\\('\\\\n'.join\\(sorted\\(p for p in pkgs if any\\(x in p.lower\\(\\) for x in ['sentence','torch','numpy','faiss','sklearn','transformers','onnx','embed']\\)\\)\\)\\)\")",
+      "PowerShell(head *)",
+      "PowerShell(& \"W:\\\\anaconda\\\\envs\\\\study-mcp\\\\python.exe\" -m pip list 2>&1 | Select-Object -First 60)",
+      "PowerShell(& \"W:\\\\anaconda\\\\envs\\\\study-mcp\\\\python.exe\" -m pip install fastembed numpy 2>&1 | Select-Object -Last 10)",
+      "PowerShell(& \"W:\\\\anaconda\\\\envs\\\\study-mcp\\\\python.exe\" -m pytest --version 2>&1)",
+      "PowerShell(& \"W:\\\\anaconda\\\\envs\\\\study-mcp\\\\python.exe\" -m pip install pytest 2>&1 | Select-Object -Last 3)",
+      "PowerShell(W:\\\\anaconda\\\\envs\\\\study-mcp\\\\python.exe -c \"import docx; print\\('python-docx available'\\)\" 2>&1)",
+      "PowerShell(tail *)",
+      "PowerShell(W:\\\\anaconda\\\\envs\\\\study-mcp\\\\python.exe -m pip install python-docx 2>&1 | Select-Object -Last 5)"
+    ]
+  }
+}

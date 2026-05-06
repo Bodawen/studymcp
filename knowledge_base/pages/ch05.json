@@ -1,0 +1,201 @@
+{
+  "source": "ch05",
+  "file": "chapter 5_2018.pdf",
+  "title": "Nucleotides and Functions of DNA and RNA",
+  "notes": "page_ref = PDF page number (1-indexed) within this chapter's file. Slide numbers start at 159 (pdf_page = slide_number - 158). has_key_figure = true means Claude should consider calling get_page_image to show the student the original diagram.",
+  "slides": [
+    {
+      "slide": 161,
+      "title": "Three essential functions of nucleotides",
+      "content": "Nucleotides have three essential functions in life: 1) They participate in energy transfer reactions. 2) Their polymeric form (nucleic acid) constitutes the molecules of inheritance (DNA) — passes information to the next generation of cells or species. 3) RNA (ribonucleic acid) is a primary player in decoding genetic information to synthesize proteins.",
+      "concepts": ["nucleotides", "DNA", "RNA", "energy_transfer", "genetic_inheritance", "protein_synthesis"],
+      "page_ref": 3
+    },
+    {
+      "slide": 162,
+      "title": "Nucleotides are derived from heterocyclic aromates — purines and pyrimidines",
+      "content": "Nucleotides in nucleic acids are derivatives of either a purine or pyrimidine base. Purine: double-ring structure (6-membered + 5-membered); key nitrogen positions N1, N3, N7, N9; N9 carries the H and bonds to sugar. Pyrimidine: single 6-membered ring; key positions N1 and N3; N1 bonds to sugar. Common purines: adenine (A) and guanine (G). Common pyrimidines: cytosine (C), uracil (U), thymine (T). Bases bond to a pentose (ribose or deoxyribose, 5C atoms) via their N9 (purines) or N1 (pyrimidines) position.",
+      "concepts": ["purine", "pyrimidine", "adenine", "guanine", "cytosine", "uracil", "thymine", "nucleobase", "pentose", "glycosidic_bond"],
+      "page_ref": 4,
+      "has_key_figure": true
+    },
+    {
+      "slide": 163,
+      "title": "Ribonucleotides and deoxyribonucleotides",
+      "content": "Ribonucleotides (RNA): pentose is ribose (has 2'-OH). Deoxyribonucleotides (DNA): pentose is 2'-deoxyribose (has 2'-H instead of 2'-OH) → more stable, less reactive. Primed numbers (1', 2', 3', 4', 5') refer to positions in the sugar ring; unprimed numbers refer to positions in the nitrogenous base. Without the phosphate group the compound is a nucleoside (base + sugar; 'soft' → ends in -side). With phosphate group at the C5' position it is a nucleotide (base + sugar + phosphate; 'hard' → ends in -tide).",
+      "concepts": ["ribose", "deoxyribose", "nucleoside", "nucleotide", "primed_numbering", "2_OH", "ribonucleotide", "deoxyribonucleotide"],
+      "page_ref": 5,
+      "has_key_figure": true
+    },
+    {
+      "slide": 164,
+      "title": "Structure, names and abbreviations of common nucleotides",
+      "content": "Memorize: Purines — Adenine (base, purine + amino group) → Adenosine (nucleoside, X=ribose) → Adenosine monophosphate AMP (nucleotide, X=ribose-phosphate at 5'). Guanine (base, purine + keto group) → Guanosine → GMP. Pyrimidines — Cytosine (base, pyrimidine + amino + keto) → Cytidine → CMP. Uracil (base, pyrimidine + 2 keto groups, no methyl) → Uridine → UMP. Thymine (base, pyrimidine + 2 keto groups + CH₃ methyl at C5) → Deoxythymidine → dTMP. Thymine occurs ONLY in DNA (sugar is deoxyribose, dX).",
+      "concepts": ["adenine", "adenosine", "AMP", "guanine", "guanosine", "GMP", "cytosine", "cytidine", "CMP", "uracil", "uridine", "UMP", "thymine", "deoxythymidine", "dTMP", "nucleotide_nomenclature"],
+      "page_ref": 6,
+      "has_key_figure": true
+    },
+    {
+      "slide": 165,
+      "title": "Nucleotide composition of RNA vs DNA",
+      "content": "Ribonucleotides are found in ribonucleic acid (RNA); deoxyribonucleotides are found in deoxyribonucleic acid (DNA). Adenine (A), cytosine (C), and guanine (G) are found in BOTH RNA and DNA. Uracil (U) is found predominantly in RNA; thymine (T) is found in DNA. The majority of nucleotides in a cell exist as RNA or DNA (for storage and decoding of genetic information).",
+      "concepts": ["RNA", "DNA", "nucleotide_composition", "uracil", "thymine", "adenine", "cytosine", "guanine"],
+      "page_ref": 7
+    },
+    {
+      "slide": 166,
+      "title": "Adenosine triphosphate (ATP)",
+      "content": "ATP = adenine (C₅H₅N₅) + ribose (C₅H₁₀O₅) + three phosphate groups. Universal energy carrier in all cells — used for muscle movement, substance transport, biosynthesis. Synthesized from AMP and ADP by energy-releasing metabolic processes. Intracellular concentration ~5 mM, yet a human turns over his/her entire body weight in ATP each day. Hydrolysis: ATP + H₂O → ADP + HPO₄²⁻; ΔH = −30.5 kJ/mol (exothermic). AMP is nested within ADP, which is nested within ATP.",
+      "concepts": ["ATP", "adenosine_triphosphate", "AMP", "ADP", "energy_carrier", "ATP_hydrolysis", "phosphate_groups"],
+      "page_ref": 8,
+      "has_key_figure": true
+    },
+    {
+      "slide": 167,
+      "title": "ATP as ubiquitous energy currency and other nucleotide coenzymes",
+      "content": "All known organisms use ATP as energy currency despite diverse metabolic energy sources (sunlight, inorganic or organic material) → the decision to use ATP evolved very early. Other nucleotides with essential metabolic roles: FAD (flavin adenine dinucleotide, derived from vitamin B₂) — used for electron transfer reactions. NAD⁺ (nicotinamide adenine dinucleotide, derived from vitamin niacin/B₃) — used for electron transfer reactions. CoA (coenzyme A, derived from pantothenic acid/vitamin B₅) — used frequently in biochemical reactions (e.g., acetyl-CoA in fatty acid/TCA cycle).",
+      "concepts": ["ATP", "energy_currency", "FAD", "NAD", "coenzyme_A", "electron_transfer", "vitamin_B2", "niacin", "vitamin_B5", "pantothenic_acid"],
+      "page_ref": 9
+    },
+    {
+      "slide": 168,
+      "title": "Nucleic acid structure — phosphodiester backbone and polarity",
+      "content": "Nucleotides join to form RNA or DNA polymers via phosphodiester bridges connecting the 3' position of one sugar to the 5' position of the next. 5'-end has a free hydroxyl group at C5' (HOCH₂—). 3'-end has a terminal OPO₃²⁻. All sugars carry a nucleobase at their C1' position. Because of negatively charged phosphate groups, nucleic acid is negatively charged at physiological pH → nucleic acid is a polyanion. The strand has intrinsic directionality: 5'-end to 3'-end.",
+      "concepts": ["phosphodiester_bond", "nucleic_acid_structure", "5_prime_end", "3_prime_end", "polyanion", "nucleic_acid_backbone", "RNA_structure", "DNA_structure"],
+      "page_ref": 10,
+      "has_key_figure": true
+    },
+    {
+      "slide": 169,
+      "title": "Chargaff's rule — base composition of DNA",
+      "content": "No rule governs the base composition of RNA. However, Erwin Chargaff (1940s) found that DNA always contains equal numbers of adenine and thymine (A=T) and equal numbers of guanine and cytosine (G=C). This became Chargaff's rule. The structural basis was unclear until the double-stranded nature of DNA was discovered (explained by complementary base pairing in the double helix).",
+      "concepts": ["Chargaff_rule", "base_composition", "A_T_pairing", "G_C_pairing", "DNA", "complementary_base_pairing"],
+      "page_ref": 11
+    },
+    {
+      "slide": 170,
+      "title": "Keto-tautomers of nucleobases",
+      "content": "Chargaff's rule provided the first clue to elucidate the structure of DNA. It was established that pyrimidine and purine bases are present predominantly in their keto tautomers (preferred form). Thymine: keto tautomer has C=O and N-H at position 3; enol tautomer would have C-OH and N with no H (unfavorable). Guanine: similarly prefers keto tautomer. The keto form is the biologically relevant form for Watson-Crick base pairing. The enol tautomer can cause mispairing → spontaneous mutations.",
+      "concepts": ["keto_tautomer", "enol_tautomer", "tautomerism", "thymine", "guanine", "base_pairing", "spontaneous_mutation"],
+      "page_ref": 12,
+      "has_key_figure": true
+    },
+    {
+      "slide": 171,
+      "title": "Discovery of the DNA double helix — Franklin, Watson and Crick",
+      "content": "X-ray diffraction experiments by Rosalind Franklin and Maurice Wilkins provided structural data (Nature, April 25, 1953). Franklin crystallized DNA and recorded the first X-ray diffraction pattern. Francis Crick (X-ray crystallographer by training) deduced from Franklin's photograph that DNA forms a double helix and that its planar aromatic heterobases form a stack parallel to the fiber axis. Crick, together with James Watson, assembled all available pieces to propose the Watson-Crick model. Publication in 1953 marks the beginning of molecular biology in the life sciences. Watson, Crick, and Wilkins received the Nobel Prize in Medicine/Physiology 1962 (Rosalind Franklin died in 1958). Famous quote from the paper: 'It has not escaped our notice that the specific pairing we have postulated immediately suggests a possible copying mechanism for the genetic material.'",
+      "concepts": ["Watson_Crick_model", "DNA_double_helix", "X_ray_diffraction", "Rosalind_Franklin", "history_of_biochemistry", "base_stacking", "Nobel_Prize"],
+      "page_ref": [13, 14]
+    },
+    {
+      "slide": 173,
+      "title": "The DNA double helix — structural diagram",
+      "content": "The DNA double helix: two antiparallel polynucleotide chains wound around a common axis. Bases occupy the core and form planar base pairs perpendicular to the helix axis; sugar-phosphate backbone runs along the periphery. The helix is right-handed. The surface of the double helix displays two grooves of unequal width: the major groove (große Furche, wider) and the minor groove (kleine Furche, narrower). Bases from opposite strands are held together by hydrogen bonds (complementary base pairing).",
+      "concepts": ["DNA_double_helix", "double_helix_structure", "major_groove", "minor_groove", "base_pairs", "antiparallel_strands", "right_handed_helix", "helix_axis"],
+      "page_ref": 15,
+      "has_key_figure": true
+    },
+    {
+      "slide": 174,
+      "title": "Features of the Watson-Crick model and right-handedness",
+      "content": "Four key features of the Watson-Crick model: 1) Two polynucleotide chains wind around a common axis to form a double helix. 2) The two strands are antiparallel (run in opposite directions); each strand individually forms a right-handed helix (thumb of right hand = direction of helix advance). 3) Bases occupy the core; sugar-phosphate chains run along the periphery, minimizing repulsions between charged phosphate groups; surface shows major and minor grooves. 4) Each base is hydrogen-bonded to a complementary base on the opposite strand (planar base pair): A pairs with T (2 H-bonds), G pairs with C (3 H-bonds) — complementary base pairing explains Chargaff's rule.",
+      "concepts": ["Watson_Crick_model", "antiparallel_strands", "right_handed_helix", "major_groove", "minor_groove", "complementary_base_pairing", "A_T", "G_C", "hydrogen_bonds"],
+      "page_ref": [16, 17],
+      "has_key_figure": true
+    },
+    {
+      "slide": 176,
+      "title": "Major and minor groove in the DNA double helix",
+      "content": "Because bases are attached asymmetrically to the sugar ring backbone, the two grooves in the B-DNA double helix are not equal. If attachment were symmetrical, both grooves would be equal. In reality: the major groove is wider and the minor groove is narrower. Proteins (e.g., transcription factors) and drugs can specifically bind to these grooves. Example: distamycin (antibiotic with antibacterial and anticancer activity) binds specifically in the minor groove.",
+      "concepts": ["major_groove", "minor_groove", "B_DNA", "groove_binding", "distamycin", "drug_DNA_interaction", "transcription_factors"],
+      "page_ref": 18,
+      "has_key_figure": true
+    },
+    {
+      "slide": 177,
+      "title": "Complementary base pairs and the template principle",
+      "content": "Any polynucleotide sequence can be accommodated in the double helix as long as complementary bases are present on the opposite strand. This explains Chargaff's rule (C=G, A=T). G-C base pair: 3 hydrogen bonds. A-T base pair: 2 hydrogen bonds. Critically: each strand can act as a template for synthesis of its complementary strand → hereditary information is encoded in the base sequence of either strand → DNA can replicate (复制). The genome = sum of all DNA molecules of an organism; genome size and nature depend on the species.",
+      "concepts": ["complementary_base_pairing", "template_strand", "DNA_replication", "hereditary_information", "Chargaff_rule", "genome", "hydrogen_bonds", "G_C", "A_T"],
+      "page_ref": 19,
+      "has_key_figure": true
+    },
+    {
+      "slide": 178,
+      "title": "Genome size of various species",
+      "content": "Genome sizes (in kb base pairs): Viruses: polyoma/SV40 5.1 kb, λ-bacteriophage 48.5 kb, T2/T4/T6 bacteriophage 166 kb, Fowlpox 280 kb. Bacteria: Mycoplasma genitalium 580 kb* (smallest genome of any free-living organism; encodes ~470 proteins), E. coli 4,600 kb, Methanococcus jannaschii 1,660 kb, Borrelia burgdorferi 910 kb. Eukaryotes: Yeast 12,600 kb (16 chromosomes), Drosophila 165,000 kb (4 chromosomes), Arabidopsis thaliana 125,000 kb (5 chromosomes), Human ~3,000,000 kb = ~3 billion bp (23 chromosomes).",
+      "concepts": ["genome_size", "genome", "Mycoplasma", "E_coli", "human_genome", "chromosome", "base_pairs"],
+      "page_ref": 20
+    },
+    {
+      "slide": 179,
+      "title": "DNA as carrier of genetic information — replication overview",
+      "content": "Until the 1940s, proteins were assumed to carry genetic information. Then nucleic acids were shown to permanently transform a non-pathogenic bacterium into a pathogenic one — proving DNA carries genetic information. The double-stranded (duplex) nature of DNA enables replication: when cells divide, the duplex unwinds; each old (template/parent) strand serves as template for synthesis of a new complementary strand → two identical copies, one for each daughter cell. This is semi-conservative replication.",
+      "concepts": ["DNA_replication", "semi_conservative_replication", "template_strand", "genetic_information", "DNA_as_genetic_carrier", "cell_division"],
+      "page_ref": 21,
+      "has_key_figure": true
+    },
+    {
+      "slide": 180,
+      "title": "Single-stranded nucleic acids — RNA secondary structure",
+      "content": "DNA occurs almost exclusively in double-helical form (except in some viruses). RNA almost exclusively occurs as single-stranded nucleic acid — however it does not remain extended but folds back on itself, producing stem-and-loop structures via intramolecular base pairing. RNA can also form double helices and serves as hereditary material in RNA viruses (instead of DNA).",
+      "concepts": ["single_stranded_RNA", "stem_and_loop", "intramolecular_base_pairing", "RNA_secondary_structure", "RNA_virus", "RNA_folding"],
+      "page_ref": 22,
+      "has_key_figure": true
+    },
+    {
+      "slide": 181,
+      "title": "Transfer RNA (tRNA) structure",
+      "content": "tRNA forms a cloverleaf secondary structure with several intramolecular stem-loop arms: D arm, anticodon arm, variable arm, TΨC arm, and the acceptor stem (5'-end pairs with 3'-end). The anticodon (triplet at the tip of the anticodon arm) docks to the complementary codon triplet on mRNA. The amino acid is covalently attached to the 3'-OH of the terminal adenosine at the acceptor stem → aminoacyl-tRNA. The 3D structure is L-shaped with anticodon at one end and acceptor stem at the other.",
+      "concepts": ["tRNA", "cloverleaf_structure", "anticodon", "acceptor_stem", "aminoacyl_tRNA", "codon_anticodon_recognition", "tRNA_3D_structure"],
+      "page_ref": 23,
+      "has_key_figure": true
+    },
+    {
+      "slide": 182,
+      "title": "The genetic code",
+      "content": "To specify 20 amino acids unambiguously: genetic code uses triplets (codons) — 3 nucleotides on mRNA specify 1 amino acid. 4³ = 64 possible codons for 20 amino acids → the code is degenerate (multiple codons per amino acid = synonymous codons). Most synonyms share the first two bases. Stop codons (terminate translation): UAG, UAA, UGA. Start/initiation codons: AUG (encodes Met; AUG forms initiation signal AND codes for internal Met) and GUG. Frequently occurring amino acids (Gly, Val, Leu) have more codons. The arrangement of codons is non-random.",
+      "concepts": ["genetic_code", "codon", "triplet_code", "degenerate_code", "synonymous_codons", "stop_codon", "start_codon", "AUG", "methionine", "UAG", "UAA", "UGA"],
+      "page_ref": 24,
+      "has_key_figure": true
+    },
+    {
+      "slide": 183,
+      "title": "Structure and function of the ribosome",
+      "content": "The ribosome is the macromolecular site of protein biosynthesis. Functions: provides binding site for mRNA and incoming aminoacyl-tRNAs; catalyzes peptide bond formation (ribozyme activity). Prokaryotic ribosome consists of two unequal subunits: Small subunit (30S): 16S rRNA + 12 different polypeptides. Large subunit (50S): 5S rRNA + 23S rRNA + 31 different polypeptides. Total mass ~2520 kDa. A bacterial cell contains ~20,000 ribosomes, accounting for ~80% of total cellular RNA and ~10% of total protein.",
+      "concepts": ["ribosome", "small_subunit_30S", "large_subunit_50S", "16S_rRNA", "23S_rRNA", "5S_rRNA", "protein_biosynthesis", "peptide_bond_formation", "aminoacyl_tRNA"],
+      "page_ref": 25,
+      "has_key_figure": true
+    },
+    {
+      "slide": 184,
+      "title": "Central dogma: transcription and translation",
+      "content": "DNA directs its own replication AND specifies the amino acid sequence of proteins. Transcription: coding DNA strand is transcribed into mRNA sequence (DNA → RNA). Translation: mRNA docks to ribosome; triplets (codons) on mRNA are recognized by complementary triplets (anticodons) of aminoacyl-tRNAs; each codon specifies one amino acid; ribosome moves along mRNA 5'→3'; growing polypeptide chain is elongated. This is the central dogma of molecular biology: DNA → RNA → Protein.",
+      "concepts": ["central_dogma", "transcription", "translation", "mRNA", "tRNA", "ribosome", "protein_biosynthesis", "codon", "anticodon"],
+      "page_ref": 26,
+      "has_key_figure": true
+    },
+    {
+      "slide": 185,
+      "title": "Antibiotics that inhibit protein biosynthesis",
+      "content": "Four antibiotics targeting translation at the ribosome: Chloramphenicol — binds to the 50S rRNA of the large ribosomal subunit → prevents peptide bond formation. Erythromycin — binds to the 50S rRNA → prevents movement (translocation) of the ribosome along mRNA. Streptomycin — alters structure of 30S rRNA (small subunit) → causes incorrect translation (misreading of mRNA codons). Tetracycline — impairs the interaction between the anticodon (tRNA) and the codon (mRNA) → blocks aminoacyl-tRNA delivery.",
+      "concepts": ["antibiotics", "chloramphenicol", "erythromycin", "streptomycin", "tetracycline", "ribosome", "50S_subunit", "30S_subunit", "protein_synthesis_inhibition", "anticodon_codon"],
+      "page_ref": 27,
+      "has_key_figure": true
+    },
+    {
+      "slide": 186,
+      "title": "Antibiotics and their targets — reference table",
+      "content": "Antibiotic / Source / Spectrum / Mode of action: Penicillin (Penicillium chrysogenum, Gram+, cell wall biosynthesis). Cephalosporin (Cephalosporium acremonium, broad spectrum, cell wall biosynthesis). Amphotericin (Streptomyces nodosus, fungi, cell membrane). Erythromycin (S. erythreus, Gram+, protein biosynthesis). Neomycin (S. fradiae, broad spectrum, protein biosynthesis). Streptomycin (S. griseus, Gram−, protein biosynthesis). Tetracyclin (S. rimosus, broad spectrum, protein biosynthesis). Vancomycin (S. orientalis, Gram+, protein biosynthesis). Gentamycin (Micromonospora purpurea, broad spectrum, protein biosynthesis). Rifamycin (S. mediterranei, tuberculosis, protein biosynthesis).",
+      "concepts": ["antibiotics", "penicillin", "streptomycin", "tetracycline", "erythromycin", "vancomycin", "rifamycin", "cell_wall_biosynthesis", "protein_synthesis_inhibition", "antibiotic_targets"],
+      "page_ref": 28
+    },
+    {
+      "slide": 187,
+      "title": "Why thymine in DNA instead of uracil?",
+      "content": "Cytosine can spontaneously tautomerize (form imine), which then undergoes hydrolysis (deamination): cytosine + H₂O → uracil + NH₃. If this occurs in DNA, the resulting uracil would direct incorporation of adenine (instead of guanine) during replication → mutation (G:C → A:T transition). DNA repair enzymes recognize uracil in DNA as a 'mistake' and excise it — this is possible ONLY because uracil is not normally found in DNA. If thymine were replaced by uracil in DNA, repair enzymes could not distinguish normal uracil from deamination product → mutations would not be repaired → accumulate → cancer (e.g., skin cancer via UV-induced cytosine deamination). RNA uses uracil because RNA is short-lived with temporary roles (mRNA, tRNA, rRNA) and does not require the same mutation-prevention fidelity.",
+      "concepts": ["thymine_vs_uracil", "cytosine_deamination", "deamination", "DNA_repair", "mutation", "tautomerism", "genome_stability", "cancer", "RNA_vs_DNA"],
+      "page_ref": 29,
+      "has_key_figure": true
+    }
+  ]
+}

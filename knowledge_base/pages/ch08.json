@@ -1,0 +1,164 @@
+{
+  "source": "ch08",
+  "file": "chapter 8_2018.pdf",
+  "title": "Biological Membranes",
+  "notes": "page_ref = PDF page number (1-indexed) within this chapter's file. Slide numbers start at 255 (formula: slide_number = page_ref + 252). Pages 1 (title) and 2 (carryover from ch07) and 12 (section header) are skipped.",
+  "slides": [
+    {
+      "slide": 255,
+      "title": "Biological membranes — composition and functions",
+      "content": "Biological membranes = proteins associated with a lipid bilayer matrix. Four main functions: 1) Compartmentalization (organization of biological processes), 2) Barriers for polar and charged molecules, 3) Membrane proteins carry out essential chemical reactions and control flux of ions/nutrients, 4) Participation in signaling (e.g. oxidative phosphorylation, photosynthesis).",
+      "concepts": ["biological_membranes", "compartmentalization", "membrane_barrier", "membrane_proteins", "oxidative_phosphorylation", "photosynthesis"],
+      "page_ref": 3
+    },
+    {
+      "slide": 256,
+      "title": "Integral and peripheral membrane proteins",
+      "content": "Integral membrane proteins traverse the lipid bilayer; peripheral membrane proteins are attached to either face without traversing it. Hydrophobic transmembrane regions interact non-specifically with the hydrophobic fatty acid tails → proteins can freely undergo lateral diffusion within the membrane plane (fluid mosaic model).",
+      "concepts": ["integral_membrane_proteins", "peripheral_membrane_proteins", "fluid_mosaic_model", "lateral_diffusion", "transmembrane_domain"],
+      "page_ref": 4
+    },
+    {
+      "slide": 257,
+      "title": "Membrane protein topology",
+      "content": "Types: 1) Single α-helix crosses bilayer; soluble domains protrude and can sometimes be cleaved by proteases. 2) Multiple α-helices or β-strands span the membrane with only small extramembrane regions. 3) Protein anchored to one leaflet via a peripheral α-helix or a covalently attached fatty acid that intercalates into the bilayer.",
+      "concepts": ["membrane_protein_topology", "transmembrane_helix", "beta_barrel", "lipid_anchor", "amphipathic_helix"],
+      "page_ref": 5,
+      "has_key_figure": true
+    },
+    {
+      "slide": 258,
+      "title": "Porins — β-barrel outer membrane channels",
+      "content": "Porins are among the most abundant bacterial proteins (~10⁵ copies/cell). Structure: antiparallel β-barrel with 16 β-strands; functions as a trimer. Form water-filled channels in the outer membrane allowing passive diffusion of nutrients and waste. Outer membrane proteins are predominantly β-barrel; inner membrane proteins are predominantly α-helical.",
+      "concepts": ["porins", "beta_barrel", "outer_membrane", "passive_diffusion", "bacterial_membrane"],
+      "page_ref": 6,
+      "has_key_figure": true
+    },
+    {
+      "slide": 259,
+      "title": "Bacteriorhodopsin — light-driven proton pump",
+      "content": "Bacteriorhodopsin has 7 transmembrane α-helices. Found in salt-loving Halobacterium (>4 M NaCl). Acts as a light-driven proton pump that powers ATP synthesis. Light-absorbing pigment retinal is covalently bound via a Schiff base to Lys216. Retinal is also the light-sensitive chromophore for animal vision.",
+      "concepts": ["bacteriorhodopsin", "seven_TM_helices", "proton_pump", "retinal", "Halobacterium", "ATP_synthesis", "Lys216"],
+      "page_ref": 7,
+      "has_key_figure": true
+    },
+    {
+      "slide": 260,
+      "title": "Lipid-linked membrane proteins",
+      "content": "Some membrane proteins are anchored to the bilayer by covalently attached lipid moieties rather than by transmembrane segments. The lipid tail intercalates into one leaflet of the bilayer. See figure for examples of lipid-linked proteins on the cytosolic and extracellular face.",
+      "concepts": ["lipid_anchored_proteins", "GPI_anchor", "myristoylation", "palmitoylation", "membrane_anchoring"],
+      "page_ref": 8,
+      "has_key_figure": true
+    },
+    {
+      "slide": 261,
+      "title": "Functions of membrane proteins",
+      "content": "Although membranes primarily serve as permeability barriers, embedded proteins mediate: 1) specific transport of metabolites and ions across the membrane, 2) conversion of sunlight into chemical/electrical energy, 3) coupling electron flow with ATP synthesis, 4) signal reception and transduction across the membrane, 5) cell-cell recognition.",
+      "concepts": ["membrane_transport", "signal_transduction", "photosynthesis", "ATP_synthesis", "cell_recognition", "membrane_protein_function"],
+      "page_ref": 9
+    },
+    {
+      "slide": 262,
+      "title": "Predicting transmembrane α-helices — hydropathy index",
+      "content": "A stretch of ~20 consecutive hydrophobic amino acids is needed to span the hydrophobic membrane interior (~30 Å). Kyte-Doolittle hydrophobicity scale assigns a hydrophobicity value to each amino acid. Hydropathy index = mean hydrophobicity over a sliding window of 19 residues. Peaks in the hydropathy plot identify putative TM helices.",
+      "concepts": ["transmembrane_prediction", "hydropathy_index", "Kyte_Doolittle", "hydrophobicity_scale", "TM_helix"],
+      "page_ref": 10,
+      "has_key_figure": true
+    },
+    {
+      "slide": 263,
+      "title": "Hydropathy plot — photosynthetic reaction centre",
+      "content": "Hydropathy plot of two subunits (M and L) of the photosynthetic reaction centre predicts five transmembrane regions. This prediction was subsequently confirmed by the high-resolution crystal structure (green shaded regions), providing strong validation for the Kyte-Doolittle method.",
+      "concepts": ["hydropathy_plot", "photosynthetic_reaction_centre", "transmembrane_prediction", "Kyte_Doolittle", "X_ray_crystallography"],
+      "page_ref": 11,
+      "has_key_figure": true
+    },
+    {
+      "slide": 265,
+      "title": "Membrane asymmetry of phospholipids",
+      "content": "Phospholipids and sphingomyelins are asymmetrically distributed between the inner (cytoplasmic) and outer (extracellular) leaflets of biological membranes. The two leaflets have distinct lipid compositions, which is functionally important for signaling (e.g. phosphatidylserine exposure during apoptosis).",
+      "concepts": ["membrane_asymmetry", "phospholipid_asymmetry", "inner_leaflet", "outer_leaflet", "sphingomyelin", "phosphatidylserine", "apoptosis"],
+      "page_ref": 13,
+      "has_key_figure": true
+    },
+    {
+      "slide": 266,
+      "title": "Signal hypothesis — targeting to ER",
+      "content": "All membrane proteins are synthesized by ribosomes. Cytosolic ribosomes make soluble/cytosolic/mitochondrial proteins. Association with rough ER (RER) produces membrane-bound or secreted proteins. Key = N-terminal signal sequence of the nascent polypeptide (Blobel, Milstein, Sabatini). Signal sequences vary in aa composition but share a hydrophobic core (~6–15 hydrophobic residues).",
+      "concepts": ["signal_hypothesis", "signal_sequence", "rough_ER", "RER", "protein_targeting", "Blobel", "co_translational_translocation"],
+      "page_ref": 14,
+      "has_key_figure": true
+    },
+    {
+      "slide": 267,
+      "title": "Signal recognition particle (SRP) mechanism",
+      "content": "SRP (signal recognition particle) binds the emerging N-terminal signal sequence as it exits the ribosome → pauses translation → docks with SRP receptor on the RER membrane → translation resumes and polypeptide is threaded through the translocon into/across the ER membrane → signal sequence is cleaved by signal peptidase.",
+      "concepts": ["SRP", "signal_recognition_particle", "SRP_receptor", "translocon", "signal_peptidase", "co_translational_insertion", "RER"],
+      "page_ref": 15,
+      "has_key_figure": true
+    },
+    {
+      "slide": 268,
+      "title": "Thermodynamics of membrane transport",
+      "content": "Diffusion of solute A: ΔGA = GA(in) − GA(out) = RT ln([A]in/[A]out). Transport is exergonic only in the direction dissipating the concentration gradient (high → low). Transport against the gradient is endergonic and must be coupled to an exergonic reaction (e.g. ATP hydrolysis). For charged species, electrochemical potential (membrane potential) also contributes: ΔG = RT ln([A]in/[A]out) + ZFΔψ.",
+      "concepts": ["thermodynamics_of_transport", "chemical_potential", "concentration_gradient", "electrochemical_potential", "membrane_potential", "ATP_hydrolysis_coupling"],
+      "page_ref": 16
+    },
+    {
+      "slide": 269,
+      "title": "Types of membrane transport",
+      "content": "Nonmediated (simple diffusion): driven by chemical potential gradient; no protein required; applies to small nonpolar molecules (steroids, O₂, CO₂). Mediated transport (requires carrier proteins): A) Passive-mediated (facilitated diffusion) = in direction of gradient (exergonic). B) Active transport = against concentration gradient (endergonic, requires energy input).",
+      "concepts": ["simple_diffusion", "facilitated_diffusion", "active_transport", "passive_transport", "carrier_proteins", "gradient_driven_transport"],
+      "page_ref": 17,
+      "has_key_figure": true
+    },
+    {
+      "slide": 270,
+      "title": "Uniport, symport, antiport",
+      "content": "Uniport: carries single molecular species (e.g. erythrocyte glucose transporter GLUT1). Symport: simultaneously transports two different molecules in the SAME direction (e.g. Na⁺-glucose cotransporter). Antiport: simultaneously transports two molecules in OPPOSITE directions (e.g. Na⁺-K⁺ ATPase, HCO₃⁻-Cl⁻ exchanger).",
+      "concepts": ["uniport", "symport", "antiport", "GLUT1", "glucose_transporter", "cotransporter", "membrane_transport_classification"],
+      "page_ref": 18,
+      "has_key_figure": true
+    },
+    {
+      "slide": 271,
+      "title": "Ionophores — channel-forming and carrier",
+      "content": "Ionophores are lipophilic molecules that dissipate ion gradients across membranes. Two types: 1) Carrier ionophores (e.g. valinomycin) — wrap around the ion and diffuse across the bilayer. 2) Channel-forming ionophores (e.g. gramicidin A) — insert into the membrane and form a pore. Both are used as antibiotics and research tools.",
+      "concepts": ["ionophores", "valinomycin", "gramicidin_A", "carrier_ionophore", "channel_forming_ionophore", "ion_gradient"],
+      "page_ref": 19,
+      "has_key_figure": true
+    },
+    {
+      "slide": 272,
+      "title": "Gramicidin A — channel-forming antibiotic",
+      "content": "Gramicidin A is a bacterial antibiotic that forms transmembrane channels conducting 10⁴–10⁷ K⁺ ions per second. By collapsing the K⁺ gradient that healthy cells actively maintain (via Na⁺-K⁺-ATPase), gramicidin A dissipates the membrane potential and kills bacteria.",
+      "concepts": ["gramicidin_A", "potassium_channel", "ion_conductance", "membrane_potential", "antibiotic", "K_gradient"],
+      "page_ref": 20,
+      "has_key_figure": true
+    },
+    {
+      "slide": 273,
+      "title": "Erythrocyte glucose transporter (GLUT1) mechanism",
+      "content": "GLUT1 is an integral membrane protein (12 TM helices) that undergoes a reversible conformational change: 1) Binds glucose on the extracellular side; 2) Conformational change closes the first binding site and opens the intracellular side; 3) Glucose dissociates; 4) Transporter returns to original conformation. Bidirectional process equilibrates glucose concentrations across the membrane with high specificity.",
+      "concepts": ["GLUT1", "glucose_transporter", "facilitated_diffusion", "conformational_change", "erythrocyte", "alternating_access_model"],
+      "page_ref": 21,
+      "has_key_figure": true
+    },
+    {
+      "slide": 274,
+      "title": "Na⁺-K⁺-ATPase — ATP-driven active transport",
+      "content": "Na⁺-K⁺-ATPase pumps 3 Na⁺ out and 2 K⁺ in per ATP hydrolyzed (electrogenic). Structure: α-subunit (8 TM helices, catalytic activity, ion binding sites, cardiotonic steroid binding site) + glycosylated β-subunit (1 TM helix, unknown function); likely functions as (αβ)₂ tetramer. Maintains the Na⁺ gradient used to drive secondary active transport (symports).",
+      "concepts": ["Na_K_ATPase", "P_type_ATPase", "active_transport", "sodium_gradient", "potassium_gradient", "electrogenic_pump", "ATP_hydrolysis"],
+      "page_ref": 22,
+      "has_key_figure": true
+    },
+    {
+      "slide": 275,
+      "title": "Cardiotonic steroids — Na⁺-K⁺-ATPase inhibitors",
+      "content": "Cardiotonic steroids (ouabain, digitoxin/digoxin) bind the extracellular face of the α-subunit and inhibit Na⁺-K⁺-ATPase. At low doses: reduced Na⁺ efflux → increased Ca²⁺-Na⁺ antiport (to compensate) → elevated intracellular Ca²⁺ → stronger cardiac muscle contraction. Ouabain: from East African Oubio tree, used as arrow poison; also naturally released by adrenal gland. High levels associated with hypertension.",
+      "concepts": ["cardiotonic_steroids", "ouabain", "digitoxin", "digoxin", "Na_K_ATPase_inhibition", "calcium_signaling", "cardiac_glycosides", "heart_contractility"],
+      "page_ref": 23,
+      "has_key_figure": true
+    }
+  ]
+}

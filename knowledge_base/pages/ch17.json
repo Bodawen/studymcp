@@ -1,0 +1,222 @@
+{
+  "source": "ch17",
+  "file": "chapter 17_2018.pdf",
+  "title": "Lipid Metabolism",
+  "notes": "page_ref = PDF page number (1-indexed) within this chapter's file. Slide numbers: slide = page_ref + 518. Page 1 (title) skipped.",
+  "slides": [
+    {
+      "slide": 520,
+      "title": "Overview of lipid roles in metabolism",
+      "content": "Lipids are indispensable for: 1) Energy storage (triacylglycerols — major energy reserve). 2) Membrane structure (cholesterol, glycerophospholipids, sphingolipids). 3) Steroid hormone and bile acid precursor (cholesterol). 4) Signaling (arachidonate → prostaglandins, prostacyclins, thromboxanes, leukotrienes). 5) Membrane components (glycolipids, phospholipids). This chapter focuses on triacylglycerol (TG) metabolism: mobilization, transport, and fatty acid oxidation.",
+      "concepts": ["lipid_metabolism_overview", "triacylglycerols", "cholesterol", "arachidonate", "lipid_signaling", "energy_storage"],
+      "page_ref": 2
+    },
+    {
+      "slide": 521,
+      "title": "Lipid digestion, absorption and TG structure",
+      "content": "~90% of dietary lipids are triacylglycerols (TGs = glycerol + 3 fatty acid esters). Example: 1-palmitoyl-2,3-dioleoyl-glycerol. TGs metabolized to CO₂ + H₂O. Carbon atoms in fatty acids are more reduced than in sugars → oxidation yields ~2× more energy. Stored anhydrous (unlike glycogen) → greater energy density per gram.",
+      "concepts": ["triacylglycerol_structure", "fatty_acid_esters", "energy_density", "anhydrous_storage", "palmitic_oleic_acid"],
+      "page_ref": 3,
+      "has_key_figure": true
+    },
+    {
+      "slide": 522,
+      "title": "Fat oxidation and hibernation — bears",
+      "content": "Bears during hibernation (up to 7 months): maintain body temperature 32–35°C, spend ~6000 kcal/day without eating or drinking. Energy source = body fat (exclusively). Advantages of fat as fuel: 1) High energy density (~9 kcal/g vs ~4 kcal/g for carbohydrates). 2) Fat oxidation produces metabolic water (replenishes water lost during breathing).",
+      "concepts": ["hibernation_metabolism", "fat_as_fuel", "energy_density_fat", "metabolic_water", "bear_fat_oxidation"],
+      "page_ref": 4
+    },
+    {
+      "slide": 523,
+      "title": "Lipid transport — lipoproteins",
+      "content": "Dietary fat digestion products are absorbed by intestinal mucosa → re-synthesized into TGs → packaged into chylomicrons (lipoproteins) → released into bloodstream via lymph. Liver synthesizes TGs → packaged as VLDL. Lipoproteins maintain insoluble TGs in water-soluble form. Two organs produce lipoproteins: small intestine (chylomicrons) and liver (VLDL, LDL, HDL).",
+      "concepts": ["lipoproteins", "chylomicrons", "VLDL", "lipid_transport", "intestinal_absorption", "lymph"],
+      "page_ref": 5,
+      "has_key_figure": true
+    },
+    {
+      "slide": 524,
+      "title": "Lipoprotein structure and classes",
+      "content": "Lipoprotein core: TGs + cholesteryl esters. Shell: phospholipid monolayer + apolipoproteins. Four classes by density: VLDL (apo B-100, C, E; 6% protein), LDL (apo B-100; 21% protein) — cholesterol transport, 'bad'. HDL (apo A-I, A-II; 37–54% protein) — reverse cholesterol transport, 'good'. Chylomicrons (apo A-I, A-II, A-IV, B-48; 2% protein) — dietary fat transport. VLDL and chylomicrons mainly transport TGs; LDL/HDL mainly transport cholesterol.",
+      "concepts": ["lipoprotein_classes", "VLDL", "LDL", "HDL", "chylomicrons", "apolipoproteins", "cholesterol_transport"],
+      "page_ref": 6,
+      "has_key_figure": true
+    },
+    {
+      "slide": 525,
+      "title": "Mobilization of fatty acids from TGs",
+      "content": "TG mobilization in adipose tissue: TG → DG (diacylglycerol) by ATGL (adipose tissue TG lipase) → MG (monoacylglycerol) by DGL/HSL (hormone-sensitive lipase) → glycerol + free FA by MGL (monoglyceride lipase). Free fatty acids are transported bound to serum albumin (50% of serum protein); albumin-bound FA soluble up to 2 mM vs 1 µM free in blood.",
+      "concepts": ["TG_mobilization", "ATGL", "HSL", "hormone_sensitive_lipase", "free_fatty_acids", "serum_albumin", "lipolysis"],
+      "page_ref": 7,
+      "has_key_figure": true
+    },
+    {
+      "slide": 526,
+      "title": "Utilization of TGs — glycerol metabolism",
+      "content": "Muscle and adipose cells take up TGs from VLDLs/chylomicrons via lipoprotein lipase. Free fatty acids → β-oxidation in cells. Glycerol → liver/kidney → glycerol-3-phosphate (glycerol kinase) → DHAP (glycerol-3-phosphate dehydrogenase + NAD⁺) → glycolysis. Glycerol contributes ~10% of energy from TG hydrolysis.",
+      "concepts": ["glycerol_metabolism", "lipoprotein_lipase", "glycerol_kinase", "glycerol_3_phosphate", "DHAP", "glycolytic_entry"],
+      "page_ref": 8,
+      "has_key_figure": true
+    },
+    {
+      "slide": 527,
+      "title": "Fatty acid β-oxidation — Knoop's experiment (1904)",
+      "content": "Franz Knoop (1875–1946) fed dogs fatty acids labeled with a benzene ring at the ω-carbon. Result: odd-chain labeled FA → hippuric acid (benzoyl-glycine) excreted; even-chain labeled FA → phenylaceturic acid. Conclusion: FA degraded in 2-carbon units from the carboxyl end (β-oxidation). Hypothesis confirmed in the 1950s via isotopic labeling and cell-free systems.",
+      "concepts": ["Knoop_experiment", "beta_oxidation_discovery", "omega_label", "hippuric_acid", "two_carbon_units", "fatty_acid_degradation_history"],
+      "page_ref": 9
+    },
+    {
+      "slide": 528,
+      "title": "Fatty acid activation — formation of acyl-CoA",
+      "content": "Before β-oxidation, fatty acids are activated by acyl-CoA synthetase (thiokinase): FA + ATP + CoA → acyl-CoA + AMP + PPi. PPi is immediately hydrolyzed by pyrophosphatase → 2 Pi (pulls reaction forward). Net cost: 2 ATP equivalents (one ATP → AMP, equivalent to 2 ATP→ADP). At least 3 acyl-CoA synthetases with different chain-length specificities. Located in cytosol.",
+      "concepts": ["acyl_CoA_synthetase", "fatty_acid_activation", "ATP_to_AMP", "acyl_adenylate", "PPi_hydrolysis", "thiokinase"],
+      "page_ref": 10,
+      "has_key_figure": true
+    },
+    {
+      "slide": 529,
+      "title": "Carnitine shuttle — transport of acyl-CoA into mitochondria",
+      "content": "β-Oxidation occurs in the mitochondrial matrix. Acyl-CoA cannot cross the inner membrane directly. Solution: transesterification with carnitine (4-trimethylamino-3-hydroxybutyrate) by carnitine palmitoyl transferase I (CPT-I, outer membrane) → acyl-carnitine. Acyl-carnitine crosses via carnitine-acylcarnitine translocase. CPT-II (inner membrane) reconverts acyl-carnitine → acyl-CoA in the matrix. Malonyl-CoA inhibits CPT-I (prevents FA oxidation when biosynthesis is active).",
+      "concepts": ["carnitine_shuttle", "CPT_I", "CPT_II", "acyl_carnitine", "inner_membrane_transport", "malonyl_CoA_inhibition"],
+      "page_ref": 11,
+      "has_key_figure": true
+    },
+    {
+      "slide": 530,
+      "title": "β-Oxidation — four steps overview",
+      "content": "Each cycle of β-oxidation shortens the acyl chain by 2 carbons and produces 1 NADH + 1 FADH₂ + 1 acetyl-CoA: Step 1: Acyl-CoA dehydrogenase → trans-Δ2-enoyl-CoA + FADH₂. Step 2: Enoyl-CoA hydratase → 3-L-hydroxyacyl-CoA + H₂O. Step 3: 3-L-hydroxyacyl-CoA dehydrogenase → 3-ketoacyl-CoA + NADH. Step 4: 3-ketoacyl-CoA thiolase → acetyl-CoA + (n-2)acyl-CoA (Claisen cleavage).",
+      "concepts": ["beta_oxidation_four_steps", "acyl_CoA_dehydrogenase", "enoyl_CoA_hydratase", "hydroxyacyl_CoA_dehydrogenase", "thiolase", "FADH2_NADH_acetyl_CoA"],
+      "page_ref": 12
+    },
+    {
+      "slide": 531,
+      "title": "β-Oxidation mechanism — electron flow and ETF",
+      "content": "Step 1: FADH₂ produced by acyl-CoA dehydrogenase → electrons transferred to electron transfer flavoprotein (ETF) → ETF:ubiquinone oxidoreductase → CoQ → Complex III. This bypasses Complex I (like succinate dehydrogenase) → 1.5 ATP/FADH₂ (not 2.5). Steps 3–4 produce NADH → enters Complex I → 2.5 ATP. The 4 steps cycle until the entire acyl chain is converted to acetyl-CoA.",
+      "concepts": ["ETF", "electron_transfer_flavoprotein", "ETF_CoQ_oxidoreductase", "beta_oxidation_electrons", "complex_I_bypass", "acyl_CoA_cycle"],
+      "page_ref": 13,
+      "has_key_figure": true
+    },
+    {
+      "slide": 532,
+      "title": "Acyl-CoA dehydrogenase — isoforms and SIDS",
+      "content": "Four isoforms with different chain-length specificities: short-chain (C4–C6), medium-chain (C4–C12, MCAD), long-chain (C8–C20, LCAD), very-long-chain (>C18, VLCAD). Mechanism: base abstracts Cα-H; hydride transferred from Cβ to FAD → trans double bond. Inborn mutations: MCAD deficiency → sudden infant death syndrome (SIDS); 10% of SIDS cases. Screened for in newborns (Guthrie test/tandem mass spectrometry).",
+      "concepts": ["acyl_CoA_dehydrogenase_isoforms", "MCAD", "LCAD", "VLCAD", "SIDS", "neonatal_screening", "chain_length_specificity"],
+      "page_ref": 14
+    },
+    {
+      "slide": 533,
+      "title": "Jamaican vomiting sickness — hypoglycin A",
+      "content": "Ackee (Blighia sapida, introduced to Jamaica by Captain Bligh from West Africa) contains hypoglycin A (L-α-amino-β-(methylenecyclopropyl)propionic acid) in unripe fruits. Hypoglycin A is converted to methylenecyclopropylacetyl-CoA — a mechanism-based inhibitor of acyl-CoA dehydrogenase → blocks β-oxidation → hypoglycemia + vomiting + death within ~12 hours if untreated.",
+      "concepts": ["hypoglycin_A", "Blighia_sapida", "Jamaican_vomiting_sickness", "mechanism_based_inhibitor", "acyl_CoA_dehydrogenase_inhibition", "ackee"],
+      "page_ref": 15,
+      "has_key_figure": true
+    },
+    {
+      "slide": 534,
+      "title": "Thiolase (β-ketoacyl-CoA thiolase) — Claisen cleavage",
+      "content": "Step 4 of β-oxidation: Claisen ester cleavage (reverse of Claisen condensation). Mechanism: 1) Active-site Cys-SH attacks the carbonyl of 3-ketoacyl-CoA → enzyme thioester intermediate. 2) CoA-SH attacks the enzyme thioester → acetyl-CoA released. 3) Shorter acyl-CoA released. The reaction exploits the acidity of the α-carbon and the stability of the enolate formed as a leaving group.",
+      "concepts": ["thiolase_mechanism", "Claisen_cleavage", "enzyme_thioester", "acetyl_CoA", "Cys_nucleophile", "beta_ketoacyl_CoA"],
+      "page_ref": 16,
+      "has_key_figure": true
+    },
+    {
+      "slide": 535,
+      "title": "Energy yield of β-oxidation — palmitoyl-CoA",
+      "content": "Palmitoyl-CoA (C16): 7 rounds of β-oxidation → 7 FADH₂ + 7 NADH + 8 acetyl-CoA. 8 acetyl-CoA in TCA: 8 GTP + 24 NADH + 8 FADH₂. Total: 31 NADH (→93 ATP) + 15 FADH₂ (→22.5 ATP) + 8 GTP = ~123.5 ATP. Subtract 2 ATP (activation cost) = ~121.5 ATP/palmitate. Compare to glucose (~38 ATP for C6) → palmitate (C16) yields ~3.2× more per carbon. ΔG°' of palmitate oxidation ≈ −9781 kcal/mol.",
+      "concepts": ["palmitate_oxidation", "beta_oxidation_energy", "121_ATP", "seven_rounds", "energy_yield_comparison", "FADH2_NADH_per_round"],
+      "page_ref": 17
+    },
+    {
+      "slide": 536,
+      "title": "Oxidation of unsaturated fatty acids — enoyl-CoA isomerase",
+      "content": "Problem: β-oxidation produces trans-Δ2-enoyl-CoA, but unsaturated FA have cis double bonds at odd positions (Δ9, Δ12 etc.). Solution for odd-numbered double bonds: enoyl-CoA isomerase converts the β,γ-cis double bond (formed after β-oxidation rounds) to α,β-trans double bond. Example: oleic acid (18:1 Δ9) → after 3 rounds of β-oxidation → 12:1 Δ3-cis → isomerase → 12:1 Δ2-trans → continues β-oxidation.",
+      "concepts": ["unsaturated_FA_oxidation", "enoyl_CoA_isomerase", "cis_to_trans", "odd_double_bond", "oleic_acid_oxidation"],
+      "page_ref": 18,
+      "has_key_figure": true
+    },
+    {
+      "slide": 537,
+      "title": "Oxidation of unsaturated FA — 2,4-dienoyl-CoA reductase",
+      "content": "Problem for even-numbered double bonds (from polyunsaturated FA like linoleic acid 18:2 Δ9,12): β-oxidation produces 2,4-dienoyl-CoA (not a substrate for enoyl-CoA hydratase). In mammals: two enzymes — 2,4-dienoyl-CoA reductase (NADPH, reduces to 3-enoyl-CoA) + 3,2-enoyl-CoA isomerase → 2-trans-enoyl-CoA. In bacteria: single 2,4-dienoyl-CoA isomerase does both steps.",
+      "concepts": ["2_4_dienoyl_CoA_reductase", "polyunsaturated_FA", "linoleic_acid_oxidation", "NADPH_cost", "even_double_bonds", "bacterial_vs_mammalian"],
+      "page_ref": 19,
+      "has_key_figure": true
+    },
+    {
+      "slide": 538,
+      "title": "Oxidation of odd-chain fatty acids — propionyl-CoA",
+      "content": "Most FA have even numbers of carbons. Odd-chain FA (some plants, marine organisms) yield propionyl-CoA (C3) as the final product. Propionyl-CoA → succinyl-CoA via 3 enzymes: 1) Propionyl-CoA carboxylase (biotin-dependent): propionyl-CoA + CO₂ + ATP → (S)-methylmalonyl-CoA. 2) Methylmalonyl-CoA racemase: (S) → (R)-methylmalonyl-CoA. 3) Methylmalonyl-CoA mutase (B12-dependent): (R)-methylmalonyl-CoA → succinyl-CoA → enters TCA cycle.",
+      "concepts": ["odd_chain_fatty_acids", "propionyl_CoA", "methylmalonyl_CoA", "succinyl_CoA", "propionyl_CoA_carboxylase", "methylmalonyl_CoA_mutase", "vitamin_B12"],
+      "page_ref": 20
+    },
+    {
+      "slide": 539,
+      "title": "Propionyl-CoA carboxylase — biotin mechanism",
+      "content": "Propionyl-CoA carboxylase uses biotin (same mechanism as pyruvate carboxylase): 1) ATP + HCO₃⁻ → carboxybiotin. 2) Carboxybiotin reacts with α-carbon of propionyl-CoA → (S)-methylmalonyl-CoA. Note: only the α-carbon hydrogen is acidic enough to form the carbanion nucleophile required. Produces (S)-stereoisomer; mutase needs (R)-stereoisomer → racemase required.",
+      "concepts": ["propionyl_CoA_carboxylase", "biotin_mechanism", "carboxybiotin", "alpha_carbon_acidity", "S_methylmalonyl_CoA", "stereochemistry"],
+      "page_ref": 21,
+      "has_key_figure": true
+    },
+    {
+      "slide": 540,
+      "title": "Methylmalonyl-CoA mutase — vitamin B12",
+      "content": "Propionyl-CoA carboxylase produces (S)-methylmalonyl-CoA; methylmalonyl-CoA mutase requires (R) → methylmalonyl-CoA racemase interconverts the stereoisomers. Methylmalonyl-CoA mutase catalyzes a carbon-skeleton rearrangement: (R)-methylmalonyl-CoA → succinyl-CoA using adenosylcobalamin (vitamin B12). This is one of only two B12-dependent reactions in humans (the other is homocysteine methyltransferase).",
+      "concepts": ["methylmalonyl_CoA_mutase", "adenosylcobalamin", "B12_dependent", "succinyl_CoA", "racemase", "carbon_skeleton_rearrangement"],
+      "page_ref": 22,
+      "has_key_figure": true
+    },
+    {
+      "slide": 541,
+      "title": "Succinyl-CoA to pyruvate — malic enzyme",
+      "content": "Succinyl-CoA is a TCA cycle intermediate and cannot undergo net degradation within the cycle. Route to complete oxidation: succinyl-CoA → malate (TCA cycle reactions in mitochondria) → transported to cytosol → malic enzyme: malate + NADP⁺ → pyruvate + CO₂ + NADPH (oxidative decarboxylation) → pyruvate re-enters mitochondria → acetyl-CoA via PDC → TCA cycle. Net: odd-chain FA completely oxidizable.",
+      "concepts": ["succinyl_CoA_oxidation", "malic_enzyme", "malate_to_pyruvate", "NADPH_production", "odd_chain_complete_oxidation"],
+      "page_ref": 23,
+      "has_key_figure": true
+    },
+    {
+      "slide": 542,
+      "title": "Peroxisomal β-oxidation",
+      "content": "β-Oxidation occurs in both mitochondria and peroxisomes. Peroxisomal function: shortens very long chain fatty acids (>C20) which enter peroxisomes by passive diffusion (no carnitine required). Same 4 steps as mitochondrial β-oxidation, EXCEPT: acyl-CoA dehydrogenase step uses O₂ → FADH₂ reoxidized by O₂ → H₂O₂ (hydrogen peroxide, gives 'peroxisome' its name); electrons NOT passed to ETC → no energy capture. Shortened FA then carnitinylated → transported to mitochondria for further oxidation.",
+      "concepts": ["peroxisomal_beta_oxidation", "very_long_chain_FA", "hydrogen_peroxide", "catalase", "peroxisome", "carnitine_exit"],
+      "page_ref": 24
+    },
+    {
+      "slide": 543,
+      "title": "Adrenoleukodystrophy (ALD)",
+      "content": "X-linked inherited disease; most common peroxisomal disease. Cause: deficiency in ABCD1 protein (ATP-binding cassette transporter) — a peroxisomal membrane protein that imports very long-chain fatty acid-CoA esters. Result: very long-chain FA accumulate (not degraded in peroxisomes) → damage to myelin in CNS and adrenal gland. Onset: childhood (cerebral ALD, rapidly progressive) or adulthood (adrenomyeloneuropathy, slower). Featured in the movie 'Lorenzo's Oil'.",
+      "concepts": ["ALD", "adrenoleukodystrophy", "ABCD1", "peroxisomal_import", "very_long_chain_FA", "X_linked", "myelin_destruction", "Lorenzos_oil"],
+      "page_ref": 25
+    },
+    {
+      "slide": 544,
+      "title": "Ketone bodies — overview and roles",
+      "content": "Ketogenesis (in liver): when acetyl-CoA exceeds TCA cycle capacity (starvation, high-fat diet, diabetes), liver converts excess acetyl-CoA → ketone bodies: acetoacetate + D-β-hydroxybutyrate + acetone. Ketone bodies = water-soluble energy carriers for peripheral tissues (heart, skeletal muscle). Under starvation, brain also uses ketone bodies (normally uses only glucose). Acetone: volatile, detected on breath (ketosis).",
+      "concepts": ["ketone_bodies", "ketogenesis", "acetoacetate", "beta_hydroxybutyrate", "acetone", "ketosis", "starvation_metabolism", "liver"],
+      "page_ref": 26
+    },
+    {
+      "slide": 545,
+      "title": "Acetoacetate formation — HMG-CoA pathway",
+      "content": "Ketogenesis in liver mitochondria: Step 1 (thiolase): 2 acetyl-CoA → acetoacetyl-CoA + CoA (reverse of β-oxidation thiolase). Step 2 (HMG-CoA synthase): acetoacetyl-CoA + acetyl-CoA + H₂O → HMG-CoA + CoA. Step 3 (HMG-CoA lyase): HMG-CoA → acetoacetate + acetyl-CoA. HMG-CoA is also an intermediate in cholesterol biosynthesis (cytosolic HMG-CoA reductase). The liver-specific mitochondrial HMG-CoA synthase is the committed step of ketogenesis.",
+      "concepts": ["HMG_CoA", "HMG_CoA_synthase", "HMG_CoA_lyase", "acetoacetate_synthesis", "ketogenesis_pathway", "cholesterol_link"],
+      "page_ref": 27,
+      "has_key_figure": true
+    },
+    {
+      "slide": 546,
+      "title": "Acetoacetate to β-hydroxybutyrate and acetone",
+      "content": "β-Hydroxybutyrate dehydrogenase (NAD⁺/NADH): acetoacetate + NADH → D-β-hydroxybutyrate + NAD⁺ (reversible). Acetoacetate is chemically labile → spontaneous non-enzymatic decarboxylation → acetone + CO₂. Liver releases acetoacetate and β-hydroxybutyrate into bloodstream → peripheral tissues. In uncontrolled diabetes: excess acetoacetate → acetone → 'fruity breath' and dangerously low blood pH (diabetic ketoacidosis).",
+      "concepts": ["beta_hydroxybutyrate_dehydrogenase", "ketone_body_release", "acetone_breath", "diabetic_ketoacidosis", "non_enzymatic_decarboxylation"],
+      "page_ref": 28,
+      "has_key_figure": true
+    },
+    {
+      "slide": 547,
+      "title": "Conversion of ketone bodies to acetyl-CoA in peripheral tissues",
+      "content": "Peripheral tissues (not liver) use ketone bodies: β-hydroxybutyrate → acetoacetate (β-hydroxybutyrate dehydrogenase + NAD⁺). Acetoacetate → acetoacetyl-CoA via 3-ketoacyl-CoA transferase using succinyl-CoA (→ succinate, bypassing GTP step in TCA). Acetoacetyl-CoA + CoA → 2 acetyl-CoA (thiolase). Net: each ketone body yields 2 acetyl-CoA. Energy cost: 1 GTP equivalent (succinyl-CoA used instead of generating GTP).",
+      "concepts": ["ketone_body_utilization", "3_ketoacyl_CoA_transferase", "succinyl_CoA_acceptor", "acetyl_CoA_from_ketones", "peripheral_oxidation"],
+      "page_ref": 29,
+      "has_key_figure": true
+    }
+  ]
+}

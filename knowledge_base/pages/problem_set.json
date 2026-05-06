@@ -1,0 +1,1844 @@
+{
+  "source": "problem_set",
+  "file": "Problem Set all (1-20).doc",
+  "title": "Biochemistry I Problem Sets (Chapters 1-20)",
+  "notes": "Study questions for all 20 chapters. Extracted from the official course problem set. No model answers — Claude retrieves supporting content from the knowledge base.",
+  "questions": [
+    {
+      "id": "ps001",
+      "question": "What is a definition of biochemistry? How is it related to biology and chemistry?",
+      "chapter": "ch01",
+      "type": "study_question"
+    },
+    {
+      "id": "ps002",
+      "question": "How do prokaryotes differ from eukaryotes?",
+      "chapter": "ch01",
+      "type": "study_question"
+    },
+    {
+      "id": "ps003",
+      "question": "What are the principal cellular functions that are common to all cells?",
+      "chapter": "ch01",
+      "type": "study_question"
+    },
+    {
+      "id": "ps004",
+      "question": "What kind of functions are carried out only by specialized cells?",
+      "chapter": "ch01",
+      "type": "study_question"
+    },
+    {
+      "id": "ps005",
+      "question": "What is the importance of RNA and DNA to cells? To viruses?",
+      "chapter": "ch01",
+      "type": "study_question"
+    },
+    {
+      "id": "ps006",
+      "question": "Explain the following terms: autotroph, chemolithotroph, photoautotroph and heterotroph!",
+      "chapter": "ch01",
+      "type": "study_question"
+    },
+    {
+      "id": "ps007",
+      "question": "What are the differences/similarities of plant and animal cells? – Make a table!",
+      "chapter": "ch01",
+      "type": "study_question"
+    },
+    {
+      "id": "ps008",
+      "question": "In what way are mitochondria and chloroplasts related?",
+      "chapter": "ch01",
+      "type": "study_question"
+    },
+    {
+      "id": "ps009",
+      "question": "Explain the concept of the endosymbiontic theory!",
+      "chapter": "ch01",
+      "type": "study_question"
+    },
+    {
+      "id": "ps010",
+      "question": "Make a list of bulk, trace and toxic elements!",
+      "chapter": "ch01",
+      "type": "study_question"
+    },
+    {
+      "id": "ps011",
+      "question": "Which are the most common metals in the human body? Give the approximate amounts present?",
+      "chapter": "ch01",
+      "type": "study_question"
+    },
+    {
+      "id": "ps012",
+      "question": "Define the terms catabolism and anabolism!",
+      "chapter": "ch01",
+      "type": "study_question"
+    },
+    {
+      "id": "ps013",
+      "question": "Discuss the importance of biochemistry for the understanding of global cycles, such as the carbon cycle!",
+      "chapter": "ch01",
+      "type": "study_question"
+    },
+    {
+      "id": "ps014",
+      "question": "Memorize the one and three letter code and the structure of all twenty amino acids!",
+      "chapter": "ch02",
+      "type": "study_question"
+    },
+    {
+      "id": "ps015",
+      "question": "Which carbon atom in amino acids is chiral and what is the absolute configuration?",
+      "chapter": "ch02",
+      "type": "study_question"
+    },
+    {
+      "id": "ps016",
+      "question": "How are amino acids classified in terms of the chemical properties of their side chains?",
+      "chapter": "ch02",
+      "type": "study_question"
+    },
+    {
+      "id": "ps017",
+      "question": "What is a disulfide bond (or bridge) and how is it formed? Discuss various possibilities of disulfide bond formation!",
+      "chapter": "ch02",
+      "type": "study_question"
+    },
+    {
+      "id": "ps018",
+      "question": "What is the structure of glutathione? Why is glutathione important?",
+      "chapter": "ch02",
+      "type": "study_question"
+    },
+    {
+      "id": "ps019",
+      "question": "Draw a titration curve for arginine and discuss the curve in terms of pK-values and the isoelectric point! How is the isoelectric point defined?",
+      "chapter": "ch02",
+      "type": "study_question"
+    },
+    {
+      "id": "ps020",
+      "question": "Which amino acids have side chains with ionizable groups (pKa-values?)?",
+      "chapter": "ch02",
+      "type": "study_question"
+    },
+    {
+      "id": "ps021",
+      "question": "What is meant by “post-translational” modification and what kind of modifications do you know?",
+      "chapter": "ch02",
+      "type": "study_question"
+    },
+    {
+      "id": "ps022",
+      "question": "Which amino acids are the most abundant in proteins? Do you have an explanation for that?",
+      "chapter": "ch02",
+      "type": "study_question"
+    },
+    {
+      "id": "ps023",
+      "question": "How is a peptide bond formed and what are its characteristics?",
+      "chapter": "ch02",
+      "type": "study_question"
+    },
+    {
+      "id": "ps024",
+      "question": "Besides proteins, what other compounds are formed by amino acids?",
+      "chapter": "ch02",
+      "type": "study_question"
+    },
+    {
+      "id": "ps025",
+      "question": "What is a „non-standard“ amino acid? Give examples!",
+      "chapter": "ch02",
+      "type": "study_question"
+    },
+    {
+      "id": "ps026",
+      "question": "Give the names and functions of small peptides (up to 50 amino acids)!",
+      "chapter": "ch02",
+      "type": "study_question"
+    },
+    {
+      "id": "ps027",
+      "question": "Give a definition of secondary, tertiary and quaternary structure.",
+      "chapter": "ch03",
+      "type": "study_question"
+    },
+    {
+      "id": "ps028",
+      "question": "Draw a cis- and trans-peptide group. Which is more stable and why?",
+      "chapter": "ch03",
+      "type": "study_question"
+    },
+    {
+      "id": "ps029",
+      "question": "Are there exceptions from this general rule?",
+      "chapter": "ch03",
+      "type": "study_question"
+    },
+    {
+      "id": "ps030",
+      "question": "Give the definition of the two torsional angles that describe the structure of a polypeptide chain (psi and phi).",
+      "chapter": "ch03",
+      "type": "study_question"
+    },
+    {
+      "id": "ps031",
+      "question": "How are these torsional angles graphically represented and what is the name of this plot?",
+      "chapter": "ch03",
+      "type": "study_question"
+    },
+    {
+      "id": "ps032",
+      "question": "What is special about glycine with regard to the possible torsional angles in a polypeptide chain?",
+      "chapter": "ch03",
+      "type": "study_question"
+    },
+    {
+      "id": "ps033",
+      "question": "Draw a Ramachandran plot and mark the areas for (-helices and (-sheets.",
+      "chapter": "ch03",
+      "type": "study_question"
+    },
+    {
+      "id": "ps034",
+      "question": "Give the characteristic properties of an (-helix (torsional angles, how many amino acids per turn, dipole moment, etc.) and of (-sheets (torsional angles, packing).",
+      "chapter": "ch03",
+      "type": "study_question"
+    },
+    {
+      "id": "ps035",
+      "question": "Besides the (-helices, which other helices are found in proteins?",
+      "chapter": "ch03",
+      "type": "study_question"
+    },
+    {
+      "id": "ps036",
+      "question": "Describe and explain why helices have a dipole moment!",
+      "chapter": "ch03",
+      "type": "study_question"
+    },
+    {
+      "id": "ps037",
+      "question": "Which thermodynamic parameter drives protein folding? Explain!",
+      "chapter": "ch03",
+      "type": "study_question"
+    },
+    {
+      "id": "ps038",
+      "question": "Explain the difference between a parallel and anti-parallel (-sheet.",
+      "chapter": "ch03",
+      "type": "study_question"
+    },
+    {
+      "id": "ps039",
+      "question": "Which protein forms a triple helix? Where does this protein occur?",
+      "chapter": "ch03",
+      "type": "study_question"
+    },
+    {
+      "id": "ps040",
+      "question": "What is a topology diagram?",
+      "chapter": "ch03",
+      "type": "study_question"
+    },
+    {
+      "id": "ps041",
+      "question": "What are supersecondary structures? Give two examples!",
+      "chapter": "ch03",
+      "type": "study_question"
+    },
+    {
+      "id": "ps042",
+      "question": "What is the role of loops in proteins? Give examples!",
+      "chapter": "ch03",
+      "type": "study_question"
+    },
+    {
+      "id": "ps043",
+      "question": "Explain the four principle groups of protein structures!",
+      "chapter": "ch03",
+      "type": "study_question"
+    },
+    {
+      "id": "ps044",
+      "question": "Which method was used to purify proteins in the early 20th century?",
+      "chapter": "ch04",
+      "type": "study_question"
+    },
+    {
+      "id": "ps045",
+      "question": "Which methods were used to demonstrate that proteins possess catalytic properties?",
+      "chapter": "ch04",
+      "type": "study_question"
+    },
+    {
+      "id": "ps046",
+      "question": "Explain the transition state theory of catalysis.",
+      "chapter": "ch04",
+      "type": "study_question"
+    },
+    {
+      "id": "ps047",
+      "question": "What does the word “enzyme” mean literally translated?",
+      "chapter": "ch04",
+      "type": "study_question"
+    },
+    {
+      "id": "ps048",
+      "question": "How does a catalyst/enzyme accelerate a chemical reaction?",
+      "chapter": "ch04",
+      "type": "study_question"
+    },
+    {
+      "id": "ps049",
+      "question": "What is a rate-determining step in an enzyme-catalyzed reaction?",
+      "chapter": "ch04",
+      "type": "study_question"
+    },
+    {
+      "id": "ps050",
+      "question": "Explain the lock-and-key concept of enzyme catalysis! What is an enzyme-substrate complex?",
+      "chapter": "ch04",
+      "type": "study_question"
+    },
+    {
+      "id": "ps051",
+      "question": "An enzyme stabilizes a transition state by ca. 20 kJ/Mol: How much faster is the catalyzed reaction compared to the uncatalysed?",
+      "chapter": "ch04",
+      "type": "study_question"
+    },
+    {
+      "id": "ps052",
+      "question": "What is an acid-base catalyzed reaction? Give an example (Draw the mechanism on paper as an exercise!).",
+      "chapter": "ch04",
+      "type": "study_question"
+    },
+    {
+      "id": "ps053",
+      "question": "What is meant by covalent catalysis? Describe it using serine proteases as an example. Give two amino acids involved in covalent catalysis.",
+      "chapter": "ch04",
+      "type": "study_question"
+    },
+    {
+      "id": "ps054",
+      "question": "What are metallo-enzymes and metal-activated enzymes?",
+      "chapter": "ch04",
+      "type": "study_question"
+    },
+    {
+      "id": "ps055",
+      "question": "Which metals are often found in metallo-enzymes (name at least three!) and what is there role?",
+      "chapter": "ch04",
+      "type": "study_question"
+    },
+    {
+      "id": "ps056",
+      "question": "Give two metals that are involved in metal-activated enzymes.",
+      "chapter": "ch04",
+      "type": "study_question"
+    },
+    {
+      "id": "ps057",
+      "question": "Summarize the key features of enzymes.",
+      "chapter": "ch04",
+      "type": "study_question"
+    },
+    {
+      "id": "ps058",
+      "question": "Define the six (seven) enzyme families (enzyme classification).",
+      "chapter": "ch04",
+      "type": "study_question"
+    },
+    {
+      "id": "ps059",
+      "question": "What is a catalytic triad? How does it work? Which amino acids are found in the catalytic triad of serine proteases?",
+      "chapter": "ch04",
+      "type": "study_question"
+    },
+    {
+      "id": "ps060",
+      "question": "What is the function of the “oxyanion” hole in serine proteases?",
+      "chapter": "ch04",
+      "type": "study_question"
+    },
+    {
+      "id": "ps061",
+      "question": "In which way can enzymes be compared to “Maxwell’s Demon”?",
+      "chapter": "ch04",
+      "type": "study_question"
+    },
+    {
+      "id": "ps062",
+      "question": "What is the fundamental role of DNA in all pro- and eukaryotes?",
+      "chapter": "ch05",
+      "type": "study_question"
+    },
+    {
+      "id": "ps063",
+      "question": "Draw the structurs of the heterocycles from which the nucleo bases used in DNA and RNA are derived.",
+      "chapter": "ch05",
+      "type": "study_question"
+    },
+    {
+      "id": "ps064",
+      "question": "Which pyrimidine bases are found in DNA and RNA, respectively?",
+      "chapter": "ch05",
+      "type": "study_question"
+    },
+    {
+      "id": "ps065",
+      "question": "Give the names of the purine bases in DAN and RNA, respectively!",
+      "chapter": "ch05",
+      "type": "study_question"
+    },
+    {
+      "id": "ps066",
+      "question": "How are nucleobases linked to their respective monosaccharides?",
+      "chapter": "ch05",
+      "type": "study_question"
+    },
+    {
+      "id": "ps067",
+      "question": "How are the nucleotides linked in DNA and RNA?",
+      "chapter": "ch05",
+      "type": "study_question"
+    },
+    {
+      "id": "ps068",
+      "question": "Draw a segment of DNA with 4 different nucleotides. Note the difference between DNA and RNA with respect to the sugar and the usage of the nucleo bases.",
+      "chapter": "ch05",
+      "type": "study_question"
+    },
+    {
+      "id": "ps069",
+      "question": "Demonstrate the base pair complementarity by drawing the structure of the hydrogen bond network between adenine and thymine and cytosine and guanine.",
+      "chapter": "ch05",
+      "type": "study_question"
+    },
+    {
+      "id": "ps070",
+      "question": "Draw a schematic of tRNA and label the anticodon region and the amino acyl stem of the acceptor end.",
+      "chapter": "ch05",
+      "type": "study_question"
+    },
+    {
+      "id": "ps071",
+      "question": "Which cytosine in the following sense strand of DNA (the sequence shown is equivalent to the mRNA sequence) could cause the most damage to the organism if it were deaminated? (use the codon table to solve this problem)",
+      "chapter": "ch05",
+      "type": "study_question"
+    },
+    {
+      "id": "ps072",
+      "question": "5’-ATGTCGCTAATC-3’",
+      "chapter": "ch05",
+      "type": "study_question"
+    },
+    {
+      "id": "ps073",
+      "question": "Why is the codon used in transcription/translation a triplet rather than a doublet or a quartet?",
+      "chapter": "ch05",
+      "type": "study_question"
+    },
+    {
+      "id": "ps074",
+      "question": "How many triplett codons encode amino acids?",
+      "chapter": "ch05",
+      "type": "study_question"
+    },
+    {
+      "id": "ps075",
+      "question": "Explain Chargaff’s rule!",
+      "chapter": "ch05",
+      "type": "study_question"
+    },
+    {
+      "id": "ps076",
+      "question": "Which of the following pairs of dinucleotides are present in equal amounts in DNA?",
+      "chapter": "ch05",
+      "type": "study_question"
+    },
+    {
+      "id": "ps077",
+      "question": "CG and GT or CA and TG or CG and AT",
+      "chapter": "ch05",
+      "type": "study_question"
+    },
+    {
+      "id": "ps078",
+      "question": "What is the general formula of carbohydrates?",
+      "chapter": "ch06",
+      "type": "study_question"
+    },
+    {
+      "id": "ps079",
+      "question": "Give the name of three frequently occurring aldohexoses.",
+      "chapter": "ch06",
+      "type": "study_question"
+    },
+    {
+      "id": "ps080",
+      "question": "Practice to draw D-glucose in the chair conformation. Which is the anomeric carbon and how is (- and (- defined?",
+      "chapter": "ch06",
+      "type": "study_question"
+    },
+    {
+      "id": "ps081",
+      "question": "How many chiral carbon centers are present in an aldohexopyranose?",
+      "chapter": "ch06",
+      "type": "study_question"
+    },
+    {
+      "id": "ps082",
+      "question": "Give the name of two important ketoses.",
+      "chapter": "ch06",
+      "type": "study_question"
+    },
+    {
+      "id": "ps083",
+      "question": "Draw D-glucose in a chair conformation. Add the structure of D-mannose and D-galactose, the C-2 and C-4 epimer, respectively.",
+      "chapter": "ch06",
+      "type": "study_question"
+    },
+    {
+      "id": "ps084",
+      "question": "Milk sugar is a disaccharide with a 1 to 4 glycosidic bond between (-D-galactopyranosyl and D-glucopyranose. Draw the structure.",
+      "chapter": "ch06",
+      "type": "study_question"
+    },
+    {
+      "id": "ps085",
+      "question": "Which position is aminated in most amino sugars?",
+      "chapter": "ch06",
+      "type": "study_question"
+    },
+    {
+      "id": "ps086",
+      "question": "Give the name of two important deoxy sugars.",
+      "chapter": "ch06",
+      "type": "study_question"
+    },
+    {
+      "id": "ps087",
+      "question": "Which monosaccharides form lactose and saccharose (“table sugar”), respectively?",
+      "chapter": "ch06",
+      "type": "study_question"
+    },
+    {
+      "id": "ps088",
+      "question": "Explain why sucrose is a non-reducing disaccharide while milk sugar is reducing.",
+      "chapter": "ch06",
+      "type": "study_question"
+    },
+    {
+      "id": "ps089",
+      "question": "Dr. Sacharon isolated a monosaccharide and determined that it had a molecular weight of 150. Much to his surprise, he found that it was not optically active. What is the structure of the monosaccharide?",
+      "chapter": "ch06",
+      "type": "study_question"
+    },
+    {
+      "id": "ps090",
+      "question": "Give the name of the reaction product of an alcohol and aldehyde/ketone.",
+      "chapter": "ch06",
+      "type": "study_question"
+    },
+    {
+      "id": "ps091",
+      "question": "From the nature of carbohydrate bound to the cell surface of red blood cells, answer the following questions:",
+      "chapter": "ch06",
+      "type": "study_question"
+    },
+    {
+      "id": "ps092",
+      "question": "A, people with type 0 blood can donate blood to anyone, but they cannot receive blood from everyone. From whom can they NOT receive blood?",
+      "chapter": "ch06",
+      "type": "study_question"
+    },
+    {
+      "id": "ps093",
+      "question": "B, people with type AB blood can receive blood from anyone, but they cannot give blood to everyone. To whom can they NOT give blood?",
+      "chapter": "ch06",
+      "type": "study_question"
+    },
+    {
+      "id": "ps094",
+      "question": "What is the main structural difference between:",
+      "chapter": "ch06",
+      "type": "study_question"
+    },
+    {
+      "id": "ps095",
+      "question": "A, amylose and cellulose; B, amylose and amylopectin; C, amylopectin and glycogen; and D, cellulose and chitin.",
+      "chapter": "ch06",
+      "type": "study_question"
+    },
+    {
+      "id": "ps096",
+      "question": "Draw the N-glycosidic link between an asparagine side chain of a protein and 2-N-acetylglucosamine.",
+      "chapter": "ch06",
+      "type": "study_question"
+    },
+    {
+      "id": "ps097",
+      "question": "How are lipids or “fats” defined?",
+      "chapter": "ch07",
+      "type": "study_question"
+    },
+    {
+      "id": "ps098",
+      "question": "Draw the formula of the two most common fatty acids.",
+      "chapter": "ch07",
+      "type": "study_question"
+    },
+    {
+      "id": "ps099",
+      "question": "Give two examples for a polyunsaturated fatty acid.",
+      "chapter": "ch07",
+      "type": "study_question"
+    },
+    {
+      "id": "ps100",
+      "question": "Why are animal fats solid and plant oils liquid at room temperature?",
+      "chapter": "ch07",
+      "type": "study_question"
+    },
+    {
+      "id": "ps101",
+      "question": "What is the general structure/composition of a biological wax.",
+      "chapter": "ch07",
+      "type": "study_question"
+    },
+    {
+      "id": "ps102",
+      "question": "Draw the general formula of a triacylglyceride.",
+      "chapter": "ch07",
+      "type": "study_question"
+    },
+    {
+      "id": "ps103",
+      "question": "Give the general formula of a glycerophospholipid.",
+      "chapter": "ch07",
+      "type": "study_question"
+    },
+    {
+      "id": "ps104",
+      "question": "Sphingolipids are derivatives of sphingosine, a C-18 amino alcohol which carries a long chain fatty acid at its amino group. Three groups of sphingolipids exist (sphingomyelins, cerebrosides and gangliosides), which differ in their „head group“. Explain the difference in this head group.",
+      "chapter": "ch07",
+      "type": "study_question"
+    },
+    {
+      "id": "ps105",
+      "question": "What is the difference between a triacylglyceride and a glycerophospholipid?",
+      "chapter": "ch07",
+      "type": "study_question"
+    },
+    {
+      "id": "ps106",
+      "question": "Draw the general ring structure of a steroid and note the structural modifications that give rise to cholesterol.",
+      "chapter": "ch07",
+      "type": "study_question"
+    },
+    {
+      "id": "ps107",
+      "question": "Eicosanoids and the plant hormone jasmonate are derived from membrane fatty acids. Which are these and how are they stored in the membrane?",
+      "chapter": "ch07",
+      "type": "study_question"
+    },
+    {
+      "id": "ps108",
+      "question": "Describe the mechanism of action of aspirin.",
+      "chapter": "ch07",
+      "type": "study_question"
+    },
+    {
+      "id": "ps109",
+      "question": "Explain the difference between transverse and lateral diffusion in a lipid bilayer.",
+      "chapter": "ch08",
+      "type": "study_question"
+    },
+    {
+      "id": "ps110",
+      "question": "In which leaflet of the membrane are sphingolipids found?",
+      "chapter": "ch08",
+      "type": "study_question"
+    },
+    {
+      "id": "ps111",
+      "question": "Which types/classes of lipids are found in membranes?",
+      "chapter": "ch08",
+      "type": "study_question"
+    },
+    {
+      "id": "ps112",
+      "question": "What is meant by the transition temperature of a lipid bilayer and how is the fluidity of membranes controlled?",
+      "chapter": "ch08",
+      "type": "study_question"
+    },
+    {
+      "id": "ps113",
+      "question": "Explain the following terms: transmembrane helix, peripheral membrane protein, integral membrane protein.",
+      "chapter": "ch08",
+      "type": "study_question"
+    },
+    {
+      "id": "ps114",
+      "question": "On which side of the membrane are glycolipids and glyoporoteins found?",
+      "chapter": "ch08",
+      "type": "study_question"
+    },
+    {
+      "id": "ps115",
+      "question": "Proteins can be associated with membranes via a lipid anchor. Describe the different ways of linking a protein to a membrane via such a lipid anchor.",
+      "chapter": "ch08",
+      "type": "study_question"
+    },
+    {
+      "id": "ps116",
+      "question": "Discuss the difference between non-mediated and mediated transport.",
+      "chapter": "ch08",
+      "type": "study_question"
+    },
+    {
+      "id": "ps117",
+      "question": "Discuss the difference between passive-mediated and active transport.",
+      "chapter": "ch08",
+      "type": "study_question"
+    },
+    {
+      "id": "ps118",
+      "question": "How does gramicidin A and valinomycin act?",
+      "chapter": "ch08",
+      "type": "study_question"
+    },
+    {
+      "id": "ps119",
+      "question": "Describe the difference between uniport, symport and antiport.",
+      "chapter": "ch08",
+      "type": "study_question"
+    },
+    {
+      "id": "ps120",
+      "question": "Draw a schematic representation of the sodium-potassium antiport mechanism and of the transporter involved.",
+      "chapter": "ch08",
+      "type": "study_question"
+    },
+    {
+      "id": "ps121",
+      "question": "To which enzyme class belong active transporters in the membrane?",
+      "chapter": "ch08",
+      "type": "study_question"
+    },
+    {
+      "id": "ps122",
+      "question": "Explain the following terms: apoenzyme, holoenzyme, coenzyme and prosthetic group.",
+      "chapter": "ch09",
+      "type": "study_question"
+    },
+    {
+      "id": "ps123",
+      "question": "Which water-soluble vitamin has the highest daily allowance (requirement)?",
+      "chapter": "ch09",
+      "type": "study_question"
+    },
+    {
+      "id": "ps124",
+      "question": "Which vitamins are lipophilic?",
+      "chapter": "ch09",
+      "type": "study_question"
+    },
+    {
+      "id": "ps125",
+      "question": "Which (three) vitamin-derived coenzymes are also present as “nucleotides”?",
+      "chapter": "ch09",
+      "type": "study_question"
+    },
+    {
+      "id": "ps126",
+      "question": "Explain why vitamin C/ascorbate is such a strong acid. What are the functions of ascorbate in metabolism.",
+      "chapter": "ch09",
+      "type": "study_question"
+    },
+    {
+      "id": "ps127",
+      "question": "Give the name of the disease caused by Vitamin B1 deficiency.",
+      "chapter": "ch09",
+      "type": "study_question"
+    },
+    {
+      "id": "ps128",
+      "question": "Draw the formula of nicotinamide. Explain why this structure can act as a redox active cofactor in enzyme-catalyzed reactions.",
+      "chapter": "ch09",
+      "type": "study_question"
+    },
+    {
+      "id": "ps129",
+      "question": "In which “form” are electrons transferred by nicotinamide (niacin)?",
+      "chapter": "ch09",
+      "type": "study_question"
+    },
+    {
+      "id": "ps130",
+      "question": "Formulate a redox reaction in which reduced FAD (draw only the isoalloxazine ring) reduces oxidized NAD to its reduced form.",
+      "chapter": "ch09",
+      "type": "study_question"
+    },
+    {
+      "id": "ps131",
+      "question": "Which vitamin is necessary to synthesize coenzyme A?",
+      "chapter": "ch09",
+      "type": "study_question"
+    },
+    {
+      "id": "ps132",
+      "question": "What type of reactions is catalyzed by TPP-dependent enzymes (enzyme classes!)?",
+      "chapter": "ch10",
+      "type": "study_question"
+    },
+    {
+      "id": "ps133",
+      "question": "Discuss the mechanism of pyruvate decarboxylase (a TPP-dependent enzyme) and histidine decarboxylase (a PLP-dependent enzyme, look up the structure of TPP and PLP, would be provided in exam).",
+      "chapter": "ch10",
+      "type": "study_question"
+    },
+    {
+      "id": "ps134",
+      "question": "Explain the stereoelectronic control exerted by PLP-dependent enzymes on the reaction path of these reactions.",
+      "chapter": "ch10",
+      "type": "study_question"
+    },
+    {
+      "id": "ps135",
+      "question": "How is PLP bound to the enzyme and what must happen before the substrate can be processed?",
+      "chapter": "ch10",
+      "type": "study_question"
+    },
+    {
+      "id": "ps136",
+      "question": "Which cofactor is required for carboxylation reactions? How is it bound to the enzyme?",
+      "chapter": "ch10",
+      "type": "study_question"
+    },
+    {
+      "id": "ps137",
+      "question": "Which type of reaction (enzyme class?) is catalyzed by cobalamin (vitamin B12)?",
+      "chapter": "ch10",
+      "type": "study_question"
+    },
+    {
+      "id": "ps138",
+      "question": "Explore the source of vitamin B12 in beer!",
+      "chapter": "ch10",
+      "type": "study_question"
+    },
+    {
+      "id": "ps139",
+      "question": "What is the special function of folates in metabolism? Discuss the mechanism of thymidylate synthase (look up structure of N5,N10-methylene-THF, would be provided in exam).",
+      "chapter": "ch10",
+      "type": "study_question"
+    },
+    {
+      "id": "ps140",
+      "question": "Explain how 5-fluoro uracil inhibits thymidylate synthase. What is this type of inhibitor called?",
+      "chapter": "ch10",
+      "type": "study_question"
+    },
+    {
+      "id": "ps141",
+      "question": "What is a committed step in a metabolic pathway?",
+      "chapter": "ch11",
+      "type": "study_question"
+    },
+    {
+      "id": "ps142",
+      "question": "Explain the basis of the „converging principle“ of metablic pathways.",
+      "chapter": "ch11",
+      "type": "study_question"
+    },
+    {
+      "id": "ps143",
+      "question": "Carbohydrates, fatty acids and amino acids are degraded to.....?",
+      "chapter": "ch11",
+      "type": "study_question"
+    },
+    {
+      "id": "ps144",
+      "question": "Which biochemical processes are used in nature to generate ATP?",
+      "chapter": "ch11",
+      "type": "study_question"
+    },
+    {
+      "id": "ps145",
+      "question": "The flux of metabolic pathways is controlled by several mechanisms: allosteric control, covalent modifications of participating enzymes, substrate cycling and genetic control. Explain the characteristics and differences of these mechanisms.",
+      "chapter": "ch11",
+      "type": "study_question"
+    },
+    {
+      "id": "ps146",
+      "question": "Draw the structures of phosphocreatine & phosphoarginine. Explain their role in muscle tissue.",
+      "chapter": "ch11",
+      "type": "study_question"
+    },
+    {
+      "id": "ps147",
+      "question": "Given the following information:",
+      "chapter": "ch11",
+      "type": "study_question"
+    },
+    {
+      "id": "ps148",
+      "question": "Glucose <=> 2 ethanol + 2 CO2  (G = -55 kcal/mol)",
+      "chapter": "ch11",
+      "type": "study_question"
+    },
+    {
+      "id": "ps149",
+      "question": "Glucose + 6 O2 <=>  6 CO2 + 6 H2O (G = -686 kcal/mol)",
+      "chapter": "ch11",
+      "type": "study_question"
+    },
+    {
+      "id": "ps150",
+      "question": "Calculate the number of moles of ATP that could be synthesized from ADP + Pi (G = 7.7 kcal/mol) upon complete oxidation of one mol of ethanol to 2 CO2 + 3 H2O. Assume an efficiency of energy conservation of 44% under standard conditions.",
+      "chapter": "ch11",
+      "type": "study_question"
+    },
+    {
+      "id": "ps151",
+      "question": "Dihydroxyacetone phosphate (DHAP) is isomerized by triosephosphate isomerase (TIM) to D-glyceraldehyde-3-phosphate. You are given a representation of the DAHP-TIM enzyme-substrate complex. Suggest a mechanism for the enzymatic isomerization reaction.",
+      "chapter": "ch11",
+      "type": "study_question"
+    },
+    {
+      "id": "ps152",
+      "question": "Explain the difference between substrate-level phosphorylation and oxidative phosphorylation. Write the reactions in which substrate-level phosphorylation occurs in glycolysis (steps 7 and 10).",
+      "chapter": "ch11",
+      "type": "study_question"
+    },
+    {
+      "id": "ps153",
+      "question": "Explain why ATP is called a „high energy intermediate“.",
+      "chapter": "ch11",
+      "type": "study_question"
+    },
+    {
+      "id": "ps154",
+      "question": "Explain why phosphoenolpyruvate is a high energy compound.",
+      "chapter": "ch11",
+      "type": "study_question"
+    },
+    {
+      "id": "ps155",
+      "question": "Which compounds have a higher phosphate group transfer potential than ATP?",
+      "chapter": "ch11",
+      "type": "study_question"
+    },
+    {
+      "id": "ps156",
+      "question": "Which type of posttranslational modification is frequently used to regulate enzymatic activity?",
+      "chapter": "ch11",
+      "type": "study_question"
+    },
+    {
+      "id": "ps157",
+      "question": "Explain the term „allosteric regulation“.",
+      "chapter": "ch11",
+      "type": "study_question"
+    },
+    {
+      "id": "ps158",
+      "question": "Glycolysis takes place in which cellular compartment?",
+      "chapter": "ch12",
+      "type": "study_question"
+    },
+    {
+      "id": "ps159",
+      "question": "How many enzymatic steps are required to convert glucose to pyruvate?",
+      "chapter": "ch12",
+      "type": "study_question"
+    },
+    {
+      "id": "ps160",
+      "question": "Which is the most abundant structural topology in glycolytic enzymes?",
+      "chapter": "ch12",
+      "type": "study_question"
+    },
+    {
+      "id": "ps161",
+      "question": "Give then name of all oxidoreductases in glycolysis.",
+      "chapter": "ch12",
+      "type": "study_question"
+    },
+    {
+      "id": "ps162",
+      "question": "How many molecules of ATP are consumed in the investment phase of glycolysis and how many are generated in the harvesting phase?",
+      "chapter": "ch12",
+      "type": "study_question"
+    },
+    {
+      "id": "ps163",
+      "question": "Aldolase (reaction 4 in glycolysis) catalyses the reversible cleavage of a carbon-carbon bond of fructose-1,6-bisphosphate to generate DHAP and G3P. You are given a representation of the enzyme-substrate complex. Suggest a enzymatic reaction mechanism.",
+      "chapter": "ch12",
+      "type": "study_question"
+    },
+    {
+      "id": "ps164",
+      "question": "Iodoacetamide nucleophilically attacks cysteine sulfur groups. Given the above reaction mechanism, predict the effect of such a reaction on the activity of aldolase.",
+      "chapter": "ch12",
+      "type": "study_question"
+    },
+    {
+      "id": "ps165",
+      "question": "How is the thiohemiacetale intermediate formed in GAPDH?",
+      "chapter": "ch12",
+      "type": "study_question"
+    },
+    {
+      "id": "ps166",
+      "question": "Arsenate is toxic because it can replace phosphate in many reactions. In the presence of arsenate, GAPDH converts GAP into 1-arsenate-3-phosphoglyceraldehyde, which undergoes hydrolysis rapidly. What is the effect of arsenate on the ATP yield of glycolysis? Draw the enzyme catalyzed reaction with phosphate and arsenate (look up active site in lecture slide).",
+      "chapter": "ch12",
+      "type": "study_question"
+    },
+    {
+      "id": "ps167",
+      "question": "Describe the function of 2.3-Bisphosphoglycerate in oxygen transport.",
+      "chapter": "ch12",
+      "type": "study_question"
+    },
+    {
+      "id": "ps168",
+      "question": "What is the Pasteur effect? Explain the effect based on what is known about anaerobic energy metabolism.",
+      "chapter": "ch12",
+      "type": "study_question"
+    },
+    {
+      "id": "ps169",
+      "question": "What is the fate of reduced NAD produced during glycolysis under aerobic and anaerobic conditions?",
+      "chapter": "ch12",
+      "type": "study_question"
+    },
+    {
+      "id": "ps170",
+      "question": "What is the purpose of fermentation (in yeast & skeletal muscles, respectively)?",
+      "chapter": "ch12",
+      "type": "study_question"
+    },
+    {
+      "id": "ps171",
+      "question": "Which products are formed in homolactic and alcoholic fermentation and how are these formed?",
+      "chapter": "ch12",
+      "type": "study_question"
+    },
+    {
+      "id": "ps172",
+      "question": "Write the reactions of alcoholic fermentation. Which cofactors are required for the two reactions and why?",
+      "chapter": "ch12",
+      "type": "study_question"
+    },
+    {
+      "id": "ps173",
+      "question": "Which enzyme is the „control point“ in glycolysis? Describe the mechanisms of regulation for this enzyme.",
+      "chapter": "ch13",
+      "type": "study_question"
+    },
+    {
+      "id": "ps174",
+      "question": "Which molecule allosterically regulates PFK?",
+      "chapter": "ch13",
+      "type": "study_question"
+    },
+    {
+      "id": "ps175",
+      "question": "What is the difference between an active and an allosteric site in an enzyme?",
+      "chapter": "ch13",
+      "type": "study_question"
+    },
+    {
+      "id": "ps176",
+      "question": "Which enzyme counteracts („opposes“) PFK?",
+      "chapter": "ch13",
+      "type": "study_question"
+    },
+    {
+      "id": "ps177",
+      "question": "At which step do other hexoses enter glycolysis?",
+      "chapter": "ch13",
+      "type": "study_question"
+    },
+    {
+      "id": "ps178",
+      "question": "What is the importance of the pentose phosphate pathway?",
+      "chapter": "ch13",
+      "type": "study_question"
+    },
+    {
+      "id": "ps179",
+      "question": "In which form does glucose enter the pentose phosphate pathway?",
+      "chapter": "ch13",
+      "type": "study_question"
+    },
+    {
+      "id": "ps180",
+      "question": "Which are the main products of the pentose phosphate pathway?",
+      "chapter": "ch13",
+      "type": "study_question"
+    },
+    {
+      "id": "ps181",
+      "question": "Which sugars re-enter glycolysis from the pentose phosphate pathway?",
+      "chapter": "ch13",
+      "type": "study_question"
+    },
+    {
+      "id": "ps182",
+      "question": "Which reaction in the pentose phosphate pathway requires TPP and why? Draw the reaction of a TPP-dependent reaction with E4P and Xu5P.",
+      "chapter": "ch13",
+      "type": "study_question"
+    },
+    {
+      "id": "ps183",
+      "question": "Draw the transaldolase reaction of the pentose phosphate pathway („Schiff-base“ mechanism!). Note the metabolic use of the substrates and products.",
+      "chapter": "ch13",
+      "type": "study_question"
+    },
+    {
+      "id": "ps184",
+      "question": "Draw the reactions involved in detoxification of peroxides. Discuss the importance of glutathione and the availability of reduced NADP for this reaction.",
+      "chapter": "ch13",
+      "type": "study_question"
+    },
+    {
+      "id": "ps185",
+      "question": "How is the „Warburg effect“ related to glycolysis?",
+      "chapter": "ch13",
+      "type": "study_question"
+    },
+    {
+      "id": "ps186",
+      "question": "Discuss the three enzymatic steps involved in glycogen breakdown.",
+      "chapter": "ch14",
+      "type": "study_question"
+    },
+    {
+      "id": "ps187",
+      "question": "Which hormones play a central role in glucose/glycogen metabolism?",
+      "chapter": "ch14",
+      "type": "study_question"
+    },
+    {
+      "id": "ps188",
+      "question": "Describe the role of these hormones",
+      "chapter": "ch14",
+      "type": "study_question"
+    },
+    {
+      "id": "ps189",
+      "question": "Which enzymes are involved in glycogen synthesis?",
+      "chapter": "ch14",
+      "type": "study_question"
+    },
+    {
+      "id": "ps190",
+      "question": "How is glucose activated or glycogen biosynthesis?",
+      "chapter": "ch14",
+      "type": "study_question"
+    },
+    {
+      "id": "ps191",
+      "question": "How many molecules of ATP (or GTP) are consumed in the conversion of pyruvate to phosphoenolpyruvate?",
+      "chapter": "ch14",
+      "type": "study_question"
+    },
+    {
+      "id": "ps192",
+      "question": "Which vitamin-derived cofactor is required for the carboxylation of pyruvate?",
+      "chapter": "ch14",
+      "type": "study_question"
+    },
+    {
+      "id": "ps193",
+      "question": "Which enzymes are required to convert pyruvate to phosphoenolpyruvate in gluconeogenesis?",
+      "chapter": "ch14",
+      "type": "study_question"
+    },
+    {
+      "id": "ps194",
+      "question": "Formulate the chemical transformation that leads from pyruvate to acetyl-CoA.",
+      "chapter": "ch15",
+      "type": "study_question"
+    },
+    {
+      "id": "ps195",
+      "question": "Which cofactors are involved in the pyruvate dehydrogenase reaction and why?",
+      "chapter": "ch15",
+      "type": "study_question"
+    },
+    {
+      "id": "ps196",
+      "question": "How many enzymes are required to set up the pyruvate dehydrogenase complex?",
+      "chapter": "ch15",
+      "type": "study_question"
+    },
+    {
+      "id": "ps197",
+      "question": "Give the name and draw the structure of the central cofactor of the pyruvate dehydrogenase complex.",
+      "chapter": "ch15",
+      "type": "study_question"
+    },
+    {
+      "id": "ps198",
+      "question": "Formulate the reactions of the citric acid cycle.",
+      "chapter": "ch15",
+      "type": "study_question"
+    },
+    {
+      "id": "ps199",
+      "question": "How many NADH, reduced FAD are produced in one round of the TCA- cycle (including the pyruvate dehydrogenase reaction)?",
+      "chapter": "ch15",
+      "type": "study_question"
+    },
+    {
+      "id": "ps200",
+      "question": "How many substrate-level phosphorylation steps occur in the TCA-cycle?",
+      "chapter": "ch15",
+      "type": "study_question"
+    },
+    {
+      "id": "ps201",
+      "question": "Explain how fluoroacetic acid inhibits the TCA-cycle.",
+      "chapter": "ch15",
+      "type": "study_question"
+    },
+    {
+      "id": "ps202",
+      "question": "The isocitrate dehydrogenase reaction is similar to a reaction in the pentose phosphate pathway. Which reaction is it and what are the basic chemical similarities?",
+      "chapter": "ch15",
+      "type": "study_question"
+    },
+    {
+      "id": "ps203",
+      "question": "Which reaction in the TCA-cycle is analogous to the pyruvate dehydrogenase reaction?",
+      "chapter": "ch15",
+      "type": "study_question"
+    },
+    {
+      "id": "ps204",
+      "question": "Which reaction is catalyzed by complex II? Give the name of the enzyme.",
+      "chapter": "ch15",
+      "type": "study_question"
+    },
+    {
+      "id": "ps205",
+      "question": "In which reactions steps of the TCA-cycle is carbon dioxide released?",
+      "chapter": "ch15",
+      "type": "study_question"
+    },
+    {
+      "id": "ps206",
+      "question": "Why is it important for the TCA-cycle that the citrate synthase reaction is highly exergonic?",
+      "chapter": "ch15",
+      "type": "study_question"
+    },
+    {
+      "id": "ps207",
+      "question": "Explain the terms amphibolic and anaplerotic with respect to the TCA-cycle.",
+      "chapter": "ch15",
+      "type": "study_question"
+    },
+    {
+      "id": "ps208",
+      "question": "Which reaction is the most important anaplerotic reaction and why?",
+      "chapter": "ch15",
+      "type": "study_question"
+    },
+    {
+      "id": "ps209",
+      "question": "Make a list of compounds that are synthesized from TCA-cycle intermediates.",
+      "chapter": "ch15",
+      "type": "study_question"
+    },
+    {
+      "id": "ps210",
+      "question": "What is the role of the glyoxylate cycle?",
+      "chapter": "ch15",
+      "type": "study_question"
+    },
+    {
+      "id": "ps211",
+      "question": "Which enzymes are required in addition to the TCA-cycle enzymes to operate the glyoxylate cycle?",
+      "chapter": "ch15",
+      "type": "study_question"
+    },
+    {
+      "id": "ps212",
+      "question": "Formulate the reactions catalyzed by these enzymes.",
+      "chapter": "ch15",
+      "type": "study_question"
+    },
+    {
+      "id": "ps213",
+      "question": "Explain why acetyl-CoA cannot be used for the net biosynthesis of carbohydrates (gluconeogenesis) in the absence of the glyoxylate cycle.",
+      "chapter": "ch15",
+      "type": "study_question"
+    },
+    {
+      "id": "ps214",
+      "question": "What is the fate of NADH and reduced FAD?",
+      "chapter": "ch15",
+      "type": "study_question"
+    },
+    {
+      "id": "ps215",
+      "question": "How is the TCA-cycle regulated? What is the role of NADH in the regulation of the TCA-cycle?",
+      "chapter": "ch15",
+      "type": "study_question"
+    },
+    {
+      "id": "ps216",
+      "question": "Give the name and function of other regulators of the TCA-cycle.",
+      "chapter": "ch15",
+      "type": "study_question"
+    },
+    {
+      "id": "ps217",
+      "question": "Make a list of all metabolic pathways that take place in the mitochondrial matrix.",
+      "chapter": "ch15",
+      "type": "study_question"
+    },
+    {
+      "id": "ps218",
+      "question": "Which TCA-cycle intermediates are directly converted to amino acids by a transamination reaction?",
+      "chapter": "ch15",
+      "type": "study_question"
+    },
+    {
+      "id": "ps219",
+      "question": "Describe briefly the dual role of the electron transport chain.",
+      "chapter": "ch16",
+      "type": "study_question"
+    },
+    {
+      "id": "ps220",
+      "question": "Where are the components of the electron transport chain located?",
+      "chapter": "ch16",
+      "type": "study_question"
+    },
+    {
+      "id": "ps221",
+      "question": "Make a list of these components and describe their function in the electron transport chain.",
+      "chapter": "ch16",
+      "type": "study_question"
+    },
+    {
+      "id": "ps222",
+      "question": "Which membrane-associated molecule accepts electrons from complex I and complex II?",
+      "chapter": "ch16",
+      "type": "study_question"
+    },
+    {
+      "id": "ps223",
+      "question": "Explain the function of cytochrome c in the electron transport chain.",
+      "chapter": "ch16",
+      "type": "study_question"
+    },
+    {
+      "id": "ps224",
+      "question": "Explain why the reoxidation of NADH and reduced FAD2 results in the generation of three and two molecules of ATP, respectively.",
+      "chapter": "ch16",
+      "type": "study_question"
+    },
+    {
+      "id": "ps225",
+      "question": "How many protons are translocated across the inner mitochondrial membrane per electron pair transferred from NADH?",
+      "chapter": "ch16",
+      "type": "study_question"
+    },
+    {
+      "id": "ps226",
+      "question": "Which metal ions are essential components of the electron transport chain and what is their role?",
+      "chapter": "ch16",
+      "type": "study_question"
+    },
+    {
+      "id": "ps227",
+      "question": "Describe the two existing NADH shuttle systems and explain the necessity of such shuttle systems.",
+      "chapter": "ch16",
+      "type": "study_question"
+    },
+    {
+      "id": "ps228",
+      "question": "Explain the chemiosmotic theory!",
+      "chapter": "ch16",
+      "type": "study_question"
+    },
+    {
+      "id": "ps229",
+      "question": "What is the function of ATP synthase (complex V) and how does it work?",
+      "chapter": "ch16",
+      "type": "study_question"
+    },
+    {
+      "id": "ps230",
+      "question": "What is the physical driving force of ATP synthesis?",
+      "chapter": "ch16",
+      "type": "study_question"
+    },
+    {
+      "id": "ps231",
+      "question": "Explain the effect of „uncoupling“ and describe the result of uncoupling chemicals on ATP synthesis.",
+      "chapter": "ch16",
+      "type": "study_question"
+    },
+    {
+      "id": "ps232",
+      "question": "Write down the general formula of a triacylglycerol („TG“).",
+      "chapter": "ch17",
+      "type": "study_question"
+    },
+    {
+      "id": "ps233",
+      "question": "Describe the fate of dietary fats from uptake in the small intestine to the liver.",
+      "chapter": "ch17",
+      "type": "study_question"
+    },
+    {
+      "id": "ps234",
+      "question": "What is the function of lipoprotein lipase?",
+      "chapter": "ch17",
+      "type": "study_question"
+    },
+    {
+      "id": "ps235",
+      "question": "What is the difference of chylomicrons and very-low density lipoprotein (VLDL)?",
+      "chapter": "ch17",
+      "type": "study_question"
+    },
+    {
+      "id": "ps236",
+      "question": "In which organ are lipoproteins manufactured, what is their structure and what types of lipoproteins are distinguished?",
+      "chapter": "ch17",
+      "type": "study_question"
+    },
+    {
+      "id": "ps237",
+      "question": "How are VLDLs taken up by cells in peripheral tissues?",
+      "chapter": "ch17",
+      "type": "study_question"
+    },
+    {
+      "id": "ps238",
+      "question": "What happens to the glycerol moiety of TGs?",
+      "chapter": "ch17",
+      "type": "study_question"
+    },
+    {
+      "id": "ps239",
+      "question": "What is the function of serum albumin in the transport of fatty acids?",
+      "chapter": "ch17",
+      "type": "study_question"
+    },
+    {
+      "id": "ps240",
+      "question": "Describe the steps from the uptake of a fatty acid into a cell to the first step of beta-oxidation.",
+      "chapter": "ch17",
+      "type": "study_question"
+    },
+    {
+      "id": "ps241",
+      "question": "Describe the early experiments that led to the concept of beta-oxidation.",
+      "chapter": "ch17",
+      "type": "study_question"
+    },
+    {
+      "id": "ps242",
+      "question": "How are fatty acids activated for further degradation in beta-oxidation?",
+      "chapter": "ch17",
+      "type": "study_question"
+    },
+    {
+      "id": "ps243",
+      "question": "Which carrier is used to shuttle activated fatty acids into the mitochondrial matrix?",
+      "chapter": "ch17",
+      "type": "study_question"
+    },
+    {
+      "id": "ps244",
+      "question": "Write down the four beta-oxidation steps (formulars!). Charaterize the reactions using chemical terminology!",
+      "chapter": "ch17",
+      "type": "study_question"
+    },
+    {
+      "id": "ps245",
+      "question": "How many electrons are extracted in each round of beta-oxidation?",
+      "chapter": "ch17",
+      "type": "study_question"
+    },
+    {
+      "id": "ps246",
+      "question": "Which glycolytic product is generated from glycerol?",
+      "chapter": "ch17",
+      "type": "study_question"
+    },
+    {
+      "id": "ps247",
+      "question": "Describe the flow of reducing equivalents and note how much ATP is eventually generated (in the electron transport chain).",
+      "chapter": "ch17",
+      "type": "study_question"
+    },
+    {
+      "id": "ps248",
+      "question": "How does the energy yield of fatty acids compare to carbohydrates?",
+      "chapter": "ch17",
+      "type": "study_question"
+    },
+    {
+      "id": "ps249",
+      "question": "Describe how unsaturated fatty acids are dealt with in beta-oxidation.",
+      "chapter": "ch17",
+      "type": "study_question"
+    },
+    {
+      "id": "ps250",
+      "question": "Write down the three reactions of propionyl-CoA degradation (derived from odd-chain fatty acids). What cofactors are required and why?",
+      "chapter": "ch17",
+      "type": "study_question"
+    },
+    {
+      "id": "ps251",
+      "question": "Which are the final products produced from the degradation of an odd-chain fatty acid?",
+      "chapter": "ch17",
+      "type": "study_question"
+    },
+    {
+      "id": "ps252",
+      "question": "What is the difference between beta-oxidation in mitochondria vs. peroxisomes (name!).",
+      "chapter": "ch17",
+      "type": "study_question"
+    },
+    {
+      "id": "ps253",
+      "question": "What are ketone bodies and how are they formed (name?)!",
+      "chapter": "ch17",
+      "type": "study_question"
+    },
+    {
+      "id": "ps254",
+      "question": "What is the purpose of making ketone bodies?",
+      "chapter": "ch17",
+      "type": "study_question"
+    },
+    {
+      "id": "ps255",
+      "question": "What is the function of the lysosome? What property of lysosomal proteases prevents fortuitous degradation of cytosolic proteins in the case of lysosomal leakages?",
+      "chapter": "ch18",
+      "type": "study_question"
+    },
+    {
+      "id": "ps256",
+      "question": "Explain the purpose of ubiquitination in the degradation of proteins.",
+      "chapter": "ch18",
+      "type": "study_question"
+    },
+    {
+      "id": "ps257",
+      "question": "Which (large) enzyme is responsible for degradation of cellular proteins?",
+      "chapter": "ch18",
+      "type": "study_question"
+    },
+    {
+      "id": "ps258",
+      "question": "Describe the chemical reactions that lead to ubiquination of a protein.",
+      "chapter": "ch18",
+      "type": "study_question"
+    },
+    {
+      "id": "ps259",
+      "question": "What is an isopeptide? Structure!",
+      "chapter": "ch18",
+      "type": "study_question"
+    },
+    {
+      "id": "ps260",
+      "question": "Draw a schematic of the proteasome. What is the function of the „cap“-domain?",
+      "chapter": "ch18",
+      "type": "study_question"
+    },
+    {
+      "id": "ps261",
+      "question": "What is the fate of the -amino groups of amino acids? Which cofactor is involved in the reaction? Give the name of the reaction and the cofactor!",
+      "chapter": "ch18",
+      "type": "study_question"
+    },
+    {
+      "id": "ps262",
+      "question": "Name the two nitrogen-containing substrates of the urea cycle.",
+      "chapter": "ch18",
+      "type": "study_question"
+    },
+    {
+      "id": "ps263",
+      "question": "Which non-standard amino acids occur in the urea cycle?",
+      "chapter": "ch18",
+      "type": "study_question"
+    },
+    {
+      "id": "ps264",
+      "question": "Which ketoacids typically accept amino groups in amino acid degradation / urea cycle?",
+      "chapter": "ch18",
+      "type": "study_question"
+    },
+    {
+      "id": "ps265",
+      "question": "How is ammonia generated and how is it introduced in the first urea cycle intermediate (write down reaction!)?",
+      "chapter": "ch18",
+      "type": "study_question"
+    },
+    {
+      "id": "ps266",
+      "question": "Give a definition of ammonotelic, ureotelic and uricotelic.",
+      "chapter": "ch18",
+      "type": "study_question"
+    },
+    {
+      "id": "ps267",
+      "question": "Starting with carbamoylphosphate, write down the following four reactions of the urea cycle.",
+      "chapter": "ch18",
+      "type": "study_question"
+    },
+    {
+      "id": "ps268",
+      "question": "Explain in which way, and through which intermediates, the urea cycle is connected to the TCA cycle!",
+      "chapter": "ch18",
+      "type": "study_question"
+    },
+    {
+      "id": "ps269",
+      "question": "Explain the role of ATP in the urea cycle (draw the structures of the intermediates). Related to that: explain why argininosuccinate synthetase formally consumes two „high-energy bonds“. What does the intermediate (citrullyl-AMP) remind you of?",
+      "chapter": "ch18",
+      "type": "study_question"
+    },
+    {
+      "id": "ps270",
+      "question": "Explain the terms „glucogenic“ and „ketogenic“.",
+      "chapter": "ch18",
+      "type": "study_question"
+    },
+    {
+      "id": "ps271",
+      "question": "Write down the names of the citric acid cycle intermediates occurring as end products of amino acid degradation. Which intermediates are not end products?",
+      "chapter": "ch18",
+      "type": "study_question"
+    },
+    {
+      "id": "ps272",
+      "question": "Explain the physiological importance of amino acid degradation under starvation. What is the source of the amino acids under this condition?",
+      "chapter": "ch18",
+      "type": "study_question"
+    },
+    {
+      "id": "ps273",
+      "question": "Which is almost always the first step in amino acid degradation ?",
+      "chapter": "ch18",
+      "type": "study_question"
+    },
+    {
+      "id": "ps274",
+      "question": "Which vitamin-derived cofactor plays a central role in amino acid degradation?",
+      "chapter": "ch18",
+      "type": "study_question"
+    },
+    {
+      "id": "ps275",
+      "question": "Which cofactors are required by methionine synthase?",
+      "chapter": "ch18",
+      "type": "study_question"
+    },
+    {
+      "id": "ps276",
+      "question": "Describe the importance of methionine for biosynthetic methylation reactions. Write down the reaction (name of reactants!).",
+      "chapter": "ch18",
+      "type": "study_question"
+    },
+    {
+      "id": "ps277",
+      "question": "What is the role of tetrahydrobiopterin in amino acid degradation? Write down the formula of pteridine and compare it with the related flavins.",
+      "chapter": "ch18",
+      "type": "study_question"
+    },
+    {
+      "id": "ps278",
+      "question": "Which enzyme defect causes phenylketonuria (PKU)?",
+      "chapter": "ch18",
+      "type": "study_question"
+    },
+    {
+      "id": "ps279",
+      "question": "Explain the warning on the sweetener „Aspartam“ that people afflicted by phenylketonuria should be careful using it?",
+      "chapter": "ch18",
+      "type": "study_question"
+    },
+    {
+      "id": "ps280",
+      "question": "How are purine bases (nucleotides or nucleosides) deaminated?",
+      "chapter": "ch19",
+      "type": "study_question"
+    },
+    {
+      "id": "ps281",
+      "question": "Give the name of the enzymes that carry out this deamination!",
+      "chapter": "ch19",
+      "type": "study_question"
+    },
+    {
+      "id": "ps282",
+      "question": "Which acid is the exclusive excretion product of purines in most mammals?",
+      "chapter": "ch19",
+      "type": "study_question"
+    },
+    {
+      "id": "ps283",
+      "question": "Which cycle is used to „kick-start“ the TCA-cycle in muscle tissue?",
+      "chapter": "ch19",
+      "type": "study_question"
+    },
+    {
+      "id": "ps284",
+      "question": "Draw the biochemical reactions that occur in this cycle!",
+      "chapter": "ch19",
+      "type": "study_question"
+    },
+    {
+      "id": "ps285",
+      "question": "Explain the low pKa value of uric acid!",
+      "chapter": "ch19",
+      "type": "study_question"
+    },
+    {
+      "id": "ps286",
+      "question": "Which disease is related to uric acid and how is this disease treated?",
+      "chapter": "ch19",
+      "type": "study_question"
+    },
+    {
+      "id": "ps287",
+      "question": "What is the fate of the nitrogen extracted from purine and pyrimidine bases?",
+      "chapter": "ch19",
+      "type": "study_question"
+    },
+    {
+      "id": "ps288",
+      "question": "Which useful products are obtained from pyrimidines?",
+      "chapter": "ch19",
+      "type": "study_question"
+    },
+    {
+      "id": "ps289",
+      "question": "How are these products further used in the cell/organism?",
+      "chapter": "ch19",
+      "type": "study_question"
+    },
+    {
+      "id": "ps290",
+      "question": "What are the major fuels for the brain, liver and skeletal muscles?",
+      "chapter": "ch20",
+      "type": "study_question"
+    },
+    {
+      "id": "ps291",
+      "question": "Describe the function of an „interorgan metabolic pathway“ and give an example!",
+      "chapter": "ch20",
+      "type": "study_question"
+    },
+    {
+      "id": "ps292",
+      "question": "Rank the fuel reserves of the human body and give approx. percentages!",
+      "chapter": "ch20",
+      "type": "study_question"
+    },
+    {
+      "id": "ps293",
+      "question": "How does the blood lactate concentration change during physical exercise?",
+      "chapter": "ch20",
+      "type": "study_question"
+    },
+    {
+      "id": "ps294",
+      "question": "Explain the term “basic metabolic rate” and describe its change as a function of age and sex!",
+      "chapter": "ch20",
+      "type": "study_question"
+    },
+    {
+      "id": "ps295",
+      "question": "Give a definition of the respiratory quotient (RQ).",
+      "chapter": "ch20",
+      "type": "study_question"
+    },
+    {
+      "id": "ps296",
+      "question": "Calculate the RQ for a mono-, di-, and triunsaturated C-18 fatty acid and explain the differences.",
+      "chapter": "ch20",
+      "type": "study_question"
+    },
+    {
+      "id": "ps297",
+      "question": "Explain the value of RQ measurements for human physiology.",
+      "chapter": "ch20",
+      "type": "study_question"
+    },
+    {
+      "id": "ps298",
+      "question": "Explain the rise of the RQ during overeating and its biochemical interpretation!",
+      "chapter": "ch20",
+      "type": "study_question"
+    },
+    {
+      "id": "ps299",
+      "question": "Describe the metabolic changes during starvation in particular with regard to the role of glycogen (stores) and ketone bodies (production).",
+      "chapter": "ch20",
+      "type": "study_question"
+    },
+    {
+      "id": "ps300",
+      "question": "Explain the differences of Marasmus and Kwashiorkor!",
+      "chapter": "ch20",
+      "type": "study_question"
+    },
+    {
+      "id": "ps301",
+      "question": "Give the definition for the body mass index (BMI) and explain its role as a measure of obesity.",
+      "chapter": "ch20",
+      "type": "study_question"
+    },
+    {
+      "id": "ps302",
+      "question": "What are the hallmarks of the “metabolic syndrome”?",
+      "chapter": "ch20",
+      "type": "study_question"
+    },
+    {
+      "id": "ps303",
+      "question": "Explain why eating a certain amount of calories in form of carbohydrates instead of fat leads to a smaller build-up of adipocytes.",
+      "chapter": "ch20",
+      "type": "study_question"
+    },
+    {
+      "id": "ps304",
+      "question": "Explain the concept of the “Darwinian approach” and use an example to illustrate the usefulness of this approach.",
+      "chapter": "ch20",
+      "type": "study_question"
+    },
+    {
+      "id": "ps305",
+      "question": "Describe the broad differences between the “Paleolithic”, “Neolithic and “Western-style” diet.",
+      "chapter": "ch20",
+      "type": "study_question"
+    },
+    {
+      "id": "ps306",
+      "question": "What is a “food (diet) pyramide” and what is it used for?",
+      "chapter": "ch20",
+      "type": "study_question"
+    }
+  ]
+}
